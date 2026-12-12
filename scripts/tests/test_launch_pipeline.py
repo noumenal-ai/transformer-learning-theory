@@ -168,6 +168,35 @@ class LaunchPipelineTest(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'source commit'):
                 publish.extract_verified(archive, destination)
 
+    def test_formal_source_export_excludes_build_cache_and_git_metadata(self):
+        self.put('launch/formal-subset/Audit.lean', 'import LaunchSupport\n')
+        self.put('launch/formal-subset/SOURCE_MAP.json', '{}\n')
+        self.put('launch/formal-subset/.lake/private-cache.txt', 'must not be public')
+        self.put('launch/formal-subset/.git/config', 'must not be public')
+        build.build(self.output)
+        self.assertEqual((self.output / 'formal-subset/Audit.lean').read_text(), 'import LaunchSupport\n')
+        self.assertFalse((self.output / 'formal-subset/.lake').exists())
+        self.assertFalse((self.output / 'formal-subset/.git').exists())
+        archive_path = self.output / 'formal-subset.tar.gz'
+        with tarfile.open(archive_path, 'r:gz') as archive:
+            names = archive.getnames()
+            self.assertIn('formal-subset/Audit.lean', names)
+            self.assertFalse(any('/.lake/' in name or '/.git/' in name for name in names))
+            self.assertTrue(all(member.mtime == 0 for member in archive.getmembers()))
+        first_digest = build.sha256(archive_path)
+        build.build(self.output)
+        self.assertEqual(first_digest, build.sha256(archive_path))
+
+    def test_ignored_formal_source_cannot_enter_release(self):
+        self.put('.gitignore', '.launch-release/\nlaunch/formal-subset/unreviewed.lean\n')
+        self.run_git('add', '.gitignore')
+        self.run_git('commit', '-qm', 'fixture: ignored formal source')
+        self.put('launch/formal-subset/unreviewed.lean', 'axiom unreviewed : False\n')
+        self.assertEqual('', self.run_git('status', '--porcelain'))
+        with patch.object(publish, 'builder', build):
+            with self.assertRaisesRegex(RuntimeError, 'committed source'):
+                publish.prepare(self.root / '.launch-release')
+
     def test_http_preview_works_at_project_subpath(self):
         build.build(self.output)
         handler = functools.partial(preview.PreviewHandler, directory=str(self.output), base_path='/project/')

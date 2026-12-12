@@ -26,6 +26,23 @@
   ],
   "checks": [
     {
+      "name": "all six constructive witness configurations match exact saved data",
+      "status": "passed",
+      "result": {
+        "configurations": 6,
+        "metrics": [
+          "observed route changes",
+          "source theorem bound",
+          "accessible chart label",
+          "sample count"
+        ]
+      }
+    },
+    {
+      "name": "constructive witness selectors work by keyboard",
+      "status": "passed"
+    },
+    {
       "name": "all five scenarios and all four passes match the source trace",
       "status": "passed",
       "result": {
@@ -70,6 +87,11 @@
           "none",
           "none",
           "none"
+        ],
+        "schematic": [
+          "none",
+          "none",
+          "none"
         ]
       }
     },
@@ -80,18 +102,25 @@
         "social-preview.png",
         "#main",
         "#",
+        "#formal-result",
         "#demonstration",
         "#evidence",
-        "presentation-and-query/",
-        "evidence/DEMO_AUDIT.md",
-        "#research",
-        "demo/ancestor_query_results.json",
-        "demo/README.md",
-        "demo/ancestor_query_demo.py",
+        "evidence/CAPABILITY_CONTEXT.md",
+        "evidence/FORMAL_RESULT_ASSESSMENT.md",
+        "formal-subset.tar.gz",
+        "demo/depth_witness.py",
+        "demo/depth_witness_results.json",
         "evidence/FORMAL_AUDIT.md",
-        "evidence/LIMITATIONS.md",
-        "research/presentation-and-query.pdf",
+        "formal-subset/Audit.lean",
         "docs/",
+        "demo/README.md",
+        "demo/ancestor_query_results.json",
+        "demo/ancestor_query_demo.py",
+        "evidence/DEMO_AUDIT.md",
+        "evidence/LIMITATIONS.md",
+        "presentation-and-query/",
+        "research/presentation-and-query.pdf",
+        "formal-subset/README.md",
         "evidence/REPRODUCE.md",
         "evidence/PAGE_CLAIMS.csv",
         "evidence/PROVENANCE.json",
@@ -109,11 +138,19 @@
       "status": "passed"
     },
     {
+      "name": "witness controls remain disabled until data arrives",
+      "status": "passed"
+    },
+    {
+      "name": "failed witness fetch retains static evidence and query replay",
+      "status": "passed"
+    },
+    {
       "name": "relative paths work under /review-candidate/",
       "status": "passed",
       "result": {
         "base_path": "/review-candidate/",
-        "relative_links_checked": 15
+        "relative_links_checked": 22
       }
     },
     {

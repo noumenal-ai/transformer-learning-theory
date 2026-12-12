@@ -1,6 +1,15 @@
 # Scope, limitations and correction record
 
-## The claim this release supports
+## Two assets and two evidence paths
+
+The formalization is a first-class asset alongside the query manuscript.
+The selected constructive statement is a strict depth hierarchy for a defined one-dimensional routed model with fixed arity, common quadratic score terms, affine branches and a binary affine readout.
+Its explicit tent construction demonstrates representational capability while the separating bound makes that capability precise.
+See [the result assessment](FORMAL_RESULT_ASSESSMENT.md) for source integrity, current kernel-check status, premises and prior work.
+This is an expressivity theorem, not a guarantee that training finds the construction, a general approximation lower bound, or an explanation of every LLM-based discovery.
+The arbitrary-arity hierarchy is the strongest model-specific original-contribution candidate found in this audit; novelty and priority have not been established by exhaustive literature review.
+
+## The reproduced query result
 
 In the supplied finite-round ancestor-query program, with six rounds per pass and four passes, adding an explicit transitive ancestor rule plus 100 empty workspace entries changes the fourth-pass longest returned link from 5 to 16.
 The world has 32 parent edges connecting 33 named nodes.
@@ -37,8 +46,9 @@ This correction record accompanies them; it does not silently rewrite either art
 
 ## Claims not promoted
 
-The 24-versus-65,535 refinement illustration, universal reasoning ceilings, model success rates, conditional float32 certificates, polynomial-degree wording and neural-intervention predictions are not central evidence for this release.
-Their status and source requirements remain in [the full claim ledger](CLAIM_LEDGER.csv) and [formal audit](FORMAL_AUDIT.md).
+The 24-versus-65,535 refinement illustration, universal reasoning ceilings, model success rates, conditional float32 certificates, arbitrary polynomial-degree wording and neural-intervention predictions are not central evidence for this release.
+The constructive routed-family hierarchy is separately promoted at its stated verification scope.
+The other claims' status and source requirements remain in [the full claim ledger](CLAIM_LEDGER.csv) and [formal audit](FORMAL_AUDIT.md).
 Raw E1-E8 model traces and scoring records are required before promoting reported examples to reproduced model evidence.
 No model/API sweep, Azure job, researcher contact or journal submission was performed.
 Journal review remains a separate workstream.
@@ -46,4 +56,4 @@ Journal review remains a separate workstream.
 ## Updating the release
 
 A future revision should retain this version's source hashes, describe corrections explicitly, and rebuild the claim-to-evidence map before publication.
-A more ambitious theorem or neural-model launch needs corresponding inspectable source and verification, not just a stronger headline.
+Broader execution-certificate or neural-model claims need corresponding inspectable source and verification, not just a stronger headline.

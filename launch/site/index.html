@@ -3,32 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Limits of Thinking Longer | Noumenal</title>
-  <meta name="description" content="When an answer becomes the next question. Explore a reproducible symbolic query demonstration, its exact results, and the limits of what it establishes.">
-  <meta property="og:title" content="The Limits of Thinking Longer">
-  <meta property="og:description" content="A small query program makes answer reuse visible. Explore the demonstration and inspect its evidence.">
+  <title>What Can Thinking Build? | Noumenal</title>
+  <meta name="description" content="Constructive capability and precise limits: explore a transformer formalization, an explicit depth-hierarchy witness, and the Presentation and Query demonstration.">
+  <meta property="og:title" content="What Can Thinking Build?">
+  <meta property="og:description" content="A constructive formal result and a reproducible query program. Explore what composition makes possible, with the evidence and scope visible.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="social-preview.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script defer src="demo.js"></script>
+  <script defer src="depth-witness.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header wrap">
     <a class="wordmark" href="#" aria-label="Noumenal home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27V5l24 22V5M4 16h24"/></svg>noumenal<span class="wordmark-sub">RESEARCH</span></a>
-    <nav aria-label="Main navigation"><a href="#demonstration">Demonstration</a><a href="#evidence">Evidence</a><a href="presentation-and-query/">Full article</a></nav>
+    <nav aria-label="Main navigation"><a href="#formal-result">Research</a><a href="#demonstration">Demonstration</a><a href="#evidence">Evidence</a></nav>
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="title">
-      <div class="eyebrow"><span class="pill">RESEARCH DRAFT</span><span>12 DECEMBER 2026 · LOCAL RC1</span></div>
+      <div class="eyebrow"><span class="pill">RESEARCH DRAFT</span><span>12 DECEMBER 2026 · LOCAL RC2</span></div>
       <div class="hero-grid">
         <div>
-          <h1 id="title">The limits of<br><em>thinking longer.</em></h1>
-          <p class="subtitle">When an answer becomes<br>the next question.</p>
-          <p class="intro" data-claim="P01">In a small symbolic query program, changing how earlier answers can be combined changes how far the computation reaches. <a class="source" href="evidence/DEMO_AUDIT.md" aria-label="Evidence for the query demonstration">[evidence]</a></p>
-          <div class="actions"><a class="button primary" href="#demonstration">Explore the demonstration</a><a class="button secondary" href="#research">Read the research</a></div>
+          <h1 id="title">What can<br><em>thinking build?</em></h1>
+          <p class="subtitle">Constructive capability.<br>Precisely stated limits.</p>
+          <p class="intro" data-claim="Q01">LLM-guided systems have produced new mathematical constructions. Noumenal studies how computational structure expands what can be expressed, with explicit witnesses and scoped guarantees. <a class="source" href="evidence/CAPABILITY_CONTEXT.md">Discovery context and sources</a></p>
+          <div class="actions"><a class="button primary" href="#formal-result">Explore the formal result</a><a class="button secondary" href="#demonstration">Run the query demonstration</a></div>
         </div>
         <figure class="hero-figure">
           <div class="figure-label">AN ANSWER, REUSED</div>
@@ -47,12 +48,35 @@
           <figcaption data-claim="P02">Explanatory schematic of the added transitive rule.<br>Symbolic computation; no neural states are depicted.</figcaption>
         </figure>
       </div>
-      <div class="scope-strip" data-claim="P03"><strong>The result in scope</strong><p>With six rounds per pass, the original rules reach 5 links by pass four. An added answer-composition rule plus 100 workspace entries reaches 16. <a href="demo/ancestor_query_results.json">Inspect the output</a></p><span>CPU · SYMBOLIC PROGRAM</span></div>
+      <div class="scope-strip" data-claim="Q02"><strong>Two research assets</strong><p>A transformer formalization with explicit constructions, alongside <em>Presentation and Query</em> and its reproducible symbolic illustration. Each has its own claims, evidence and verification status.</p><span>CONSTRUCT · INSPECT · REPRODUCE</span></div>
+    </section>
+
+
+    <section id="formal-result" class="formal-section wrap" aria-labelledby="formal-title">
+      <div class="section-heading"><div><p class="eyebrow">TRANSFORMER LEARNING THEORY</p><h2 id="formal-title">Build a function.<br>Prove what it adds.</h2></div><p data-claim="Q03">For a defined one-dimensional routing family, every added layer makes strictly more route functions expressible. The source supplies an explicit witness at every depth. <a href="evidence/FORMAL_RESULT_ASSESSMENT.md">Statement, construction and scope</a></p></div>
+      <div class="formal-status" data-claim="Q04"><strong id="formal-verification-status">RECHECKED PROOF SUBSET</strong><span id="formal-verification-detail">The selected hierarchy and witness declarations pass Lean 4.29 with only standard foundational axioms. This checks an extracted dependency subset, not the full transformer build.</span></div>
+      <div class="witness-layout">
+        <div class="witness-explanation"><h3>A constructive depth hierarchy</h3>
+          <p data-claim="Q05">A layer selects one of a fixed number of affine branches. Composing those layers produces an iterated tent function; a threshold reads out a binary route. The witness alternates more often than any route at the preceding depth is allowed to.</p>
+          <div class="theorem-statement" data-claim="Q06"><span>FOR EVERY d ≥ 1 AND L ≥ 0</span><code>grade(d, L) ⊊ grade(d, L + 1)</code><a href="https://github.com/Zetetic-Dhruv/transformer-learning-theory/blob/a8f9406f50220faa43eb70f73d4c3be00c098bec/TLT_Proofs/TemperedDesignLaw/PolyDepthSeparation.lean#L1270">polyDepthGrade_ssubset_succ</a><br><a href="formal-subset.tar.gz" download>Download the proof package</a></div>
+          <p class="formal-scope" data-claim="Q07"><strong>Exact setting.</strong> Each layer has d + 1 branches, a shared quadratic score term and branch-specific affine terms; the shared term cancels in score comparisons. The output uses a binary affine readout. This is a structural expressivity result, not a training guarantee or a theorem about arbitrary pretrained LLMs.</p>
+        </div>
+        <div class="witness-visual">
+          <div class="replay-top"><span>CONSTRUCTED WITNESS</span><span>EXACT RATIONAL SAMPLES</span></div>
+          <div class="witness-controls"><label for="witness-arity">Branches per layer <select id="witness-arity" disabled><option value="2">2 branches</option><option value="3" selected>3 branches</option></select></label><label for="witness-depth">Depth <select id="witness-depth" disabled><option value="1">1 layer</option><option value="2" selected>2 layers</option><option value="3">3 layers</option></select></label></div>
+          <div id="witness-chart" class="witness-chart"><p>For three branches and two layers, the constructed route changes 9 times on its grid; the preceding-depth theorem bound is 8.</p></div>
+          <div class="witness-comparison" aria-live="polite"><div><span>Constructed route changes</span><strong id="witness-changes">9</strong></div><div><span>Preceding-depth theorem bound</span><strong id="witness-bound">≤ 8</strong></div></div>
+          <p class="small" data-claim="Q08">The graph illustrates the constructed carrier; the dashed line is the readout threshold. Finite examples use exact rational arithmetic. The universal separation depends on the Lean theorem, whose verification status is stated above. <a href="demo/depth_witness.py">Code and finite checks</a></p>
+          <p id="witness-error" class="notice" hidden>Interactive witness unavailable. <a href="demo/depth_witness_results.json">Inspect the complete finite examples</a>.</p>
+        </div>
+      </div>
+      <div class="formal-footnotes"><p data-claim="Q09"><strong>Contribution in context.</strong> Depth separation and iterated tent constructions have established precedents, including <a href="https://proceedings.mlr.press/v49/telgarsky16.html">Telgarsky (2016)</a>. The candidate contribution here is the model-specific, arbitrary-arity Lean hierarchy with an explicit separating witness and formal counting argument. A priority claim requires further literature review.</p><p data-claim="Q10"><strong>The wider formalization.</strong> The repository also develops capacity, routing measurability, and conditional connections to literal float32 operations. These are substantial scientific assets with distinct assumptions and reproduction requirements. <a href="evidence/FORMAL_AUDIT.md">Full source audit</a> · <a href="formal-subset/Audit.lean">Selected axiom-report target</a> · <a href="docs/">Preserved API documentation</a></p></div>
     </section>
 
     <section id="demonstration" class="demo-section">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">EXPLORE THE COMPUTATION</p><h2>More space. A new rule.<br>A different reach.</h2></div><p data-claim="P04">A chain of 32 parent edges connects 33 nodes. The program asks which nodes are ancestors of which others. Each pass reuses answers from the previous pass. <a href="demo/README.md">How it works</a></p></div>
+        <div class="section-heading"><div><p class="eyebrow">PRESENTATION AND QUERY</p><h2>Let an answer become<br>the next question.</h2></div><p data-claim="P04">A chain of 32 parent edges connects 33 nodes. The program asks which nodes are ancestors of which others. Each pass reuses answers from the previous pass. <a href="demo/README.md">How it works</a></p></div>
+        <p class="demo-result" data-claim="P03">With six rounds per pass, the original rules reach 5 links by pass four. An added answer-composition rule plus 100 workspace entries reaches 16. <a href="demo/ancestor_query_results.json">Inspect the output</a></p>
         <div class="demo-shell">
           <div class="controls">
             <div class="replay-label">RECORDED PYTHON REPLAY</div>
@@ -94,20 +118,23 @@
       <p class="eyebrow">FROM ILLUSTRATION TO RESEARCH</p>
       <div class="research-grid"><h2>What can an earlier<br>answer make possible?</h2><div class="research-copy">
         <article><h3>A new starting point</h3><p data-claim="P09">In this interpreter, returned answers are appended to the world after each pass. The added transitive rule can use two ancestor answers to ask for a longer connection. Workspace limits how many open questions survive each round. <a href="demo/ancestor_query_demo.py">Read the algorithm</a></p></article>
-        <article><h3>What has been checked</h3><p data-claim="P10">This release candidate reproduces the finite symbolic illustration. It does not establish a universal ceiling on LLM reasoning or verify the manuscript’s new theoretical claims. The formal library is available to inspect; the full pinned build is blocked by a customized TorchLean dependency. <a href="evidence/FORMAL_AUDIT.md">Formal source audit</a></p></article>
+        <article><h3>Two kinds of support</h3><p data-claim="P10">The query illustration is independently reproduced. Its result concerns this interpreter. The transformer formalization has its own theorem statements, explicit constructions and verification status above; the broader manuscript claims remain separately audited. <a href="evidence/FORMAL_AUDIT.md">Formal source audit</a></p></article>
         <article><h3>A question for AI design</h3><p data-claim="P11">Could changing how intermediate answers become available for later computation improve a neural system’s reasoning? This is a research question. The symbolic result alone cannot answer it. <a href="evidence/LIMITATIONS.md">Scope and open questions</a></p></article>
       </div></div>
       <div class="paper-panel"><div><span class="eyebrow">THE ORIGINAL RESEARCH</span><h3>Presentation and query</h3><p data-claim="P12">Research and original software by Dhruv Gupta.<br>Published HTML and supplied PDF retained as distinct source artifacts.</p><p class="small" data-claim="P13">The original article contains broader claims and reported model examples. They have not all been independently reproduced in this release.</p></div><div class="paper-links"><a href="presentation-and-query/">Read the preserved article</a><a href="research/presentation-and-query.pdf">Open the supplied PDF</a><a href="docs/">Browse existing proof documentation</a></div></div>
     </section>
 
     <section id="evidence" class="evidence-section"><div class="wrap">
-      <div class="section-heading"><div><p class="eyebrow">OPEN TO INSPECTION</p><h2>Follow the evidence.</h2></div><p>Start with the demonstration. Inspect its full output, reproduce it on a CPU, and read exactly where the claims stop.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">OPEN TO INSPECTION</p><h2>Follow the evidence.</h2></div><p>Inspect the formal construction and the query program. Follow each claim to its source, reproduction status and exact scope.</p></div>
       <div class="evidence-list">
+        <a href="evidence/FORMAL_RESULT_ASSESSMENT.md"><span><strong>The constructive formal result</strong><span>Exact statement, witness, kernel check and prior work</span></span><span class="tag">SUBSET CHECKED</span></a>
+        <a href="formal-subset/README.md"><span><strong>Recheck the selected proof</strong><span>Pinned source package, extraction map and reproduction commands</span></span><span class="tag">LEAN 4.29</span></a>
+        <a href="evidence/CAPABILITY_CONTEXT.md"><span><strong>Mathematical discovery in context</strong><span>Primary sources on LLM-guided discovery and this launch framing</span></span><span class="tag neutral">EXTERNAL CONTEXT</span></a>
         <a href="evidence/REPRODUCE.md"><span><strong>Reproduce the demonstration</strong><span>One command, Python standard library, complete output</span></span><span class="tag">REPRODUCED</span></a>
         <a href="evidence/PAGE_CLAIMS.csv"><span><strong>Page claims and their sources</strong><span>Sentence-level evidence, assumptions, revisions and status</span></span><span class="tag">AUDITED SCOPE</span></a>
         <a href="evidence/FORMAL_AUDIT.md"><span><strong>Theorems and dependencies</strong><span>Selected declarations, hypotheses and unavailable checks</span></span><span class="tag neutral">SOURCE REVIEW</span></a>
         <a href="evidence/LIMITATIONS.md"><span><strong>Limitations and corrections</strong><span>Program changes, answer counts and what remains untested</span></span><span class="tag neutral">READ ALONGSIDE</span></a>
-        <a href="evidence/PROVENANCE.json"><span><strong>Release provenance</strong><span>Pinned repository, article and demonstration versions</span></span><span class="tag neutral">RC1</span></a>
+        <a href="evidence/PROVENANCE.json"><span><strong>Release provenance</strong><span>Pinned repository, article and demonstration versions</span></span><span class="tag neutral">RC2</span></a>
       </div>
       <div class="reproduce"><span>RUN LOCALLY</span><code>python3 demo/ancestor_query_demo.py --output /tmp/ancestor-query.json</code><a href="demo/ancestor_query_demo.py" download>Download Python source</a></div>
     </div></section>

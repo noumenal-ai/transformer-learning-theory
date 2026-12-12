@@ -5,11 +5,17 @@ Publication and journal review are separate from this local checkpoint.
 
 ## Central decision
 
-Lead with the independently reproduced finite-round query demonstration.
-The exact comparison is fourth-pass longest reach 5 under the original rules versus 16 after adding an explicit composition rule and 100 empty workspace entries, with six rounds per pass.
-Present this as a symbolic illustration with changed program and resources.
-Do not use unreproduced LLM outcomes, a universal reasoning ceiling, or an unverified new theorem as the central result.
-The working title remains **The Limits of Thinking Longer**, immediately scoped by the page's symbolic-program description.
+Treat Transformer Learning Theory and Presentation and Query as first-class scientific assets with separate evidence paths.
+Lead with constructive capability: **What can thinking build?**
+The strongest formal-result candidate is the strict all-depth hierarchy for a defined routed affine-branch family, with an explicit iterated tent witness.
+Its exact scope, closest prior work and current extracted-subset verification status are recorded in `evidence/FORMAL_RESULT_ASSESSMENT.md`.
+This is a candidate model-specific formal contribution; the general benefit of depth and the tent-map method are established ideas, so no world-first claim is made.
+
+Alongside it, retain the independently reproduced finite-round query demonstration.
+Its fourth-pass longest reach is 5 under the original rules versus 16 after adding an explicit composition rule and 100 empty workspace entries, with six rounds per pass.
+Show the program and resource changes directly.
+Published LLM-guided mathematical discoveries motivate a capability-centered opening; the page does not claim that this routing theorem explains those discoveries or arbitrary deployed LLMs.
+The earlier limits-led preview is preserved in local commit `5a40e85`.
 
 ## Preview
 
@@ -27,6 +33,7 @@ It preserves existing article and documentation paths without running Lean, down
 
 - `site/`: launch page, replay controls and social image.
 - `demo/`: unchanged supplied interpreter and full trace, plus independent verifier and generated summary.
+- `formal-subset/`: source-mapped isolated dependency subset for the selected hierarchy, with original proof bodies retained.
 - `source/`: unchanged supplied PDF.
 - `preserved/`: byte-for-byte recovered published HTML and original landing page.
 - `evidence/`: public claim ledger, provenance, reproduction instructions, source audits and limitations.
@@ -40,8 +47,8 @@ The original root landing remains available as `original-index.html` in the prev
 ## Reproduction and release
 
 See [reproduction instructions](evidence/REPRODUCE.md), [page claims](evidence/PAGE_CLAIMS.csv), [provenance](evidence/PROVENANCE.json), and [deployment plan](evidence/DEPLOYMENT.md).
-The full-project proof build is not a gate for this scoped symbolic release because the page does not depend on its theorem claims.
-A later theory-centered release needs the exact customized dependency closure and declaration-level checks.
+The full-project proof build remains separate from verification of the selected extracted hierarchy subset and the symbolic demonstration.
+Claims about the wider literal-transformer certificate still need the exact customized dependency closure and declaration-level checks.
 
 After review and a clean source commit, freeze the candidate with:
 

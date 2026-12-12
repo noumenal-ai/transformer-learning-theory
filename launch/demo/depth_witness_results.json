@@ -1,0 +1,906 @@
+{
+  "arithmetic": "Python fractions.Fraction; exact rationals without floating-point rounding",
+  "conditions": [
+    {
+      "arity": 2,
+      "d": 1,
+      "depth": 1,
+      "midpoints": [
+        {
+          "route": 0,
+          "x_den": 4,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 4,
+          "x_num": 3,
+          "y_den": 2,
+          "y_num": 1
+        }
+      ],
+      "points": [
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 0,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 2,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 0
+        }
+      ],
+      "route_changes": 2,
+      "shallower_bound": 1,
+      "shallower_bound_basis": "Source theorem polyRoute_alternations_le; universal bound not verified by this Python illustration",
+      "shallower_depth": 0
+    },
+    {
+      "arity": 2,
+      "d": 1,
+      "depth": 2,
+      "midpoints": [
+        {
+          "route": 0,
+          "x_den": 8,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 8,
+          "x_num": 3,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 8,
+          "x_num": 5,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 8,
+          "x_num": 7,
+          "y_den": 2,
+          "y_num": 1
+        }
+      ],
+      "points": [
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 0,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 4,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 2,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 4,
+          "x_num": 3,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 0
+        }
+      ],
+      "route_changes": 4,
+      "shallower_bound": 3,
+      "shallower_bound_basis": "Source theorem polyRoute_alternations_le; universal bound not verified by this Python illustration",
+      "shallower_depth": 1
+    },
+    {
+      "arity": 2,
+      "d": 1,
+      "depth": 3,
+      "midpoints": [
+        {
+          "route": 0,
+          "x_den": 16,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 16,
+          "x_num": 3,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 16,
+          "x_num": 5,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 16,
+          "x_num": 7,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 16,
+          "x_num": 9,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 16,
+          "x_num": 11,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 16,
+          "x_num": 13,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 16,
+          "x_num": 15,
+          "y_den": 2,
+          "y_num": 1
+        }
+      ],
+      "points": [
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 0,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 8,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 4,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 8,
+          "x_num": 3,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 2,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 8,
+          "x_num": 5,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 4,
+          "x_num": 3,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 8,
+          "x_num": 7,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 0
+        }
+      ],
+      "route_changes": 8,
+      "shallower_bound": 7,
+      "shallower_bound_basis": "Source theorem polyRoute_alternations_le; universal bound not verified by this Python illustration",
+      "shallower_depth": 2
+    },
+    {
+      "arity": 3,
+      "d": 2,
+      "depth": 1,
+      "midpoints": [
+        {
+          "route": 0,
+          "x_den": 6,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 2,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 6,
+          "x_num": 5,
+          "y_den": 2,
+          "y_num": 1
+        }
+      ],
+      "points": [
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 0,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 3,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 3,
+          "x_num": 2,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 1,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        }
+      ],
+      "route_changes": 3,
+      "shallower_bound": 2,
+      "shallower_bound_basis": "Source theorem polyRoute_alternations_le; universal bound not verified by this Python illustration",
+      "shallower_depth": 0
+    },
+    {
+      "arity": 3,
+      "d": 2,
+      "depth": 2,
+      "midpoints": [
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 6,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 5,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 7,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 2,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 11,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 13,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 6,
+          "x_num": 5,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 17,
+          "y_den": 2,
+          "y_num": 1
+        }
+      ],
+      "points": [
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 0,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 9,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 9,
+          "x_num": 2,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 3,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 9,
+          "x_num": 4,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 9,
+          "x_num": 5,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 3,
+          "x_num": 2,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 9,
+          "x_num": 7,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 9,
+          "x_num": 8,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 1,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        }
+      ],
+      "route_changes": 9,
+      "shallower_bound": 8,
+      "shallower_bound_basis": "Source theorem polyRoute_alternations_le; universal bound not verified by this Python illustration",
+      "shallower_depth": 1
+    },
+    {
+      "arity": 3,
+      "d": 2,
+      "depth": 3,
+      "midpoints": [
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 5,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 7,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 6,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 11,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 13,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 5,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 17,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 19,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 7,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 23,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 25,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 2,
+          "x_num": 1,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 29,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 31,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 11,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 35,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 37,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 13,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 41,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 43,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 6,
+          "x_num": 5,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 47,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 49,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 18,
+          "x_num": 17,
+          "y_den": 2,
+          "y_num": 1
+        },
+        {
+          "route": 0,
+          "x_den": 54,
+          "x_num": 53,
+          "y_den": 2,
+          "y_num": 1
+        }
+      ],
+      "points": [
+        {
+          "route": 1,
+          "x_den": 1,
+          "x_num": 0,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 2,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 9,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 4,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 5,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 9,
+          "x_num": 2,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 7,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 8,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 3,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 10,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 11,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 9,
+          "x_num": 4,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 13,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 14,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 9,
+          "x_num": 5,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 16,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 17,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 3,
+          "x_num": 2,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 19,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 20,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 9,
+          "x_num": 7,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 22,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 23,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 9,
+          "x_num": 8,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 27,
+          "x_num": 25,
+          "y_den": 1,
+          "y_num": 1
+        },
+        {
+          "route": 1,
+          "x_den": 27,
+          "x_num": 26,
+          "y_den": 1,
+          "y_num": 0
+        },
+        {
+          "route": 0,
+          "x_den": 1,
+          "x_num": 1,
+          "y_den": 1,
+          "y_num": 1
+        }
+      ],
+      "route_changes": 27,
+      "shallower_bound": 26,
+      "shallower_bound_basis": "Source theorem polyRoute_alternations_le; universal bound not verified by this Python illustration",
+      "shallower_depth": 2
+    }
+  ],
+  "prior_art": [
+    {
+      "author": "Matus Telgarsky",
+      "title": "Benefits of depth in neural networks",
+      "url": "https://proceedings.mlr.press/v49/telgarsky16.html",
+      "year": 2016
+    },
+    {
+      "title": "On the Number of Linear Regions of Deep Neural Networks",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2014/file/fa6f2a469cc4d61a92d96e74617c3d2a-Paper.pdf",
+      "year": 2014
+    }
+  ],
+  "provenance": {
+    "bound_declaration": "polyRoute_alternations_le",
+    "implementation_sha256": "d7b873d6db24d44dc852500511aaba1264d45b53aa09c89177b5cb148a6c0efd",
+    "map_declarations": [
+      "polyLap",
+      "polyLapIndex",
+      "polyTentMap"
+    ],
+    "route_declarations": [
+      "polyTentRoute_eq",
+      "polyTentRoute_on_grid"
+    ],
+    "separation_declaration": "polyDepthGrade_ssubset_succ",
+    "source_commit": "a8f9406f50220faa43eb70f73d4c3be00c098bec",
+    "source_file": "TLT_Proofs/TemperedDesignLaw/PolyDepthSeparation.lean",
+    "source_url": "https://github.com/Zetetic-Dhruv/transformer-learning-theory/blob/a8f9406f50220faa43eb70f73d4c3be00c098bec/TLT_Proofs/TemperedDesignLaw/PolyDepthSeparation.lean"
+  },
+  "route_convention": "route 0 when final value >= 1/2; route 1 otherwise; ties choose 0",
+  "schema_version": 1,
+  "scope": "Exact rational evaluation of six finite tent-map witnesses; not a universal proof or a trained-transformer experiment",
+  "verification": {
+    "grid_points_checked": 59,
+    "method": "Independent parity oracle on grid points; midpoint value and exact interpolation checks",
+    "midpoints_checked": 53,
+    "universal_shallower_bound_proved_by_this_script": false
+  }
+}

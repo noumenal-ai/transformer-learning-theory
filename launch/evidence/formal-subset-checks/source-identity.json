@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "operation": "verify",
+  "files": 19,
+  "unchanged_complete_modules": 9,
+  "modules_with_imports_only_changed": 1,
+  "modules_with_terminal_whitespace_only_changed": 1,
+  "exact_support_extracts": 2,
+  "source_commit": "a8f9406f50220faa43eb70f73d4c3be00c098bec"
+}

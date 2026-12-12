@@ -1,10 +1,9 @@
 {
   "date": "2026-12-12",
-  "page_content_groups": 13,
-  "sentence_and_dynamic_claim_rows": 61,
+  "page_content_groups": 22,
+  "sentence_and_dynamic_claim_rows": 93,
   "unmapped_data_claim_groups": [],
   "required_evidence_fields_complete": true,
-  "new_page_em_dash_count": 0,
-  "html_sha256": "b360a7fc363a54786cc1ce0a2b9c30a7a64693e674b8a908ed31b5b9f4eb54b2",
-  "note": "Evidence mapping reviewed against exact sentences and dynamic metric templates. Historical artifacts retained unchanged."
+  "html_sha256": "b65c98df554b468cf2824febadf213dee4fd9231389ab0d675544a5ca6743fec",
+  "note": "RC2 two-asset framing. Exact formal status maps to separate proof record; finite witness counts do not establish the universal bound."
 }

@@ -1,6 +1,6 @@
 {
   "pipeline_tests": {
-    "count": 14,
+    "count": 16,
     "status": "PASS",
     "log": "pipeline-tests.txt"
   },
@@ -27,5 +27,14 @@
     "status": "PASS after six reproduced guard defects were fixed",
     "before_fix_log": "safety-guard-repro.txt",
     "review": "SAFETY_REVIEW.md"
+  },
+  "formal_source_export": {
+    "status": "PASS",
+    "public_path": "formal-subset/",
+    "cache_and_git_metadata_excluded": true,
+    "committed_source_equality_enforced": true,
+    "deterministic_download": "formal-subset.tar.gz",
+    "normalized_archive_metadata": true,
+    "real_export_check": "formal-export.json"
   }
 }

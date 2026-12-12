@@ -1,0 +1,23 @@
+{
+  "stage": "build",
+  "command": [
+    "mise",
+    "exec",
+    "ubi:leanprover/elan",
+    "--",
+    "elan",
+    "run",
+    "leanprover/lean4:v4.29.0",
+    "lake",
+    "build",
+    "Audit"
+  ],
+  "directory": "launch/formal-subset",
+  "exit_code": 1,
+  "timed_out": false,
+  "wall_limit_seconds": 600,
+  "elapsed_seconds": 1.06,
+  "lean_num_threads": 2,
+  "paid_compute_used": false,
+  "status": "FAILED"
+}

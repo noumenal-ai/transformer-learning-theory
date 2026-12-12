@@ -1,0 +1,40 @@
+$ mise exec ubi:leanprover/elan -- elan run leanprover/lean4:v4.29.0 lake env lean -j2 Audit.lean
+TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ (d L : ℕ) (hd : 1 ≤ d) :
+  TLT.TemperedDesignLaw.polyDepthGrade d L ⊂ TLT.TemperedDesignLaw.polyDepthGrade d (L + 1)
+'TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.polyDepthGrade_succ_subset {d L : ℕ} :
+  TLT.TemperedDesignLaw.polyDepthGrade d L ⊆ TLT.TemperedDesignLaw.polyDepthGrade d (L + 1)
+'TLT.TemperedDesignLaw.polyDepthGrade_succ_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade (d L : ℕ) :
+  TLT.TemperedDesignLaw.polyTentRouteFn d L ∈ TLT.TemperedDesignLaw.polyDepthGrade d L
+'TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade (d L : ℕ) (hd : 1 ≤ d) :
+  TLT.TemperedDesignLaw.polyTentRouteFn d (L + 1) ∉ TLT.TemperedDesignLaw.polyDepthGrade d L
+'TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.polyRoute_alternations_le {d L : ℕ} (hd : 1 ≤ d)
+  (layers : Fin L → TLT.TemperedDesignLaw.PolyMuxLayer d 1)
+  (rs : Fin 2 → TLT.TemperedDesignLaw.MuxHierarchy.AffineFunctional 1) {M : ℕ} (pts : Fin (M + 1) → ℝ)
+  (hinc : TLT.TemperedDesignLaw.MuxHierarchy.Increasing pts) :
+  (TLT.TemperedDesignLaw.MuxHierarchy.seqChanges fun k =>
+      TLT.TemperedDesignLaw.polyCascadeRoute { layers := layers } rs fun x => pts k) ≤
+    (d + 1) ^ (L + 1) - 1
+'TLT.TemperedDesignLaw.polyRoute_alternations_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.polyTentRoute_alternations_eq (d L : ℕ) :
+  (TLT.TemperedDesignLaw.MuxHierarchy.seqChanges fun k =>
+      TLT.TemperedDesignLaw.polyCascadeRoute (TLT.TemperedDesignLaw.polyTentCascade d L)
+        TLT.TemperedDesignLaw.polyTentRouteScores fun x => TLT.TemperedDesignLaw.polyGrid d L k) =
+    (d + 1) ^ L
+'TLT.TemperedDesignLaw.polyTentRoute_alternations_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure TLT.TemperedDesignLaw.PolyMuxLayer (d D : ℕ) : Type
+number of parameters: 2
+fields:
+  TLT.TemperedDesignLaw.PolyMuxLayer.Mcommon : Fin D → Fin D → ℝ
+  TLT.TemperedDesignLaw.PolyMuxLayer.gateLin : Fin (d + 1) → Fin D → ℝ
+  TLT.TemperedDesignLaw.PolyMuxLayer.gateConst : Fin (d + 1) → ℝ
+  TLT.TemperedDesignLaw.PolyMuxLayer.branches : Fin (d + 1) → TLT.TemperedDesignLaw.MuxHierarchy.AffineSelfMap D
+constructor:
+  TLT.TemperedDesignLaw.PolyMuxLayer.mk {d D : ℕ} (Mcommon : Fin D → Fin D → ℝ) (gateLin : Fin (d + 1) → Fin D → ℝ)
+    (gateConst : Fin (d + 1) → ℝ) (branches : Fin (d + 1) → TLT.TemperedDesignLaw.MuxHierarchy.AffineSelfMap D) :
+    TLT.TemperedDesignLaw.PolyMuxLayer d D
+def TLT.TemperedDesignLaw.polyDepthGrade : ℕ → ℕ → Set ((Fin 1 → ℝ) → Fin 2) :=
+fun d L => {f | ∃ layers routeScores, f = TLT.TemperedDesignLaw.polyCascadeRoute { layers := layers } routeScores}

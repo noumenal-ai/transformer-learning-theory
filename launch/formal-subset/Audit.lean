@@ -1,0 +1,22 @@
+import TLT_Proofs.TemperedDesignLaw.PolyDepthSeparation
+
+#check TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ
+#print axioms TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ
+
+#check TLT.TemperedDesignLaw.polyDepthGrade_succ_subset
+#print axioms TLT.TemperedDesignLaw.polyDepthGrade_succ_subset
+
+#check TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade
+#print axioms TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade
+
+#check TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade
+#print axioms TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade
+
+#check TLT.TemperedDesignLaw.polyRoute_alternations_le
+#print axioms TLT.TemperedDesignLaw.polyRoute_alternations_le
+
+#check TLT.TemperedDesignLaw.polyTentRoute_alternations_eq
+#print axioms TLT.TemperedDesignLaw.polyTentRoute_alternations_eq
+
+#print TLT.TemperedDesignLaw.PolyMuxLayer
+#print TLT.TemperedDesignLaw.polyDepthGrade

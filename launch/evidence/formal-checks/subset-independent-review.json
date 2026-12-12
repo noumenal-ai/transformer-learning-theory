@@ -1,0 +1,70 @@
+{
+  "axioms": {
+    "TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyDepthGrade_succ_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyRoute_alternations_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRoute_alternations_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "checked_date": "2026-12-12",
+  "declarations": [
+    "TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ",
+    "TLT.TemperedDesignLaw.polyDepthGrade_succ_subset",
+    "TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade",
+    "TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade",
+    "TLT.TemperedDesignLaw.polyRoute_alternations_le",
+    "TLT.TemperedDesignLaw.polyTentRoute_alternations_eq"
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.29.0",
+  "mathlib_commit": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+  "ordinary_premises": "All-depth strictness has only d,L:Nat and hd:1<=d; full family definitions inspected. Witness membership/nonmembership and bound signatures match pinned source.",
+  "proof_limits": "No guarantee of statistical novelty, trained-model performance, finite-precision execution or the rest of the proof library.",
+  "reviewed_artifact_sha256": {
+    "launch/evidence/formal-subset-checks/build.json": "7aff4bb2b8aa8f1dfc5b1fc065f3840828492cec69938d243775a004f5386827",
+    "launch/evidence/formal-subset-checks/build.log": "0afff443293f01775eb4a06819ab6966865677e552f7a6c3651de137f343cd4d",
+    "launch/evidence/formal-subset-checks/report.json": "8d7824bbe60826f223df3194314e257ce8202737cd68b4af319afac32faeed54",
+    "launch/evidence/formal-subset-checks/report.log": "fe28b68a177db86597052bcc3870e2a1635cf68ca5c76ebc113997fff8e7cd8a",
+    "launch/formal-subset/Audit.lean": "45d8e7c31ec82b6248b583d71cc405c1ee5722f37e240508eeca39e2856d6409",
+    "launch/formal-subset/LaunchSupport.lean": "505935940d7c7bf75c12448054cca0ded922f03b9ea186186991eb6544c82a69",
+    "launch/formal-subset/SOURCE_MAP.json": "954c5243fa242fc26762b1af7626a9f7d4264f5f648553b840732128e14653ed",
+    "launch/formal-subset/TLT_Proofs/TemperedDesignLaw/MuxDepthLadder.lean": "82a5a2ebcb88edd6d6a42f24b47d43926ac27d56cee3bf442eca537ada82ebd9",
+    "launch/formal-subset/lakefile.lean": "4628b8a719677adc74ba4e57ffd9c714c69294f3f16e60ac38c175155cfd0a46"
+  },
+  "scope": "Rechecked extracted dependency subset; original full import closure not rebuilt",
+  "source_commit": "a8f9406f50220faa43eb70f73d4c3be00c098bec",
+  "source_integrity": "9 full files unchanged; 1 imports-only change; 1 terminal-blank-newline-only normalization after closed namespace; 2 exact support blocks; original namespaces, noncomputable section and autoImplicit=false preserved",
+  "status": "PASS",
+  "terminal_whitespace_review": {
+    "bytes_removed": 1,
+    "declaration_definition_or_proof_body_changes": 0,
+    "diff_check": "git diff HEAD --check passed",
+    "removed_location": "after the final namespace end",
+    "source": "TLT_Proofs/TemperedDesignLaw/MuxDepthLadder.lean",
+    "status": "PASS"
+  }
+}

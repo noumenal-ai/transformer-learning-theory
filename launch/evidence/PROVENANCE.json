@@ -1,7 +1,7 @@
 {
   "prepared_date": "2026-12-12",
   "timezone": "Asia/Calcutta",
-  "candidate": "RC1",
+  "candidate": "RC2",
   "status": "Local candidate; no repository transfer, remote publication or submission performed",
   "company_organization": "https://github.com/noumenal-ai",
   "source_repository": "https://github.com/Zetetic-Dhruv/transformer-learning-theory",
@@ -71,6 +71,18 @@
     "CITATION.cff": {
       "sha256": "0a61539a88a51a2b93cc181a05675de3f85be7ee91d5ccf14cb636b5c7df0411",
       "bytes": 707
+    },
+    "launch/demo/depth_witness.py": {
+      "sha256": "d7b873d6db24d44dc852500511aaba1264d45b53aa09c89177b5cb148a6c0efd",
+      "bytes": 8755
+    },
+    "launch/demo/depth_witness_results.json": {
+      "sha256": "f792ac52d311313b344714858cfb6dd9e3f5a9b41da176c3802a1172058b3142",
+      "bytes": 18436
+    },
+    "launch/formal-subset/SOURCE_MAP.json": {
+      "sha256": "954c5243fa242fc26762b1af7626a9f7d4264f5f648553b840732128e14653ed",
+      "bytes": 5329
     }
   },
   "preservation": {
@@ -82,7 +94,7 @@
     "git_bundle_sha256": "816dd5041ba7f595e218e6eae6833aa9aeee75c0d4501f015a58081e44a94a4f"
   },
   "pdf_html_identity": "Distinct artifacts; shared authoring source and identical version not established",
-  "formal_build": "No successful full-project build or fresh axiom report claimed; see FORMAL_AUDIT.md",
+  "formal_build": "PASS for selected extracted routing-hierarchy subset; original full project remains unreproduced.",
   "compute": "CPU-only local demonstration and website checks; no paid compute or model APIs",
   "credit": "Original research/software and copyright: Dhruv Gupta; original LICENSE and CITATION.cff retained; company hosting separate from authorship",
   "formal_dependency_recovery": {
@@ -90,5 +102,75 @@
     "missing_custom_module": "NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean",
     "replacement_accepted": false
   },
-  "local_toolchain_change": "Pinned Lean 4.29 installed through existing mise-managed elan; incomplete ignored dependency cache; proof compilation did not complete."
+  "local_toolchain_change": "Pinned Lean4.29 installed through existing mise-managed elan; pinned public Mathlib/ProofWidgets cache fetched for isolated CPU proof check; original full project closure not replaced.",
+  "framing": "Constructive capability and scoped limits; Transformer Learning Theory and Presentation and Query are first-class assets with distinct evidence paths.",
+  "previous_local_preview_commit": "5a40e85",
+  "selected_formal_result": "TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ; exact routing family, no priority claim",
+  "selected_formal_check": {
+    "status": "PASS: rechecked extracted dependency subset",
+    "source_commit": "a8f9406f50220faa43eb70f73d4c3be00c098bec",
+    "lean_toolchain": "leanprover/lean4:v4.29.0",
+    "mathlib_commit": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+    "whole_original_import_graph_rebuilt": false,
+    "private_TorchLean_used_or_substituted": false,
+    "selected_declarations": {
+      "TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TLT.TemperedDesignLaw.polyDepthGrade_succ_subset": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TLT.TemperedDesignLaw.polyRoute_alternations_le": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "TLT.TemperedDesignLaw.polyTentRoute_alternations_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "all_selected_axioms_standard_only": true,
+    "declaration_or_proof_body_changes": 0,
+    "extraction": {
+      "whole_identical_modules": 9,
+      "imports_only_modified_modules": 1,
+      "exact_support_blocks": 2,
+      "source_map": "../../formal-subset/SOURCE_MAP.json",
+      "terminal_whitespace_only_modified_modules": 1,
+      "terminal_normalization": "MuxDepthLadder.lean: remove one surplus newline after final namespace; all declaration/definition/proof bytes unchanged"
+    },
+    "final_build_elapsed_seconds": 15.86,
+    "report_elapsed_seconds": 2.57,
+    "wall_limit_per_stage_seconds": 600,
+    "compiler_threads": 2,
+    "selected_module_scheduling": "sequential",
+    "compute": "local CPU; no paid resources or model APIs",
+    "initial_resolved_failures": [
+      "ProofWidgets release assets were omitted on first cache attempt; fetched exact standard release assets",
+      "Original noncomputable section context was omitted from support wrapper; restored without changing declaration bodies",
+      "Staged whitespace check flagged a surplus EOF blank line in original MuxDepthLadder copy; generator now normalizes only that terminal newline and explicitly records the difference"
+    ],
+    "verification_logs": {
+      "build": "build.log",
+      "signatures_and_axioms": "report.log",
+      "source_identity": "source-identity.json"
+    },
+    "public_wording": "For every d >= 1 and depth L, the specified one-dimensional (d+1)-branch routing family has a strict depth hierarchy, witnessed by an explicit tent route. The dependency subset was rechecked in Lean; this does not certify a pretrained transformer or the full original project."
+  }
 }

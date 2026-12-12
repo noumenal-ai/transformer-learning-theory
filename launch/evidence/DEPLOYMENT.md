@@ -24,6 +24,9 @@ There are 5,214 files in that snapshot, totaling 658,336,722 bytes before the ne
 The unchanged original landing page is available at `original-index.html`, keeping its relative paths usable.
 The article remains at `presentation-and-query/index.html` and the technical documentation remains under `docs/`.
 The builder checks the SHA-256 of all 5,213 preserved files and refuses an overlay that changes any of them.
+The `formal-subset/` route exports only Lean source and allowlisted reproduction/package metadata.
+The same allowlist produces a deterministic `formal-subset.tar.gz` download with normalized ownership, permissions and timestamps.
+Its `.lake` caches and Git metadata are excluded, and every exported file must match the committed source during release preparation.
 It includes the original `LICENSE` and `CITATION.cff`, the supplied PDF at `research/presentation-and-query.pdf`, and the demo and evidence records.
 
 `release-manifest.json` records the source commit, dirty-checkout status, audited published base, and SHA-256 of every output file except the manifest itself.
@@ -55,7 +58,7 @@ A trailing-slash redirect defect was reproduced through HTTP before fixing the p
 `release-checks/subpath-redirect-repro.txt` is the expected failing pre-fix reproduction; `release-checks/pipeline-tests.txt` is the final passing run.
 
 The final local safety review added six failing fixture reproductions before fixing output ownership and archive-validation gaps.
-The final suite contains 14 passing tests.
+The final suite contains 16 passing tests.
 See `release-checks/SAFETY_REVIEW.md` for the precise remaining concurrency and publication limits.
 
 ## Freeze the reviewed release candidate
@@ -127,4 +130,4 @@ This avoids changing the existing article's hosting or source ownership.
 The local clone is the preparation space; no public fork is needed for private review.
 
 The final authorization should identify the chosen ownership route, destination repository/Pages configuration, and reviewed archive hash.
-Journal submission, acceptance, GPU experiments and the missing wider proof closure are not deployment prerequisites for the narrow symbolic demonstration presented on this page.
+Journal submission, acceptance, GPU experiments and the missing wider proof closure are not deployment prerequisites for the scoped formal-subset result and symbolic demonstration presented on this page.

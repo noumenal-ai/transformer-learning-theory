@@ -4,9 +4,11 @@ Checked 12 December 2026.
 The public source revision is `a8f9406f50220faa43eb70f73d4c3be00c098bec`.
 The published article revision is `c91df02f609199f8a1d32637d73771c8b63d4afa`.
 Both match the preparation packet.
-This is a declaration-and-definition audit, not a fresh certification of the proof library.
-The launch's central evidence should remain the independently reproduced symbolic interpreter.
-None of the formal claims below is needed to reproduce that illustration.
+This combines a declaration-and-definition audit with a successful recheck of the extracted routing-hierarchy dependency subset.
+The full original proof library has not been rebuilt.
+The launch should present the constructive routing-depth hierarchy as a first-class formal asset alongside the independently reproduced symbolic interpreter.
+The two establish different scoped results; neither is a verification of the broader claims about pretrained models.
+See `FORMAL_RESULT_ASSESSMENT.md` for the constructive witness, comparative selection and novelty limits.
 
 ## Exact dependency recovery
 
@@ -30,30 +32,50 @@ This bounded search does not prove that equivalent results do not exist under ot
 
 ## Build and axiom status
 
+### Selected routing hierarchy: rechecked extracted dependency subset
+
+The selected source declarations and their required proof dependency subset were rechecked using Lean 4.29.0 and Mathlib `8a178386ffc0f5fef0b77738bb5449d50efeea95`.
+The final build passed in 15.86 seconds after dependency caching, with selected modules scheduled sequentially and the compiler explicitly capped at two threads.
+The separate declaration/axiom report passed in 2.57 seconds.
+All six selected declarations reported exactly `propext`, `Classical.choice` and `Quot.sound`.
+There was no `sorryAx` or custom axiom in those reports.
+
+Independent review compared the extracted source to the original Git revision, the actual printed theorem signatures to the intended claims, and the printed layer/grade definitions to the stated model.
+Nine complete modules are byte-identical; one module changes only imports; one removes a surplus terminal newline after the final namespace; two support blocks retain their original text, namespaces and `noncomputable` context.
+The original `autoImplicit := false` package setting is retained.
+No theorem statement, definition body, proof body or ordinary premise was weakened or replaced.
+
+The strict-inclusion declaration has `d L : Nat` and `1 ≤ d`; its definition-level restrictions remain essential to the prose.
+The other checked declarations cover depth monotonicity, witness membership, witness nonmembership, the universal alternation bound and the witness's exact alternation count.
+The original full import graph was not rebuilt, and the customized TorchLean dependency was neither used nor substituted.
+The result certifies this extracted routing proof subset, not the executed transformer implementation or the full library.
+
+Evidence: `formal-subset-checks/RESULT.json`, `formal-subset-checks/build.log`, `formal-subset-checks/report.log`, the extraction's `SOURCE_MAP.json`, and `formal-checks/subset-independent-review.json`.
+The first subset attempt exposed missing standard ProofWidgets release assets; these were fetched.
+A subsequent code-generation failure exposed omitted original `noncomputable section` context in the support wrapper; that context was restored without changing declaration bodies.
+Both resolved failures remain in the check logs.
+A final staged whitespace check identified a surplus terminal blank line in the generated `MuxDepthLadder` copy.
+The generator removes that single newline after the final namespace, with the difference recorded in `SOURCE_MAP.json`; the original source and all mathematical content remain unchanged.
+The final build, axiom report and `git diff HEAD --check` passed after this normalization.
+
+### Original project attempt: exact execution dependency still unavailable
+
 Initially the existing mise-managed elan installation had Lean 4.31.0, while `lean` and `lake` were not on PATH.
-The command below caused elan to install the exact Lean 4.29.0 toolchain, then Lake began cloning Mathlib:
+This command installed Lean 4.29.0 through the existing elan manager, then began cloning Mathlib:
 
 ```sh
 elan run leanprover/lean4:v4.29.0 lake build TLT_Proofs.Capacity.Discretization.DyadicNumericalBase
 ```
 
-The dependency download was stopped before compilation because the original project's dependency resolution still requires the missing customized TorchLean checkout.
-Exit status was 143 from this deliberate termination.
-No proof result or successful build is claimed.
-No `.lean` source, package pin or generated manifest was changed.
-Lean 4.29.0 is now installed through the existing elan toolchain manager; the incomplete ignored `.lake` cache can be reused or removed later.
+That initial dependency download was deliberately stopped before compilation because the original project still references the unavailable customized TorchLean checkout.
+Exit status was 143; this original-project attempt establishes no successful proof result.
+No original `.lean` source, package pin or generated manifest was changed.
+The incomplete ignored root `.lake` cache may be reused or removed later.
 No GPU, cloud instance, model API or paid experiment was used.
 
-`formal-checks/PrintAxioms.lean` records the actual public declarations to inspect after the original closure is recovered.
-The intended command is:
-
-```sh
-elan run leanprover/lean4:v4.29.0 lake env lean launch/evidence/formal-checks/PrintAxioms.lean
-```
-
-No fresh axiom output was obtained.
+`formal-checks/PrintAxioms.lean` retains the broader original-declaration review target for after that dependency is recovered.
+No fresh axiom report was obtained for the blocked literal-execution certificate or the other broader targets in that file.
 An axiom report alone would still leave every ordinary theorem argument, including the operating-regime assumptions below, to be checked against the public wording.
-A smaller proof target is unnecessary for the central symbolic claim, and this audit does not substitute an unrelated easy theorem for the missing result.
 
 ## C02 and C03: pooled refinement and the numerical example
 
@@ -81,9 +103,11 @@ Pairwise score comparisons cancel the common quadratic term.
 The parameter `d` therefore controls arity here, rather than the maximum degree of arbitrary polynomial scores.
 The final theorem `TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ` at line 1270 states strict inclusion of the defined one-dimensional route classes at depths `L` and `L + 1`, for `1 ≤ d`.
 The source constructs an iterated `(d + 1)`-ary tent witness and uses a line-alternation bound.
-Permitted wording after a fresh build is a strict depth hierarchy for this specified common-quadratic, affine-branch routing family.
+Permitted wording is a strict depth hierarchy for this specified common-quadratic, affine-branch routing family, rechecked in the extracted dependency subset.
 A general degree-d polynomial hierarchy or a pretrained-transformer reasoning limit is not established by that signature.
-Status: source-inspected; not freshly built; excluded from the central page claim.
+Status: rechecked extracted dependency subset; selected as a primary formal asset with explicit scope; see `formal-subset-checks/RESULT.json`.
+The independent review confirms original source identity, restored compilation context, matching actual theorem signatures and standard-only axiom reports.
+The original full transformer execution closure remains unavailable.
 
 ## C11: literal float32 certificate is conditional, with an inhabitation concern
 
@@ -163,11 +187,12 @@ The different exchange-law paper's LaTeX source does not establish the uploaded 
 
 ## Minimum remaining formal inputs
 
-These are optional for the narrowed symbolic release and required only before promoting the corresponding formal claims.
+These inputs are required only before promoting the corresponding blocked formal claims.
+The selected isolated routing hierarchy has its own reproduction path, and the symbolic illustration has no Lean dependency.
 
 - Export the customized TorchLean checkout including changes beyond public base `60e3f151bc537cacf4b3fbe17ab03b98efcee447`, with its full revision and dependency pins.
 - For C02/C03/C15, provide the exact public declaration map and authorized versioned source for the manuscript's pooled-retrieval and finite-store claims.
 - For C11, establish a nonempty `ExecAttnLitNormal` regime, including the zero-at-maximum shift case, before quoting the bundle as an operational certificate.
 - Provide the LaTeX/bibliography/figures/build recipe for the supplied PDF if a maintained or corrected manuscript is to be generated.
 
-Journal submission, large-model evaluations and broad theorem-library rebuilds are not blockers for an explicitly scoped symbolic-illustration release.
+Journal submission, large-model evaluations and broad theorem-library rebuilds are not blockers for a release that states the exact scope and verification status of its selected formal result and symbolic illustration.

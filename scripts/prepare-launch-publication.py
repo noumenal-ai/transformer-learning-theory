@@ -23,13 +23,14 @@ def validate_release_inputs(commit: str) -> None:
     """Require every copied input to match its committed Git blob, including ignored files."""
     input_paths = ('launch/site', 'launch/demo', 'launch/evidence',
                    'launch/source/presentation-and-query.pdf', 'LICENSE', 'CITATION.cff')
-    entries = builder.git('ls-tree', '-r', '-z', commit, '--', *input_paths)
+    entries = builder.git('ls-tree', '-r', '-z', commit, '--', *input_paths, 'launch/formal-subset')
     expected = {}
     for entry in entries.split('\0'):
         if entry:
             metadata, name = entry.split('\t', 1)
             expected[name] = metadata.split()[2]
-    for input_path in input_paths:
+    formal_inputs = [str(path.relative_to(builder.ROOT)) for path in builder.public_formal_inputs()]
+    for input_path in (*input_paths, *formal_inputs):
         source = builder.ROOT / input_path
         paths = list(source.rglob('*')) if source.is_dir() else [source]
         for path in paths:

@@ -6,7 +6,7 @@ No actual publish command or network mutation was performed.
 ## Reproduced and fixed
 
 The six expected failures in `safety-guard-repro.txt` were reproduced in isolated temporary Git repositories before changing their guards.
-The final 14-test suite passes in `pipeline-tests.txt`.
+The final 16-test suite passes in `pipeline-tests.txt`.
 
 - A build output symlink could previously be followed into its target; an explicit output symlink is now rejected before resolving its path.
 - A symlinked marker could previously make an unrelated directory look owned; ownership now requires a regular nonsymlink marker with the exact expected bytes.

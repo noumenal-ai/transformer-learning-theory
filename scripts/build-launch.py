@@ -3,6 +3,7 @@
 from __future__ import annotations
 import argparse
 import hashlib
+import gzip
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -70,6 +71,32 @@ def copy_input(source: Path, destination: Path) -> None:
         raise RuntimeError(f'Missing launch input: {source}')
 
 
+def public_formal_inputs() -> list[Path]:
+    """Allowlist proof sources and package metadata; never export build caches or Git data."""
+    base = ROOT / 'launch/formal-subset'
+    if base.is_symlink():
+        raise RuntimeError('Formal source directory must not be a symlink')
+    if not base.exists():
+        return []
+    metadata = {'README.md', 'SOURCE_MAP.json', 'lean-toolchain', 'lake-manifest.json',
+                'LICENSE', 'CITATION.cff', '.gitignore'}
+    result = []
+    for directory, directories, filenames in os.walk(base):
+        directories[:] = sorted(name for name in directories if name not in {'.lake', '.git', '__pycache__'})
+        for name in directories:
+            if (Path(directory) / name).is_symlink():
+                raise RuntimeError(f'Symlink not allowed in formal source: {name}')
+        for name in sorted(filenames):
+            path = Path(directory) / name
+            relative = path.relative_to(base)
+            if path.suffix == '.lean' or (len(relative.parts) == 1 and path.name in metadata):
+                if path.is_symlink():
+                    raise RuntimeError(f'Symlink not allowed in formal source: {relative}')
+                if path.is_file():
+                    result.append(path)
+    return result
+
+
 def build(output: Path) -> dict:
     if output.is_symlink():
         raise RuntimeError('Build output must not be a symlink')
@@ -95,6 +122,23 @@ def build(output: Path) -> dict:
         copy_input(ROOT / 'launch/site', stage)
         copy_input(ROOT / 'launch/demo', stage / 'demo')
         copy_input(ROOT / 'launch/evidence', stage / 'evidence')
+        formal_sources = public_formal_inputs()
+        for formal_source in formal_sources:
+            copy_input(formal_source, stage / 'formal-subset' / formal_source.relative_to(ROOT / 'launch/formal-subset'))
+        if formal_sources:
+            with (stage / 'formal-subset.tar.gz').open('wb') as raw:
+                with gzip.GzipFile(filename='', mode='wb', fileobj=raw, mtime=0) as zipped:
+                    with tarfile.open(fileobj=zipped, mode='w|') as archive:
+                        for source in formal_sources:
+                            relative = source.relative_to(ROOT / 'launch/formal-subset')
+                            exported = stage / 'formal-subset' / relative
+                            info = archive.gettarinfo(str(exported), arcname='formal-subset/' + relative.as_posix())
+                            info.uid = info.gid = 0
+                            info.uname = info.gname = ''
+                            info.mtime = 0
+                            info.mode = 0o644
+                            with exported.open('rb') as stream:
+                                archive.addfile(info, stream)
         copy_input(ROOT / 'launch/source/presentation-and-query.pdf', stage / 'research/presentation-and-query.pdf')
         for name in ('LICENSE', 'CITATION.cff'):
             copy_input(ROOT / name, stage / name)

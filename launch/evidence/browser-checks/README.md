@@ -6,13 +6,16 @@ Run the local build and preview server, then execute:
 node scripts/tests/launch-browser.mjs
 ```
 
-The script reads the checked demo summary and compares all five scenarios and four passes against the displayed metrics.
+The script reads the checked demo summary and compares all five query scenarios and four passes against the displayed metrics.
+It also checks all six constructive-witness combinations against their exact rational data, including route changes, source-theorem bounds, sample counts, and accessible chart descriptions.
 It checks scenario reset, correct and incorrect predictions, replay, keyboard controls, responsive widths, reduced motion, disabled JavaScript, failed data fetches, local link targets, and a project-style `/review-candidate/` base path.
 The base-path fixture starts a temporary loopback-only server on port 8001 and closes it when finished.
 The primary preview server remains under the caller's control.
+Native witness selectors are exercised with keyboard type-ahead and Tab; the query range and buttons are also operated by keyboard.
+Witness controls remain disabled during loading, and blocked witness fetches preserve the static example and leave the independent query replay available.
 
 The latest machine-readable outcome is [results.json](results.json).
-The screenshots show the default composition-rule-plus-100-entries scenario after revealing pass four.
+The screenshots show the three-branch, two-layer constructive witness and the composition-rule-plus-100-entries query scenario after revealing pass four.
 The desktop viewport is 1440 by 1000 CSS pixels, the phone viewport is 390 by 844, and the narrow phone viewport is 320 by 700.
 Each screenshot captures the full page.
 

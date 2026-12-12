@@ -27,12 +27,14 @@
   },
   "uploaded_pdf_sha256": "7abf2614e3da61a95c59e5c9e29dc39ed4ee498a1e7ea1d7e76c372591b2dd98",
   "pdf_authoring_source": "Not identified in public main or fetched history; machine_card/THE_MACHINE.tex is a different document.",
-  "axiom_report": "Not obtained; see FORMAL_AUDIT.md for build prerequisite failure.",
+  "axiom_report": "Original broad targets remain unchecked; extracted routing subset now rechecked with six standard-only axiom reports.",
   "formal_build": {
     "command": "elan run leanprover/lean4:v4.29.0 lake build TLT_Proofs.Capacity.Discretization.DyadicNumericalBase",
     "status": "Stopped during Mathlib dependency clone before compilation because exact customized TorchLean remains missing.",
     "exit_code": 143,
     "toolchain_installed": "leanprover/lean4:v4.29.0",
     "successful_proof_build": false
-  }
+  },
+  "selected_subset_result": "../formal-subset-checks/RESULT.json",
+  "independent_review": "subset-independent-review.json"
 }

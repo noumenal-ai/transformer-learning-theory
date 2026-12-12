@@ -23,6 +23,7 @@ const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE || (existsSync
 const browser = await playwright.chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
 const base = new URL(process.env.LAUNCH_PREVIEW_URL || 'http://127.0.0.1:8000/');
 const expected = JSON.parse(await readFile(path.join(root, 'launch/demo/summary.json'), 'utf8'));
+const witnessExpected = JSON.parse(await readFile(path.join(root, 'launch/demo/depth_witness_results.json'), 'utf8'));
 const report = { status: 'running', browser: await browser.version(), viewport_checks: [], checks: [], failures: [], console_errors: [], page_errors: [], external_requests: [] };
 let server;
 
@@ -41,6 +42,7 @@ async function loaded(page, url = base.href) {
   const response = await page.goto(url);
   assert.equal(response.status(), 200);
   await page.waitForFunction(() => !document.getElementById('scenario').disabled);
+  await page.waitForFunction(() => !document.getElementById('witness-arity').disabled);
 }
 async function selectReveal(page, index = 3, prediction) {
   await page.locator('#scenario').selectOption(String(index));
@@ -53,6 +55,16 @@ async function assertValues(page, record) {
   }
   assert.equal(await page.locator('#previous').isDisabled(), record.pass === 1);
   assert.equal(await page.locator('#next').isDisabled(), record.pass === 4);
+}
+async function assertWitness(page, arity, depth) {
+  const condition = witnessExpected.conditions.find(row => row.arity === arity && row.depth === depth);
+  assert.equal((await page.locator('#witness-changes').textContent()).trim(), String(condition.route_changes));
+  assert.equal((await page.locator('#witness-bound').textContent()).trim(), `≤ ${condition.shallower_bound}`);
+  const chart = page.locator('#witness-chart svg');
+  assert.equal(await chart.getAttribute('role'), 'img');
+  assert.equal(await chart.getAttribute('aria-label'), `Tent function composed ${depth} times with ${arity} branches. Its threshold route changes ${condition.route_changes} times on the exact grid.`);
+  assert.equal(await chart.locator('circle').count(), condition.points.length);
+  assert.equal((await chart.locator('polyline').getAttribute('points')).trim().split(/\s+/).length, condition.points.length);
 }
 
 try {
@@ -68,6 +80,29 @@ try {
     page.on('console', message => { if (message.type() === 'error') report.console_errors.push(message.text()); });
     page.on('request', request => { if (new URL(request.url()).origin !== base.origin) report.external_requests.push(request.url()); });
     await loaded(page);
+
+    await check('all six constructive witness configurations match exact saved data', async () => {
+      for (const condition of witnessExpected.conditions) {
+        await page.locator('#witness-arity').selectOption(String(condition.arity));
+        await page.locator('#witness-depth').selectOption(String(condition.depth));
+        await assertWitness(page, condition.arity, condition.depth);
+      }
+      return { configurations: 6, metrics: ['observed route changes', 'source theorem bound', 'accessible chart label', 'sample count'] };
+    });
+
+    await check('constructive witness selectors work by keyboard', async () => {
+      await page.locator('#witness-arity').selectOption('3');
+      await page.locator('#witness-depth').selectOption('2');
+      await page.locator('#witness-arity').focus();
+      await page.keyboard.press('2');
+      await assertWitness(page, 2, 2);
+      await page.keyboard.press('Tab');
+      assert.equal(await page.evaluate(() => document.activeElement.id), 'witness-depth');
+      await page.keyboard.press('3');
+      await assertWitness(page, 2, 3);
+      await page.locator('#witness-arity').selectOption('3');
+      await page.locator('#witness-depth').selectOption('2');
+    });
 
     await check('all five scenarios and all four passes match the source trace', async () => {
       for (let index = 0; index < expected.results.length; index++) {
@@ -140,9 +175,10 @@ try {
     await check('reduced-motion preference disables chart animation and smooth scrolling', async () => {
       await page.emulateMedia({ reducedMotion: 'reduce' });
       await selectReveal(page, 3);
-      const styles = await page.evaluate(() => ({ scroll: getComputedStyle(document.documentElement).scrollBehavior, points: [...document.querySelectorAll('.result-point')].map(element => getComputedStyle(element).animationName) }));
+      const styles = await page.evaluate(() => ({ scroll: getComputedStyle(document.documentElement).scrollBehavior, points: [...document.querySelectorAll('.result-point')].map(element => getComputedStyle(element).animationName), schematic: [...document.querySelectorAll('.hero-figure .arc')].map(element => getComputedStyle(element).animationName) }));
       assert.equal(styles.scroll, 'auto');
       assert.ok(styles.points.length === 4 && styles.points.every(name => name === 'none'));
+      assert.ok(styles.schematic.length === 3 && styles.schematic.every(name => name === 'none'));
       return styles;
     });
 
@@ -175,6 +211,11 @@ try {
       const tableRows = await fallback.locator('tbody tr').evaluateAll(rows => rows.map(row => [...row.querySelectorAll('td')].map(cell => Number(cell.textContent))));
       assert.deepEqual(tableRows, expected.results.map(condition => condition.longest_links));
       assert.equal(await fallback.getByRole('link', { name: 'Read the preserved article' }).isVisible(), true);
+      assert.equal(await fallback.locator('#witness-arity').isDisabled(), true);
+      assert.equal(await fallback.locator('#witness-depth').isDisabled(), true);
+      assert.match(await fallback.locator('#witness-chart').textContent(), /changes 9 times.*bound is 8/);
+      assert.equal((await fallback.locator('#witness-changes').textContent()).trim(), '9');
+      assert.equal((await fallback.locator('#witness-bound').textContent()).trim(), '≤ 8');
       await disabled.close();
     });
 
@@ -191,6 +232,40 @@ try {
       assert.equal(await fallback.locator('#scenario').isDisabled(), true);
       await fallback.locator('.results-details summary').click();
       assert.equal(await fallback.locator('tbody').isVisible(), true);
+      assert.deepEqual(errors, []);
+      await failedContext.close();
+    });
+
+    await check('witness controls remain disabled until data arrives', async () => {
+      const loadingContext = await browser.newContext();
+      const loading = await loadingContext.newPage();
+      let pendingRoute;
+      await loading.route('**/demo/depth_witness_results.json', route => { pendingRoute = route; });
+      await loading.goto(base.href);
+      assert.equal(await loading.locator('#witness-arity').isDisabled(), true);
+      assert.equal(await loading.locator('#witness-depth').isDisabled(), true);
+      assert.match(await loading.locator('#witness-chart').textContent(), /changes 9 times.*bound is 8/);
+      await pendingRoute.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(witnessExpected) });
+      await loading.waitForFunction(() => !document.getElementById('witness-arity').disabled);
+      await assertWitness(loading, 3, 2);
+      await loadingContext.close();
+    });
+
+    await check('failed witness fetch retains static evidence and query replay', async () => {
+      const failedContext = await browser.newContext();
+      const fallback = await failedContext.newPage();
+      const errors = [];
+      fallback.on('pageerror', error => errors.push(error.message));
+      await fallback.route('**/demo/depth_witness_results.json', route => route.fulfill({ status: 503, body: 'Simulated unavailable witness' }));
+      await fallback.goto(base.href);
+      await fallback.locator('#witness-error').waitFor({ state: 'visible' });
+      assert.equal(await fallback.locator('#witness-arity').isDisabled(), true);
+      assert.equal(await fallback.locator('#witness-depth').isDisabled(), true);
+      assert.match(await fallback.locator('#witness-chart').textContent(), /changes 9 times.*bound is 8/);
+      assert.equal(await fallback.getByRole('link', { name: 'Inspect the complete finite examples' }).isVisible(), true);
+      await fallback.waitForFunction(() => !document.getElementById('scenario').disabled);
+      await selectReveal(fallback, 3, 16);
+      await assertValues(fallback, expected.results[3].passes[3]);
       assert.deepEqual(errors, []);
       await failedContext.close();
     });
@@ -219,6 +294,7 @@ try {
       await loaded(nested, url);
       await selectReveal(nested, 3, 16);
       await assertValues(nested, expected.results[3].passes[3]);
+      await assertWitness(nested, 3, 2);
       const hrefs = await nested.locator('a[href]').evaluateAll(elements => elements.map(element => element.getAttribute('href')).filter(href => !href.startsWith('#') && !href.startsWith('http')));
       for (const href of new Set(hrefs)) {
         const target = new URL(href, url);
@@ -236,6 +312,9 @@ try {
     await check('normal preview has no console or page errors', async () => {
       assert.deepEqual(report.page_errors, []);
       assert.deepEqual(report.console_errors, []);
+      assert.equal((await page.locator('#formal-verification-status').textContent()).trim(), 'RECHECKED PROOF SUBSET');
+      assert.doesNotMatch(await page.locator('#formal-verification-detail').textContent(), /in progress|pending/i);
+      assert.equal(await page.locator('a[href$="formal-subset.tar.gz"]').count(), 1);
     });
     await check('launch-page rendering makes no external requests', async () => {
       assert.deepEqual(report.external_requests, []);
