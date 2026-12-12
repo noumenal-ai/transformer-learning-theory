@@ -1,0 +1,38 @@
+{
+  "checked_date": "2026-12-12",
+  "source_main": "a8f9406f50220faa43eb70f73d4c3be00c098bec",
+  "source_gh_pages": "c91df02f609199f8a1d32637d73771c8b63d4afa",
+  "public_torchlean_base": "60e3f151bc537cacf4b3fbe17ab03b98efcee447",
+  "public_torchlean_base_toolchain": "leanprover/lean4:v4.29.0",
+  "public_torchlean_base_missing_required_module": "NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean",
+  "public_torchlean_fork_candidate": {
+    "repository": "https://github.com/noumenal-ai/TorchLean",
+    "branch": "design-lab",
+    "commit": "bc1c0d3096c10351ed72426734a407bae9729e9a",
+    "toolchain": "leanprover/lean4:v4.31.0",
+    "accepted_as_replacement": false
+  },
+  "mathlib_pin": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+  "flt_pin": "7511199db276505a464fb8548e9369fc6cbc2209",
+  "related_public_exchange_source": {
+    "repository": "https://github.com/Zetetic-Dhruv/neural-artifacts-exchange-law",
+    "commit": "ba053e9629724aef4013219f862d62d25459393a",
+    "toolchain": "leanprover/lean4:v4.31.0",
+    "matched_to_uploaded_pdf": false
+  },
+  "arithmetic_only": {
+    "8*(4-1)": 24,
+    "4**8-1": 65535,
+    "establishes_formal_resource_model": false
+  },
+  "uploaded_pdf_sha256": "7abf2614e3da61a95c59e5c9e29dc39ed4ee498a1e7ea1d7e76c372591b2dd98",
+  "pdf_authoring_source": "Not identified in public main or fetched history; machine_card/THE_MACHINE.tex is a different document.",
+  "axiom_report": "Not obtained; see FORMAL_AUDIT.md for build prerequisite failure.",
+  "formal_build": {
+    "command": "elan run leanprover/lean4:v4.29.0 lake build TLT_Proofs.Capacity.Discretization.DyadicNumericalBase",
+    "status": "Stopped during Mathlib dependency clone before compilation because exact customized TorchLean remains missing.",
+    "exit_code": 143,
+    "toolchain_installed": "leanprover/lean4:v4.29.0",
+    "successful_proof_build": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "pipeline_tests": {
+    "count": 14,
+    "status": "PASS",
+    "log": "pipeline-tests.txt"
+  },
+  "full_published_snapshot_preservation": {
+    "files_checked": 5213,
+    "status": "PASS",
+    "log": "full-preservation.json"
+  },
+  "legacy_article_loss": {
+    "status": "REPRODUCED before replacement pipeline",
+    "log": "legacy-article-loss.json"
+  },
+  "subpath_directory_redirect": {
+    "status": "REPRODUCED then FIXED; covered by final passing HTTP regression",
+    "before_fix_log": "subpath-redirect-repro.txt"
+  },
+  "dirty_source_publication_guard": {
+    "status": "PASS",
+    "log": "publication-guard.json"
+  },
+  "publications_performed": 0,
+  "remote_mutations": 0,
+  "final_safety_review": {
+    "status": "PASS after six reproduced guard defects were fixed",
+    "before_fix_log": "safety-guard-repro.txt",
+    "review": "SAFETY_REVIEW.md"
+  }
+}

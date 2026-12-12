@@ -1,0 +1,8 @@
+{
+  "command": "python3 scripts/prepare-launch-publication.py prepare",
+  "expected_exit_code": 1,
+  "actual_exit_code": 1,
+  "message": "Commit the reviewed source first; release preparation refuses a dirty checkout",
+  "status": "PASS: uncommitted source rejected before packaging or remote actions",
+  "publication_executed": false
+}

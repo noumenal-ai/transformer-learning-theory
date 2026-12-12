@@ -1,0 +1,22 @@
+[
+  {
+    "target": ".",
+    "status": "REJECTED",
+    "message": "Output must not replace the repository or an ancestor"
+  },
+  {
+    "target": "repository parent",
+    "status": "REJECTED",
+    "message": "Output must not replace the repository or an ancestor"
+  },
+  {
+    "target": ".git",
+    "status": "REJECTED",
+    "message": "Build output must not replace source input or Git metadata"
+  },
+  {
+    "target": "launch/site",
+    "status": "REJECTED",
+    "message": "Build output must not replace source input or Git metadata"
+  }
+]

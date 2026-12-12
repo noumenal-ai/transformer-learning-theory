@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Limits of Thinking Longer | Noumenal</title>
+  <meta name="description" content="When an answer becomes the next question. Explore a reproducible symbolic query demonstration, its exact results, and the limits of what it establishes.">
+  <meta property="og:title" content="The Limits of Thinking Longer">
+  <meta property="og:description" content="A small query program makes answer reuse visible. Explore the demonstration and inspect its evidence.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="wordmark" href="#" aria-label="Noumenal home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27V5l24 22V5M4 16h24"/></svg>noumenal<span class="wordmark-sub">RESEARCH</span></a>
+    <nav aria-label="Main navigation"><a href="#demonstration">Demonstration</a><a href="#evidence">Evidence</a><a href="presentation-and-query/">Full article</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="eyebrow"><span class="pill">RESEARCH DRAFT</span><span>12 DECEMBER 2026 · LOCAL RC1</span></div>
+      <div class="hero-grid">
+        <div>
+          <h1 id="title">The limits of<br><em>thinking longer.</em></h1>
+          <p class="subtitle">When an answer becomes<br>the next question.</p>
+          <p class="intro" data-claim="P01">In a small symbolic query program, changing how earlier answers can be combined changes how far the computation reaches. <a class="source" href="evidence/DEMO_AUDIT.md" aria-label="Evidence for the query demonstration">[evidence]</a></p>
+          <div class="actions"><a class="button primary" href="#demonstration">Explore the demonstration</a><a class="button secondary" href="#research">Read the research</a></div>
+        </div>
+        <figure class="hero-figure">
+          <div class="figure-label">AN ANSWER, REUSED</div>
+          <svg viewBox="0 0 480 350" role="img" aria-labelledby="schematic-title schematic-desc">
+            <title id="schematic-title">Two ancestor answers compose into a longer answer</title>
+            <desc id="schematic-desc">An ancestor link from a0 to a8 combines with a link from a8 to a16. The added transitive rule can return a0 to a16. This is an explanatory schematic.</desc>
+            <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#cad6e7"/></pattern></defs>
+            <rect width="480" height="350" fill="url(#dots)"/>
+            <path d="M60 240 Q240 25 420 240" class="arc broad"/>
+            <path d="M60 240 Q150 105 240 240" class="arc answer-a"/>
+            <path d="M240 240 Q330 105 420 240" class="arc answer-b"/>
+            <line x1="60" y1="240" x2="420" y2="240" stroke="#9aaac0" stroke-width="1"/>
+            <g class="nodes"><circle cx="60" cy="240" r="10"/><circle cx="240" cy="240" r="10"/><circle cx="420" cy="240" r="10"/></g>
+            <g class="svg-text"><text x="60" y="278">a0</text><text x="240" y="278">a8</text><text x="420" y="278">a16</text><text x="148" y="183">answer A</text><text x="335" y="183">answer B</text><text x="240" y="108" class="blue">a longer answer</text></g>
+          </svg>
+          <figcaption data-claim="P02">Explanatory schematic of the added transitive rule.<br>Symbolic computation; no neural states are depicted.</figcaption>
+        </figure>
+      </div>
+      <div class="scope-strip" data-claim="P03"><strong>The result in scope</strong><p>With six rounds per pass, the original rules reach 5 links by pass four. An added answer-composition rule plus 100 workspace entries reaches 16. <a href="demo/ancestor_query_results.json">Inspect the output</a></p><span>CPU · SYMBOLIC PROGRAM</span></div>
+    </section>
+
+    <section id="demonstration" class="demo-section">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">EXPLORE THE COMPUTATION</p><h2>More space. A new rule.<br>A different reach.</h2></div><p data-claim="P04">A chain of 32 parent edges connects 33 nodes. The program asks which nodes are ancestors of which others. Each pass reuses answers from the previous pass. <a href="demo/README.md">How it works</a></p></div>
+        <div class="demo-shell">
+          <div class="controls">
+            <div class="replay-label">RECORDED PYTHON REPLAY</div>
+            <h3>Choose a configuration</h3>
+            <label for="scenario">Rules and workspace</label>
+            <select id="scenario" disabled>
+              <option value="0">Original two rules</option>
+              <option value="1">Original rules + 1,000 empty entries</option>
+              <option value="2">Add composition rule</option>
+              <option value="3" selected>Composition rule + 100 empty entries</option>
+              <option value="4">Composition rule + 1,000 empty entries</option>
+            </select>
+            <p id="rule-description">The added rule combines two ancestor answers. Empty entries supply extra slots for open questions.</p>
+            <div class="rule-code" id="rule-code">ancestor(x, z) + ancestor(z, y)<br><span>yields ancestor(x, y)</span></div>
+            <dl class="config-stats"><div><dt>Rounds / pass</dt><dd>6</dd></div><div><dt>Passes</dt><dd>4</dd></div><div><dt>Rules</dt><dd id="rule-count">3</dd></div><div><dt>Initial slots</dt><dd id="initial-slots">135</dd></div></dl>
+            <fieldset id="prediction"><legend>Predict the longest link at pass four</legend><div class="prediction-options"><label><input type="radio" name="prediction" value="5">5</label><label><input type="radio" name="prediction" value="14">14</label><label><input type="radio" name="prediction" value="16">16</label></div></fieldset>
+            <button id="reveal" class="button primary" disabled>Reveal the four passes</button>
+            <p id="prediction-feedback" class="feedback" aria-live="polite"></p>
+          </div>
+          <div class="replay">
+            <div class="replay-top"><span id="replay-status" role="status">Loading saved results…</span><span>LONGEST ANCESTOR LINK</span></div>
+            <div id="chart" class="chart" aria-label="Results are hidden until you reveal the passes"><p>What can the program reach?</p><div class="question-mark" aria-hidden="true">?</div><p>Choose a configuration, then reveal its recorded result.</p></div>
+            <div class="pass-controls" hidden><button id="previous" aria-label="Previous pass">Previous</button><label for="pass">Pass <output id="pass-label" for="pass">4</output></label><input id="pass" type="range" min="1" max="4" value="4"><button id="next" aria-label="Next pass">Next</button></div>
+            <dl class="run-stats" hidden><div><dt>Longest link</dt><dd id="reach">16</dd></div><div><dt>Answers returned</dt><dd id="answers">392</dd></div><div><dt>Slots in this pass</dt><dd id="slots">363</dd></div></dl>
+            <p class="demo-caption" data-claim="P05">This replays saved output from the included Python interpreter. It is not a live LLM run. Adding a rule changes the program; these conditions are not matched for compute. <a href="demo/ancestor_query_demo.py">View the interpreter</a></p>
+          </div>
+        </div>
+        <noscript><p class="notice">Interactive replay requires JavaScript. The complete results and explanation remain available below.</p></noscript>
+        <p id="load-error" class="notice" hidden>Saved output could not be loaded. Open this page with the local preview server, or inspect the <a href="demo/ancestor_query_results.json">complete results</a>.</p>
+        <details class="results-details"><summary>See all five configurations and the correctness check</summary>
+          <div class="table-scroll"><table><caption>Longest ancestor link returned in each pass</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Pass 1</th><th scope="col">Pass 2</th><th scope="col">Pass 3</th><th scope="col">Pass 4</th></tr></thead><tbody data-claim="P06"><tr><th scope="row">Original two rules</th><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th scope="row">Original rules + 1,000 entries</th><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th scope="row">Add composition rule</th><td>2</td><td>4</td><td>8</td><td>14</td></tr><tr><th scope="row">New rule + 100 entries</th><td>2</td><td>4</td><td>8</td><td>16</td></tr><tr><th scope="row">New rule + 1,000 entries</th><td>2</td><td>4</td><td>8</td><td>16</td></tr></tbody></table></div>
+          <p data-claim="P07">All five reach sequences match the manuscript table. An independent graph-reachability check found zero false answers among 2,967 returned answer instances across the five conditions and four passes. These instances include repeated answers, not independent trials; the check establishes soundness of returned pairs, not completeness of each pass. <a href="evidence/DEMO_AUDIT.md">Verification and denominator</a></p>
+          <p data-claim="P08"><strong>A useful correction:</strong> under the original rules, 1,000 extra entries leave the longest reach unchanged, but increase fourth-pass answers from 136 to 150. The extra entries do affect the output. <a href="demo/README.md">Both metrics and translation choices</a></p>
+        </details>
+      </div>
+    </section>
+
+    <section id="research" class="wrap research">
+      <p class="eyebrow">FROM ILLUSTRATION TO RESEARCH</p>
+      <div class="research-grid"><h2>What can an earlier<br>answer make possible?</h2><div class="research-copy">
+        <article><h3>A new starting point</h3><p data-claim="P09">In this interpreter, returned answers are appended to the world after each pass. The added transitive rule can use two ancestor answers to ask for a longer connection. Workspace limits how many open questions survive each round. <a href="demo/ancestor_query_demo.py">Read the algorithm</a></p></article>
+        <article><h3>What has been checked</h3><p data-claim="P10">This release candidate reproduces the finite symbolic illustration. It does not establish a universal ceiling on LLM reasoning or verify the manuscript’s new theoretical claims. The formal library is available to inspect; the full pinned build is blocked by a customized TorchLean dependency. <a href="evidence/FORMAL_AUDIT.md">Formal source audit</a></p></article>
+        <article><h3>A question for AI design</h3><p data-claim="P11">Could changing how intermediate answers become available for later computation improve a neural system’s reasoning? This is a research question. The symbolic result alone cannot answer it. <a href="evidence/LIMITATIONS.md">Scope and open questions</a></p></article>
+      </div></div>
+      <div class="paper-panel"><div><span class="eyebrow">THE ORIGINAL RESEARCH</span><h3>Presentation and query</h3><p data-claim="P12">Research and original software by Dhruv Gupta.<br>Published HTML and supplied PDF retained as distinct source artifacts.</p><p class="small" data-claim="P13">The original article contains broader claims and reported model examples. They have not all been independently reproduced in this release.</p></div><div class="paper-links"><a href="presentation-and-query/">Read the preserved article</a><a href="research/presentation-and-query.pdf">Open the supplied PDF</a><a href="docs/">Browse existing proof documentation</a></div></div>
+    </section>
+
+    <section id="evidence" class="evidence-section"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">OPEN TO INSPECTION</p><h2>Follow the evidence.</h2></div><p>Start with the demonstration. Inspect its full output, reproduce it on a CPU, and read exactly where the claims stop.</p></div>
+      <div class="evidence-list">
+        <a href="evidence/REPRODUCE.md"><span><strong>Reproduce the demonstration</strong><span>One command, Python standard library, complete output</span></span><span class="tag">REPRODUCED</span></a>
+        <a href="evidence/PAGE_CLAIMS.csv"><span><strong>Page claims and their sources</strong><span>Sentence-level evidence, assumptions, revisions and status</span></span><span class="tag">AUDITED SCOPE</span></a>
+        <a href="evidence/FORMAL_AUDIT.md"><span><strong>Theorems and dependencies</strong><span>Selected declarations, hypotheses and unavailable checks</span></span><span class="tag neutral">SOURCE REVIEW</span></a>
+        <a href="evidence/LIMITATIONS.md"><span><strong>Limitations and corrections</strong><span>Program changes, answer counts and what remains untested</span></span><span class="tag neutral">READ ALONGSIDE</span></a>
+        <a href="evidence/PROVENANCE.json"><span><strong>Release provenance</strong><span>Pinned repository, article and demonstration versions</span></span><span class="tag neutral">RC1</span></a>
+      </div>
+      <div class="reproduce"><span>RUN LOCALLY</span><code>python3 demo/ancestor_query_demo.py --output /tmp/ancestor-query.json</code><a href="demo/ancestor_query_demo.py" download>Download Python source</a></div>
+    </div></section>
+  </main>
+  <footer class="wrap"><div><a class="wordmark" href="https://github.com/noumenal-ai">noumenal</a><p>Research in public, with its boundaries visible.</p></div><div class="footer-links"><a href="CITATION.cff">Citation</a><a href="LICENSE">Apache-2.0 license</a><a href="https://github.com/Zetetic-Dhruv/transformer-learning-theory/tree/a8f9406f50220faa43eb70f73d4c3be00c098bec">Original source</a><a href="evidence/CLAIM_LEDGER.csv">Full claim ledger</a></div><p class="footer-note">Local release candidate · No journal endorsement · Publication pending review</p></footer>
+</body>
+</html>

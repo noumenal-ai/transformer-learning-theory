@@ -9,3 +9,9 @@ build/
 .claude/
 urs-traces/
 docbuild/lake-manifest.json
+
+# Reproducible local launch outputs, never publication triggers.
+.launch-build/
+.launch-release/
+.launch-stage-*/
+__pycache__/

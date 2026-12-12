@@ -1,0 +1,32 @@
+test_arbitrary_output_directory_is_not_deleted (test_launch_pipeline.LaunchPipelineTest.test_arbitrary_output_directory_is_not_deleted) ... ok
+test_archive_rejects_git_metadata (test_launch_pipeline.LaunchPipelineTest.test_archive_rejects_git_metadata) ... ok
+test_archive_rejects_invalid_source_revision (test_launch_pipeline.LaunchPipelineTest.test_archive_rejects_invalid_source_revision) ... ok
+test_article_and_all_api_assets_survive_rebuild (test_launch_pipeline.LaunchPipelineTest.test_article_and_all_api_assets_survive_rebuild) ... ok
+test_candidate_is_self_verifying_and_does_not_mutate_refs (test_launch_pipeline.LaunchPipelineTest.test_candidate_is_self_verifying_and_does_not_mutate_refs) ... ok
+test_http_preview_works_at_project_subpath (test_launch_pipeline.LaunchPipelineTest.test_http_preview_works_at_project_subpath) ... 127.0.0.1 - - [12/Dec/2026 12:52:36] "GET /project/ HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 12:52:36] "GET /project/presentation-and-query/ HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 12:52:36] "GET /project/docs HTTP/1.1" 301 -
+127.0.0.1 - - [12/Dec/2026 12:52:36] "GET /project/docs/ HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 12:52:36] "GET /project/docs/asset.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 12:52:36] "GET /project/demo/results.json HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2026 12:52:36] "GET /project/research/presentation-and-query.pdf HTTP/1.1" 200 -
+ok
+test_ignored_file_cannot_enter_release_candidate (test_launch_pipeline.LaunchPipelineTest.test_ignored_file_cannot_enter_release_candidate) ... ok
+test_output_symlink_is_rejected_without_touching_target (test_launch_pipeline.LaunchPipelineTest.test_output_symlink_is_rejected_without_touching_target) ... ok
+test_overlaid_article_change_is_rejected (test_launch_pipeline.LaunchPipelineTest.test_overlaid_article_change_is_rejected) ... ok
+test_preparation_refuses_uncommitted_changes (test_launch_pipeline.LaunchPipelineTest.test_preparation_refuses_uncommitted_changes) ... ok
+test_publish_rejects_unintended_organization (test_launch_pipeline.LaunchPipelineTest.test_publish_rejects_unintended_organization) ... ok
+test_publish_rejects_wrong_review_hash_before_network (test_launch_pipeline.LaunchPipelineTest.test_publish_rejects_wrong_review_hash_before_network) ... ok
+test_source_input_directory_cannot_be_build_output (test_launch_pipeline.LaunchPipelineTest.test_source_input_directory_cannot_be_build_output) ... ok
+test_symlinked_marker_does_not_grant_directory_ownership (test_launch_pipeline.LaunchPipelineTest.test_symlinked_marker_does_not_grant_directory_ownership) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.961s
+
+OK
+Candidate: /private/var/folders/9_/3kw0qvnd4z12nd6wxmcglfrc0000gn/T/tmpc1j99v_w/repo/.launch-release/f4f87df569ff
+Review archive SHA-256: 362710fd429dfd2a2d2783dd377e5375392ccc569c32607beef3225b179603b5
+No repository, remote branch, or hosting settings were changed.
+Candidate: /private/var/folders/9_/3kw0qvnd4z12nd6wxmcglfrc0000gn/T/tmpc1j99v_w/repo/.launch-release/repeat/f4f87df569ff
+Review archive SHA-256: 362710fd429dfd2a2d2783dd377e5375392ccc569c32607beef3225b179603b5
+No repository, remote branch, or hosting settings were changed.
