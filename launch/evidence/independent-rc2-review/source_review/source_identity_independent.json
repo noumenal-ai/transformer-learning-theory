@@ -1,0 +1,120 @@
+{
+  "source_commit": "a8f9406f50220faa43eb70f73d4c3be00c098bec",
+  "source_tree_clean_read_only": true,
+  "files": {
+    "LaunchSupport.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "505935940d7c7bf75c12448054cca0ded922f03b9ea186186991eb6544c82a69",
+      "claim": "exact original blocks with original namespaces; new Mathlib-only imports"
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthLadder.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "82a5a2ebcb88edd6d6a42f24b47d43926ac27d56cee3bf442eca537ada82ebd9",
+      "claim": "EOF whitespace only after final namespace; declaration/definition/proof bodies byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": false,
+      "diff": "--- original/TLT_Proofs/TemperedDesignLaw/MuxDepthLadder.lean\n+++ extracted/TLT_Proofs/TemperedDesignLaw/MuxDepthLadder.lean\n@@ -885,4 +885,3 @@\n -/\n \n end TLT.TemperedDesignLaw.MuxHierarchy\n-\n",
+      "identical_without_import_lines": false,
+      "identical_without_terminal_whitespace": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthLadderGeneral.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "38760c9070af25f2cca8f18c8b3eda894836789f5cc801b0579b09ecddba4eb5",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthSeparationDim.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "3191409a5ed1c9e769936949f828503e95ed909157d8b164fd5eb46fc3128e3d",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxHierarchy.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "4010027c5bdfe14f23f9cab8bcac3fe5c4cc8eb2d99f0cf17ddcce37a4fabe9c",
+      "claim": "imports only; declaration/definition/proof bodies byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": false,
+      "diff": "--- original/TLT_Proofs/TemperedDesignLaw/MuxHierarchy.lean\n+++ extracted/TLT_Proofs/TemperedDesignLaw/MuxHierarchy.lean\n@@ -6,8 +6,7 @@\n import Mathlib.Analysis.Convex.Basic\n import Mathlib.Analysis.Convex.Topology\n import Mathlib.LinearAlgebra.Dimension.Finrank\n-import TLT_Proofs.Routing.MeasurableScoreRouting\n-import TLT_Proofs.TemperedDesignLaw.CertificateReal\n+import LaunchSupport\n \n /-!\n # The affine-mux depth hierarchy atom (Strategy C: scores carried in a fixed `W \u2264 X \u2192 \u211d`)\n",
+      "identical_without_import_lines": true,
+      "identical_without_terminal_whitespace": false
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxWidth.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "00d5d0b8549584042cf987fe9fda47f551d686b7c22a89519579827b60a65c5a",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/PolyDepthSeparation.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "426055ac429f0e09635bc0a08eba32a4ec0cf0b268bf771d530996403dd6948e",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadDepthSeparation.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "ca86371607c0b3e9cbf2b6c2af87985f0a17a54fcaffe8b72a81d4f9a636108b",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadDepthSeparation3.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "ee99ee62205837693d31cd3ea7518a6626f532c36aee2bd8e695e2881e6e7895",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadraticDepth.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "e7eb0a79ad8484c22aeb2daa72c7bcd29313296e244c4dff07051749b1044bb4",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadraticExpressivity.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "e13368cca675c49b07be97e739d9939653761369b450d45a1becf01c631ba924",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadraticWidth.lean": {
+      "generated_hash_matches_manifest": true,
+      "sha256": "8a032345b389e6d9dd92500dc06dcace6fa43cf698f4433f244316aad5d54f5a",
+      "claim": "whole file byte-identical",
+      "original_hash_matches_manifest": true,
+      "byte_identical": true
+    }
+  },
+  "support_extracts": [
+    {
+      "source": "TLT_Proofs/Routing/MeasurableScoreRouting.lean",
+      "lines": [
+        73,
+        111
+      ],
+      "source_hash_matches": true,
+      "block_hash_matches": true,
+      "present_byte_identical": true,
+      "occurrences": 1,
+      "generated_start_line": 13
+    },
+    {
+      "source": "TLT_Proofs/TemperedDesignLaw/CertificateReal.lean",
+      "lines": [
+        258,
+        266
+      ],
+      "source_hash_matches": true,
+      "block_hash_matches": true,
+      "present_byte_identical": true,
+      "occurrences": 1,
+      "generated_start_line": 57
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "noumenal-rc2-proof-review.zip": {
+    "bytes": 155451,
+    "sha256": "db4994da40c9f06a077e6d0c61b8cf96566e188d3852449349c92e8fc2447eb4"
+  },
+  "site.tar.gz": {
+    "bytes": 33639917,
+    "sha256": "0b508b77b99707bdbb48274d7a0c1d2b68ed62700c469045f764408dbb91eda9"
+  },
+  "candidate.json": {
+    "bytes": 315,
+    "sha256": "f399fdd9347dd443aaa1a9913ea360046e9aabd8ecc6e16be1952b59c28127af"
+  }
+}

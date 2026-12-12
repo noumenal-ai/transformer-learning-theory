@@ -3,6 +3,10 @@
 Prepared 12 December 2026 for a near-term public research release.
 Publication and journal review are separate from this local checkpoint.
 
+The current checkpoint is [reviewed RC3](RC3_CHECKPOINT.md), continuing the RC2 scientific payload with the independent review's sentence correction and production metadata.
+The selected destination is an independent company copy at `noumenal-ai/transformer-learning-theory`, with Pages at `https://noumenal-ai.github.io/transformer-learning-theory/`.
+Publication remains a separate action on the exact frozen archive.
+
 ## Central decision
 
 Treat Transformer Learning Theory and Presentation and Query as first-class scientific assets with separate evidence paths.
@@ -58,4 +62,4 @@ python3 scripts/prepare-launch-publication.py prepare
 
 That command only prepares a local archive and checksums.
 Publication is a separate explicit subcommand that requires the reviewed archive hash and a chosen company destination.
-Do not create the same-name company repository until choosing transfer versus independent copy.
+The independent-copy route is selected; recheck company destination availability and access before the separate creation and publication action.

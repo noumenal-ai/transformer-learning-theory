@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "import_date": "2026-12-12",
+  "status": "PASS",
+  "original_review_zip": {
+    "file": "RC2_Review_Package.zip",
+    "bytes": 26529,
+    "sha256": "d548625b1cca00696bb9875a94b7aff6fb042819144657c125886e423a1578b7"
+  },
+  "preservation": {
+    "zip_byte_identical": true,
+    "imported_members_byte_identical": 19,
+    "review_manifest_entries_verified": 18,
+    "review_manifest_sha256": "db2075a5bbb848581604b73c78774cc34c327ae8060750939ef2f8d1d8729508",
+    "zip_crc_and_safe_unique_paths": "PASS",
+    "imported_documents_unedited": true
+  },
+  "verified_inputs": {
+    "noumenal-rc2-proof-review.zip": {
+      "bytes": 155451,
+      "sha256": "db4994da40c9f06a077e6d0c61b8cf96566e188d3852449349c92e8fc2447eb4",
+      "matched_locations": [
+        "Desktop/RC2-review/noumenal-rc2-proof-review.zip"
+      ]
+    },
+    "site.tar.gz": {
+      "bytes": 33639917,
+      "sha256": "0b508b77b99707bdbb48274d7a0c1d2b68ed62700c469045f764408dbb91eda9",
+      "matched_locations": [
+        "Desktop/RC2-review/site.tar.gz",
+        ".launch-release/69eda9ed88af/site.tar.gz"
+      ]
+    },
+    "candidate.json": {
+      "bytes": 315,
+      "sha256": "f399fdd9347dd443aaa1a9913ea360046e9aabd8ecc6e16be1952b59c28127af",
+      "matched_locations": [
+        "Desktop/RC2-review/candidate.json",
+        ".launch-release/69eda9ed88af/candidate.json"
+      ]
+    }
+  },
+  "frozen_rc2": {
+    "source_commit": "69eda9ed88afdf2961865664cab7b75c4cbb780d",
+    "published_base": "c91df02f609199f8a1d32637d73771c8b63d4afa",
+    "archive_files_verified": 5327,
+    "manifest_entries_verified": 5326,
+    "manifest_self_exclusion": "expected",
+    "original_published_blobs_verified": 5214,
+    "original_routes_retained": 5213,
+    "original_root_retained_at": "original-index.html",
+    "local_launch_commit_exists": true
+  },
+  "source_and_archive_consistency": {
+    "compact_checksum_entries_verified": 7,
+    "proof_archive_files_match_frozen_site_local_commit_and_current_proof_package": 21,
+    "selected_source_hashes_match_review_source_map_and_original_git_objects": 12,
+    "exact_support_blocks_verified": 2,
+    "fresh_report_matches_frozen_report_excluding_command_line": true,
+    "six_axiom_reports_match": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "historical_demo_result_hashes_match": true
+  },
+  "supplied_separate_execution": {
+    "environment": "separate Linux x86_64 workspace",
+    "lean_version": "4.29.0",
+    "lean_commit": "98dc76e3c0a9b856c9b98726b713fb04fab16740",
+    "mathlib_revision": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+    "build_seconds": 112.4,
+    "report_seconds": 5.44,
+    "compiler_threads": 2,
+    "all_four_stage_log_hashes_and_receipts_match": true
+  },
+  "scope": {
+    "performed_now": "Local artifact, source-object, signature, axiom-report and checksum consistency audit; no fresh Lean build or demonstration rerun.",
+    "imported_execution_record": "Supplied separate Linux re-execution of the unchanged extracted dependency subset.",
+    "boundaries": [
+      "The imported execution record is preserved and internally verified; this import does not independently attest the remote execution environment.",
+      "The original review did not receive the unpublished local launch commit history, deployment scripts or complete browser-test context. Local commit existence and the 21 proof-package blobs were checked here.",
+      "The review does not certify the full TorchLean-dependent library, historical originality, general deployed-LLM behavior or journal endorsement."
+    ]
+  }
+}

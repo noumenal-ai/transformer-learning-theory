@@ -1,0 +1,22 @@
+{
+  "stage": "report",
+  "commands": [
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "env",
+        "lean",
+        "-j2",
+        "Audit.lean"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "status": "PASS",
+  "elapsed_seconds": 5.44,
+  "wall_limit_seconds": 600,
+  "timed_out": false,
+  "compiler_threads": 2,
+  "paid_compute_used": false,
+  "log_sha256": "16ff9cdff4dd5ef268e036e99d7817adaeb82c172271711cce787a58bb4e283b"
+}

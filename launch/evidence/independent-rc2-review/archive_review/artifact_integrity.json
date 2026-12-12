@@ -1,0 +1,48 @@
+{
+  "archive_sha256": "0b508b77b99707bdbb48274d7a0c1d2b68ed62700c469045f764408dbb91eda9",
+  "archive_digest_matches_candidate": true,
+  "archive_files": 5327,
+  "candidate_file_count_matches": true,
+  "manifest_entries": 5326,
+  "manifest_hash_mismatches": [],
+  "manifest_missing_from_tar": [],
+  "unmanifested_tar_files": [
+    "release-manifest.json"
+  ],
+  "candidate_and_manifest_source_commit_match": true,
+  "candidate_and_manifest_published_base_match": true,
+  "source_commit": "69eda9ed88afdf2961865664cab7b75c4cbb780d",
+  "source_dirty_reported": false,
+  "upstream_published_files": 5214,
+  "upstream_preservation_mismatches": [],
+  "preserved_file_count_matches": true,
+  "upstream_root_moved_to": "original-index.html",
+  "zip_checksum_mismatches": [],
+  "zip_site_duplicate_mismatches": [],
+  "candidate_duplicate_identical": true,
+  "formal_archive_loose_mismatches": [],
+  "formal_archive_files": 21,
+  "upstream_ref_mismatches": {},
+  "source_commit_validation_scope": "Archive metadata is internally consistent. This upload does not include the local launch Git commit/history; source_dirty false and that commit contents are not independently established by this archive alone.",
+  "passed": true,
+  "upstream_files_at_unchanged_routes": 5213,
+  "original_landing_preserved_at_new_route": true,
+  "provenance_artifact_mismatches": [],
+  "original_credit_identical": {
+    "LICENSE": true,
+    "CITATION.cff": true
+  },
+  "original_packet_checks": {
+    "CLAIM_LEDGER.csv": true,
+    "JOURNAL_PATH.md": true,
+    "LAUNCH_PLAN.md": true,
+    "PROVENANCE.json": true,
+    "SITE_BRIEF.md": true,
+    "SOURCE_AUDIT.md": true,
+    "START_HERE.md": true,
+    "demo/README.md": true,
+    "demo/ancestor_query_demo.py": true,
+    "demo/ancestor_query_results.json": true,
+    "source/presentation-and-query.pdf": true
+  }
+}

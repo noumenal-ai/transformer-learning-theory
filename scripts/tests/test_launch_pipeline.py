@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """CPU end-to-end regression checks for local build and publication boundaries."""
 import functools
+import csv
+from datetime import date
 import hashlib
+from html.parser import HTMLParser
 import importlib.util
 import json
 import io
@@ -14,6 +17,7 @@ import unittest
 from http.server import ThreadingHTTPServer
 from unittest.mock import patch
 from urllib.request import urlopen
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -28,6 +32,22 @@ def module(name, filename):
 build = module('build_launch', 'build-launch.py')
 preview = module('preview_launch', 'preview-launch.py')
 publish = module('publish_launch', 'prepare-launch-publication.py')
+
+
+class PageMetadata(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.canonical = []
+        self.meta = {}
+
+    def handle_starttag(self, tag, attributes):
+        attributes = dict(attributes)
+        if tag == 'link' and attributes.get('rel') == 'canonical':
+            self.canonical.append(attributes.get('href'))
+        if tag == 'meta':
+            key = attributes.get('property', attributes.get('name'))
+            if key:
+                self.meta.setdefault(key, []).append(attributes.get('content'))
 
 
 class LaunchPipelineTest(unittest.TestCase):
@@ -53,6 +73,10 @@ class LaunchPipelineTest(unittest.TestCase):
         self.base = self.run_git('rev-parse', 'HEAD').strip()
         self.run_git('checkout', '-qb', 'launch')
         self.put('launch/site/index.html', '<a href="demo/results.json">launch</a>')
+        self.put('launch/site/release-config.json', json.dumps({
+            'public_base_url': 'https://noumenal-ai.github.io/transformer-learning-theory/',
+            'release_date': '2026-12-12',
+        }) + '\n')
         self.put('launch/site/style.css', 'body { color: #111; }')
         self.put('launch/demo/results.json', '{"verified": true}\n')
         self.put('launch/evidence/REPRODUCE.md', 'CPU reproduction instructions.\n')
@@ -214,6 +238,83 @@ class LaunchPipelineTest(unittest.TestCase):
             server.shutdown()
             server.server_close()
             thread.join()
+
+    def test_public_page_metadata_and_copy_are_correct_over_http(self):
+        """Exercise the real template and renderer, including a changed host and path."""
+        template = (ROOT / 'launch/site/index.html').read_text()
+        self.put('launch/site/index.html', template)
+        image_bytes = (ROOT / 'launch/site/social-preview.png').read_bytes()
+        (self.root / 'launch/site/social-preview.png').write_bytes(image_bytes)
+        corrected = ('The witness composes specifically chosen layers into an iterated tent function; '
+                     'a threshold reads out a binary route.')
+        old = ('Composing those layers produces an iterated tent function; '
+               'a threshold reads out a binary route.')
+        with (ROOT / 'launch/evidence/PAGE_CLAIMS.csv').open(newline='') as stream:
+            ledger_rows = list(csv.reader(stream))
+        self.assertEqual([row[1] for row in ledger_rows if row[0] == 'Q05.2'], [corrected])
+        configured = json.loads((ROOT / 'launch/site/release-config.json').read_text())
+        configs = [configured, {
+            'public_base_url': 'https://research.example.org/review/changed-project/',
+            'release_date': '2027-11-23',
+        }]
+        for config in configs:
+            with self.subTest(public_base_url=config['public_base_url']):
+                self.put('launch/site/release-config.json', json.dumps(config) + '\n')
+                manifest = build.build(self.output)
+                path = urlsplit(config['public_base_url']).path
+                handler = functools.partial(preview.PreviewHandler, directory=str(self.output), base_path=path)
+                server = ThreadingHTTPServer(('127.0.0.1', 0), handler)
+                thread = threading.Thread(target=server.serve_forever, daemon=True)
+                thread.start()
+                try:
+                    local_url = f'http://127.0.0.1:{server.server_port}{path}'
+                    with urlopen(local_url) as response:
+                        self.assertEqual(response.status, 200)
+                        html = response.read().decode()
+                    metadata = PageMetadata()
+                    metadata.feed(html)
+                    public_url = config['public_base_url']
+                    image_url = public_url + 'social-preview.png'
+                    image_alt = ('What can thinking build? Transformer Learning Theory and '
+                                 'Presentation and Query - Noumenal research.')
+                    self.assertEqual(metadata.canonical, [public_url])
+                    expected = {
+                        'og:title': 'What Can Thinking Build?',
+                        'og:type': 'website',
+                        'og:url': public_url,
+                        'og:image': image_url,
+                        'og:image:width': '1200',
+                        'og:image:height': '630',
+                        'og:image:type': 'image/png',
+                        'og:image:alt': image_alt,
+                        'twitter:card': 'summary_large_image',
+                        'twitter:image': image_url,
+                        'twitter:image:alt': image_alt,
+                    }
+                    for key, value in expected.items():
+                        self.assertEqual(metadata.meta.get(key), [value], key)
+                    self.assertIn(corrected, html)
+                    self.assertNotIn(old, html)
+                    self.assertIn('RESEARCH DRAFT', html)
+                    self.assertIn('PUBLIC RELEASE', html)
+                    self.assertIn(date.fromisoformat(config['release_date']).strftime('%d %B %Y').upper(), html)
+                    self.assertIn('Research draft · Selected proof subset rechecked · Evidence and scope available.', html)
+                    self.assertNotIn('LOCAL RC2', html)
+                    self.assertNotIn('Publication pending review', html)
+                    self.assertNotIn('{{', html)
+                    self.assertEqual(manifest['production'], config)
+                    with urlopen(local_url + 'social-preview.png') as response:
+                        served_image = response.read()
+                        self.assertEqual(response.status, 200)
+                    self.assertEqual(served_image, image_bytes)
+                    self.assertEqual(served_image[:8], b'\x89PNG\r\n\x1a\n')
+                    self.assertEqual(int.from_bytes(served_image[16:20], 'big'), 1200)
+                    self.assertEqual(int.from_bytes(served_image[20:24], 'big'), 630)
+                    self.assertEqual((self.root / 'launch/site/index.html').read_text(), template)
+                finally:
+                    server.shutdown()
+                    server.server_close()
+                    thread.join()
 
     def test_preparation_refuses_uncommitted_changes(self):
         self.put('launch/site/index.html', 'unreviewed edit')

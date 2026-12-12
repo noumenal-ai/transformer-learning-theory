@@ -2,8 +2,10 @@
 """Build the launch page locally while preserving the pinned published tree."""
 from __future__ import annotations
 import argparse
+from datetime import date
 import hashlib
 import gzip
+from html import escape
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -11,6 +13,7 @@ import shutil
 import subprocess
 import tarfile
 import tempfile
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLISHED_REV = 'c91df02f609199f8a1d32637d73771c8b63d4afa'
@@ -28,6 +31,42 @@ def sha256(path: Path) -> str:
         for chunk in iter(lambda: stream.read(1024 * 1024), b''):
             digest.update(chunk)
     return digest.hexdigest()
+
+
+def production_config() -> dict[str, str]:
+    config = json.loads((ROOT / 'launch/site/release-config.json').read_text())
+    if not isinstance(config, dict) or set(config) != {'public_base_url', 'release_date'}:
+        raise RuntimeError('Release configuration requires public_base_url and release_date')
+    base = config['public_base_url']
+    if not isinstance(base, str):
+        raise RuntimeError('Production base must be an absolute HTTPS directory URL')
+    url = urlsplit(base)
+    if (url.scheme != 'https' or not url.hostname or url.username or url.password
+            or url.query or url.fragment or not base.endswith('/')
+            or '..' in url.path.split('/') or any(c.isspace() for c in base)):
+        raise RuntimeError('Production base must be an absolute HTTPS directory URL')
+    try:
+        release_date = date.fromisoformat(config['release_date'])
+        if release_date.isoformat() != config['release_date']:
+            raise ValueError('Noncanonical date')
+    except (TypeError, ValueError) as error:
+        raise RuntimeError('Release date must use YYYY-MM-DD') from error
+    return config
+
+
+def render_production_page(page: Path, config: dict[str, str]) -> None:
+    release_date = date.fromisoformat(config['release_date'])
+    replacements = {
+        '{{PUBLIC_BASE_URL}}': config['public_base_url'],
+        '{{SOCIAL_IMAGE_URL}}': config['public_base_url'] + 'social-preview.png',
+        '{{RELEASE_DATE}}': f'{release_date.day} {release_date:%B %Y}'.upper(),
+    }
+    html = page.read_text()
+    for token, value in replacements.items():
+        html = html.replace(token, escape(value, quote=True))
+    if '{{' in html or '}}' in html:
+        raise RuntimeError('Unresolved launch-page template value')
+    page.write_text(html)
 
 
 def export_published(destination: Path) -> dict[str, str]:
@@ -114,12 +153,14 @@ def build(output: Path) -> dict:
             raise RuntimeError(f'Refusing to replace an unowned directory: {output}')
     if not (ROOT / 'launch/site/index.html').is_file():
         raise RuntimeError('Missing launch/site/index.html')
+    config = production_config()
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='.launch-stage-', dir=output.parent) as temp:
         stage = Path(temp)
         preserved = export_published(stage)
         shutil.copyfile(stage / 'index.html', stage / 'original-index.html')
         copy_input(ROOT / 'launch/site', stage)
+        render_production_page(stage / 'index.html', config)
         copy_input(ROOT / 'launch/demo', stage / 'demo')
         copy_input(ROOT / 'launch/evidence', stage / 'evidence')
         formal_sources = public_formal_inputs()
@@ -152,6 +193,7 @@ def build(output: Path) -> dict:
             'schema_version': 1,
             'source_commit': git('rev-parse', 'HEAD'),
             'source_dirty': bool(git('status', '--porcelain', '--untracked-files=all')),
+            'production': config,
             'published_base': PUBLISHED_REV,
             'preserved_file_count': len(preserved) - 1,
             'replaced_routes': ['index.html'],

@@ -1,0 +1,17 @@
+{
+  "status": "failed",
+  "scope": "RC3 editorial metadata, production subpath and controls smoke; no science generators run",
+  "production": {
+    "public_base_url": "https://noumenal-ai.github.io/transformer-learning-theory/",
+    "release_date": "2026-12-12"
+  },
+  "checks": [],
+  "console_errors": [],
+  "page_errors": [],
+  "external_requests": [],
+  "browser": "158.0.8127.108",
+  "local_url": "http://127.0.0.1:50895/transformer-learning-theory/",
+  "page_sha256": "8f447fe5d536ced4950f413473065fc5f693a796ff17a20dae597cf8d1d8e882",
+  "failure": "locator.textContent: Error: strict mode violation: locator('.eyebrow') resolved to 6 elements:\n    1) <div class=\"eyebrow\">…</div> aka getByText('RESEARCH DRAFT12 DECEMBER')\n    2) <p class=\"eyebrow\">TRANSFORMER LEARNING THEORY</p> aka getByText('TRANSFORMER LEARNING THEORY')\n    3) <p class=\"eyebrow\">PRESENTATION AND QUERY</p> aka getByText('PRESENTATION AND QUERY', { exact: true })\n    4) <p class=\"eyebrow\">FROM ILLUSTRATION TO RESEARCH</p> aka getByText('FROM ILLUSTRATION TO RESEARCH')\n    5) <span class=\"eyebrow\">THE ORIGINAL RESEARCH</span> aka getByText('THE ORIGINAL RESEARCH')\n    6) <p class=\"eyebrow\">OPEN TO INSPECTION</p> aka getByText('OPEN TO INSPECTION')\n\nCall log:\n\u001b[2m  - waiting for locator('.eyebrow')\u001b[22m\n\n    at /Users/ayush/Development/noumenal_reasoning_work/noumenal-reasoning-launch/scripts/tests/launch-rc3-browser.mjs:68:52\n    at async check (/Users/ayush/Development/noumenal_reasoning_work/noumenal-reasoning-launch/scripts/tests/launch-rc3-browser.mjs:56:20)\n    at async file:///Users/ayush/Development/noumenal_reasoning_work/noumenal-reasoning-launch/scripts/tests/launch-rc3-browser.mjs:60:3",
+  "checked_at": "2026-12-12T08:25:18.244Z"
+}

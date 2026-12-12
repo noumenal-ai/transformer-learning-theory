@@ -1,0 +1,74 @@
+{
+  "RC2_Independent_Review.md": {
+    "bytes": 12706,
+    "sha256": "84a6acec4cd3313fbf906f32a7e8f1f5cb21b29f8a2055593e28ffbccd0a3fb1"
+  },
+  "RC2_Next_Codex_Task.md": {
+    "bytes": 5085,
+    "sha256": "374ee1d7a9c3b42224c037a39fff8ae7204e3b673b9d101e8f24980e60cbcd19"
+  },
+  "RC2_Copy_Correction.patch": {
+    "bytes": 5955,
+    "sha256": "cb035f69db35bbe3f81f8d30ba74c7f48c5632c799c8032d84ff5bf13c6f4c8b"
+  },
+  "source_review/source_identity_independent.json": {
+    "bytes": 5549,
+    "sha256": "84818f6d28317f5cfa33569eabdc91fa4a084c209be1644ca95ceadbbc7ee575"
+  },
+  "source_review/review.json": {
+    "bytes": 2385,
+    "sha256": "fdcd7d6ca5719e79a23a84457d1839c0ca623ca81c7bd0ec7cbc15c7d5de07e4"
+  },
+  "archive_review/artifact_integrity.json": {
+    "bytes": 1835,
+    "sha256": "ed02514ec0ce357e3d1236eb64d12a08da20397b901a28ef655062c7280389f7"
+  },
+  "archive_review/ancestor_negative_controls.json": {
+    "bytes": 196,
+    "sha256": "34b833ef05796dd70a7242da585c36740b7954073508f4e88f44a89d5e449721"
+  },
+  "fresh_lean/update.json": {
+    "bytes": 459,
+    "sha256": "921d76cc6a98ea366e4a785e5965cf1dcfb7c88085693f554efad084b592b409"
+  },
+  "fresh_lean/update.log": {
+    "bytes": 1579,
+    "sha256": "b547af66f793cae77a6d3c99e56aa4e6b04e9abf48c350cc97222b5323a72190"
+  },
+  "fresh_lean/cache.json": {
+    "bytes": 690,
+    "sha256": "6bc258f51b442551e88d0f32ba49a6dabe0e9e822f041a454c2b22d502ffb5cc"
+  },
+  "fresh_lean/cache.log": {
+    "bytes": 25514,
+    "sha256": "ca97a07e0ed31788d06e8e5dbe0a492098dd4d0981d21d0582a3177f7ddb6f59"
+  },
+  "fresh_lean/build.json": {
+    "bytes": 3245,
+    "sha256": "f1f26480056532cc0127d46b23cb25195e1e571bae6f3ad5df2cdfc19261e62a"
+  },
+  "fresh_lean/build.log": {
+    "bytes": 6619,
+    "sha256": "fba87438d6842c14d2f5dc5144161cdbac19394fe02fbe71072724e78c5a7368"
+  },
+  "fresh_lean/report.json": {
+    "bytes": 507,
+    "sha256": "500056cdd6cb99091fdab32a9fc53043d9afc363ddfaacdcc0d5887a00c2ccb1"
+  },
+  "fresh_lean/report.log": {
+    "bytes": 3191,
+    "sha256": "16ff9cdff4dd5ef268e036e99d7817adaeb82c172271711cce787a58bb4e283b"
+  },
+  "fresh_lean/FRESH_CHECK_RESULT.json": {
+    "bytes": 3141,
+    "sha256": "846e13636bc4a97a2f6a3a55ec90913e1d43d026427d6438d54bdc07345434cd"
+  },
+  "fresh_lean/toolchain_receipt.json": {
+    "bytes": 430,
+    "sha256": "2c8ffb0c8329ac5c6a358dbdaf6986418a82dd49458c7fb5b44ef31ed481a0c3"
+  },
+  "INPUT_IDENTITIES.json": {
+    "bytes": 401,
+    "sha256": "45fdaa5c044830021876db69f827adf0a81221c3155b7700d68c5ef8a0f0d16c"
+  }
+}

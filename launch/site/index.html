@@ -8,8 +8,16 @@
   <meta property="og:title" content="What Can Thinking Build?">
   <meta property="og:description" content="A constructive formal result and a reproducible query program. Explore what composition makes possible, with the evidence and scope visible.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="social-preview.png">
+  <link rel="canonical" href="{{PUBLIC_BASE_URL}}">
+  <meta property="og:url" content="{{PUBLIC_BASE_URL}}">
+  <meta property="og:image" content="{{SOCIAL_IMAGE_URL}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="What can thinking build? Transformer Learning Theory and Presentation and Query - Noumenal research.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{SOCIAL_IMAGE_URL}}">
+  <meta name="twitter:image:alt" content="What can thinking build? Transformer Learning Theory and Presentation and Query - Noumenal research.">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script defer src="demo.js"></script>
@@ -23,7 +31,7 @@
   </header>
   <main id="main">
     <section class="hero wrap" aria-labelledby="title">
-      <div class="eyebrow"><span class="pill">RESEARCH DRAFT</span><span>12 DECEMBER 2026 · LOCAL RC2</span></div>
+      <div class="eyebrow"><span class="pill">RESEARCH DRAFT</span><span>{{RELEASE_DATE}} · PUBLIC RELEASE</span></div>
       <div class="hero-grid">
         <div>
           <h1 id="title">What can<br><em>thinking build?</em></h1>
@@ -57,7 +65,7 @@
       <div class="formal-status" data-claim="Q04"><strong id="formal-verification-status">RECHECKED PROOF SUBSET</strong><span id="formal-verification-detail">The selected hierarchy and witness declarations pass Lean 4.29 with only standard foundational axioms. This checks an extracted dependency subset, not the full transformer build.</span></div>
       <div class="witness-layout">
         <div class="witness-explanation"><h3>A constructive depth hierarchy</h3>
-          <p data-claim="Q05">A layer selects one of a fixed number of affine branches. Composing those layers produces an iterated tent function; a threshold reads out a binary route. The witness alternates more often than any route at the preceding depth is allowed to.</p>
+          <p data-claim="Q05">A layer selects one of a fixed number of affine branches. The witness composes specifically chosen layers into an iterated tent function; a threshold reads out a binary route. The witness alternates more often than any route at the preceding depth is allowed to.</p>
           <div class="theorem-statement" data-claim="Q06"><span>FOR EVERY d ≥ 1 AND L ≥ 0</span><code>grade(d, L) ⊊ grade(d, L + 1)</code><a href="https://github.com/Zetetic-Dhruv/transformer-learning-theory/blob/a8f9406f50220faa43eb70f73d4c3be00c098bec/TLT_Proofs/TemperedDesignLaw/PolyDepthSeparation.lean#L1270">polyDepthGrade_ssubset_succ</a><br><a href="formal-subset.tar.gz" download>Download the proof package</a></div>
           <p class="formal-scope" data-claim="Q07"><strong>Exact setting.</strong> Each layer has d + 1 branches, a shared quadratic score term and branch-specific affine terms; the shared term cancels in score comparisons. The output uses a binary affine readout. This is a structural expressivity result, not a training guarantee or a theorem about arbitrary pretrained LLMs.</p>
         </div>
@@ -135,10 +143,11 @@
         <a href="evidence/FORMAL_AUDIT.md"><span><strong>Theorems and dependencies</strong><span>Selected declarations, hypotheses and unavailable checks</span></span><span class="tag neutral">SOURCE REVIEW</span></a>
         <a href="evidence/LIMITATIONS.md"><span><strong>Limitations and corrections</strong><span>Program changes, answer counts and what remains untested</span></span><span class="tag neutral">READ ALONGSIDE</span></a>
         <a href="evidence/PROVENANCE.json"><span><strong>Release provenance</strong><span>Pinned repository, article and demonstration versions</span></span><span class="tag neutral">RC2</span></a>
+        <a href="evidence/RC3_RELEASE.md"><span><strong>Independent RC2 review</strong><span>Separate proof rebuild, source audit and release verification</span></span><span class="tag neutral">REVIEW RECORD</span></a>
       </div>
       <div class="reproduce"><span>RUN LOCALLY</span><code>python3 demo/ancestor_query_demo.py --output /tmp/ancestor-query.json</code><a href="demo/ancestor_query_demo.py" download>Download Python source</a></div>
     </div></section>
   </main>
-  <footer class="wrap"><div><a class="wordmark" href="https://github.com/noumenal-ai">noumenal</a><p>Research in public, with its boundaries visible.</p></div><div class="footer-links"><a href="CITATION.cff">Citation</a><a href="LICENSE">Apache-2.0 license</a><a href="https://github.com/Zetetic-Dhruv/transformer-learning-theory/tree/a8f9406f50220faa43eb70f73d4c3be00c098bec">Original source</a><a href="evidence/CLAIM_LEDGER.csv">Full claim ledger</a></div><p class="footer-note">Local release candidate · No journal endorsement · Publication pending review</p></footer>
+  <footer class="wrap"><div><a class="wordmark" href="https://github.com/noumenal-ai">noumenal</a><p>Research in public, with its boundaries visible.</p></div><div class="footer-links"><a href="CITATION.cff">Citation</a><a href="LICENSE">Apache-2.0 license</a><a href="https://github.com/Zetetic-Dhruv/transformer-learning-theory/tree/a8f9406f50220faa43eb70f73d4c3be00c098bec">Original source</a><a href="evidence/CLAIM_LEDGER.csv">Full claim ledger</a></div><p class="footer-note">Research draft · Selected proof subset rechecked · Evidence and scope available.</p></footer>
 </body>
 </html>

@@ -78,6 +78,7 @@ def prepare(output: Path) -> dict:
                         archive.addfile(info, stream)
         digest = builder.sha256(archive_path)
         record = {'source_commit': commit, 'published_base': builder.PUBLISHED_REV,
+                  'production': manifest['production'],
                   'archive': 'site.tar.gz', 'archive_sha256': digest,
                   'file_count': len(manifest['files']) + 1,
                   'status': 'Prepared locally; not published'}
