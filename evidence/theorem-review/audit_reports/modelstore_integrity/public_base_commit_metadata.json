@@ -1,0 +1,8 @@
+{
+  "verification": "Independent unauthenticated read of the public GitHub commit API during this audit",
+  "source_url": "https://api.github.com/repos/lean-dojo/TorchLean/git/commits/60e3f151bc537cacf4b3fbe17ab03b98efcee447",
+  "checked_date": "2026-12-12",
+  "commit": "60e3f151bc537cacf4b3fbe17ab03b98efcee447",
+  "tree": "80d5d8f360414cde268582910d4d17e275d59b6d",
+  "message": "Fix license detection and manualize docs workflow"
+}

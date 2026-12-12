@@ -1,0 +1,69 @@
+HeadDepth.Model (n : ℕ) (ι κ : Type) : Type
+HeadDepth.Head (ι κ : Type) : Type
+HeadDepth.Embedding (n : ℕ) (ι : Type) : Type
+HeadDepth.Mask (n : ℕ) : Type
+HeadDepth.ScoreRealizable (n : ℕ) (β : ℝ) (M : HeadDepth.Mask n) (hs : List ℕ) (S : HeadDepth.Cube n → ℝ) : Prop
+HeadDepth.Realizable (n : ℕ) (β : ℝ) (M : HeadDepth.Mask n) (hs : List ℕ) (f : HeadDepth.Cube n → Bool) : Prop
+HeadDepth.headPerLayer {n : ℕ} (β : ℝ) (M : HeadDepth.Mask n) (L : ℕ) (f : HeadDepth.Cube n → Bool) : ℕ∞
+HeadDepth.headTotal {n : ℕ} (β : ℝ) (M : HeadDepth.Mask n) (L : ℕ) (f : HeadDepth.Cube n → Bool) : ℕ∞
+def HeadDepth.ScoreRealizable : (n : ℕ) → ℝ → HeadDepth.Mask n → List ℕ → (HeadDepth.Cube n → ℝ) → Prop :=
+fun n β M hs S => ∃ ι κ x x_1 A, A.profile = hs ∧ ∀ (x_2 : HeadDepth.Cube n), A.score β M x_2 = S x_2
+@[reducible] def HeadDepth.Feat0 : ℕ → Type :=
+fun n => Fin (n + 1) ⊕ Unit
+def HeadDepth.Feat : ℕ → List ℕ → Type :=
+fun n x => List.brecOn x (HeadDepth.Feat._f n)
+HeadDepth.exists_layers_of_prog {n : ℕ} {β : ℝ} (hβ : β ≠ 0) (M : HeadDepth.Mask n) (hs : List ℕ)
+  (P : HeadDepth.Prog n hs) (T : Type) [Fintype T] [DecidableEq T] (e : HeadDepth.Feat n hs → T) :
+  Function.Injective e →
+    ∃ E Λs,
+      List.map HeadDepth.Layer.H Λs = hs ∧
+        ∀ (x : HeadDepth.Cube n) (i : Fin (n + 1)),
+          HeadDepth.run β M Λs (E.input x) i = (HeadDepth.indMat e).mulVec (HeadDepth.psi M hs P x i)
+'HeadDepth.exists_layers_of_prog' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.scoreRealizable_iff_prog {n : ℕ} {β : ℝ} (hβ : β ≠ 0) (M : HeadDepth.Mask n) (hs : List ℕ)
+  (S : HeadDepth.Cube n → ℝ) :
+  HeadDepth.ScoreRealizable n β M hs S ↔ ∃ P r c, ∀ (x : HeadDepth.Cube n), S x = HeadDepth.progScore M hs P r c x
+'HeadDepth.scoreRealizable_iff_prog' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.headPerLayer_one_symm {n : ℕ} {f : HeadDepth.Cube n → Bool} {F : ℕ → Bool} (hf : HeadDepth.IsSymm f F) {β : ℝ}
+  (hβ : β ≠ 0) (M : HeadDepth.Mask n) :
+  HeadDepth.headPerLayer β M 1 f = HeadDepth.degSign f ∧ HeadDepth.degSign f = ↑(HeadDepth.changes n F)
+'HeadDepth.headPerLayer_one_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.realizable_symm_two {n : ℕ} {f : HeadDepth.Cube n → Bool} {F : ℕ → Bool} (hf : HeadDepth.IsSymm f F) {β : ℝ}
+  (hβ : β ≠ 0) (M : HeadDepth.Mask n) : HeadDepth.Realizable n β M [1, 1] f
+'HeadDepth.realizable_symm_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.headPerLayer_symm {n : ℕ} {f : HeadDepth.Cube n → Bool} {F : ℕ → Bool} (hf : HeadDepth.IsSymm f F) {β : ℝ}
+  (hβ : β ≠ 0) (M : HeadDepth.Mask n) (L : ℕ) :
+  HeadDepth.headPerLayer β M L f =
+    if L = 0 then if HeadDepth.changes n F = 0 then 0 else ⊤
+    else if L = 1 then ↑(HeadDepth.changes n F) else min (↑(HeadDepth.changes n F)) 1
+'HeadDepth.headPerLayer_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.headTotal_symm {n : ℕ} {f : HeadDepth.Cube n → Bool} {F : ℕ → Bool} (hf : HeadDepth.IsSymm f F) {β : ℝ}
+  (hβ : β ≠ 0) (M : HeadDepth.Mask n) (L : ℕ) :
+  HeadDepth.headTotal β M L f =
+    if L = 0 then if HeadDepth.changes n F = 0 then 0 else ⊤
+    else if L = 1 then ↑(HeadDepth.changes n F) else min (↑(HeadDepth.changes n F)) 2
+'HeadDepth.headTotal_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.headPerLayer_parity {n : ℕ} {β : ℝ} (hβ : β ≠ 0) (M : HeadDepth.Mask n) (L : ℕ) :
+  HeadDepth.headPerLayer β M L (HeadDepth.parity n) =
+    if L = 0 then if n = 0 then 0 else ⊤ else if L = 1 then ↑n else min (↑n) 1
+'HeadDepth.headPerLayer_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.degSign_unbounded {β : ℝ} (hβ : β ≠ 0) (M : (n : ℕ) → HeadDepth.Mask n) {L : ℕ} (hL : 2 ≤ L) (m : ℕ) :
+  ∃ k f, HeadDepth.headPerLayer β (M k) L f = 1 ∧ ↑m ≤ HeadDepth.degSign f
+'HeadDepth.degSign_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.not_realizable_parity_beta_zero {n : ℕ} (hn : 2 ≤ n) (M : HeadDepth.Mask n) (hs : List ℕ) :
+  ¬HeadDepth.Realizable n 0 M hs (HeadDepth.parity n)
+'HeadDepth.not_realizable_parity_beta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+HeadDepth.lookup_bottom_query {n : ℕ} (M : HeadDepth.Mask n) (x : HeadDepth.Cube n) :
+  HeadDepth.psi M [1] HeadDepth.bottomProg x (Fin.last n) (HeadDepth.featAtom 0 HeadDepth.featBit) =
+    ↑(HeadDepth.weight x) / (↑n + 1)
+HeadDepth.lookup_logit {n : ℕ} (M : HeadDepth.Mask n) (lam : ℝ) (x : HeadDepth.Cube n) (j : Fin (n + 1)) :
+  HeadDepth.bil (HeadDepth.topForm lam) (HeadDepth.psi M [1] HeadDepth.bottomProg x j)
+      (HeadDepth.psi M [1] HeadDepth.bottomProg x (Fin.last n)) =
+    lam * (2 * ↑↑j * ↑(HeadDepth.weight x) - ↑↑j ^ 2)
+HeadDepth.lookup_score {n : ℕ} (M : HeadDepth.Mask n) (lam : ℝ) (ν : Fin (n + 1) → ℝ) (x : HeadDepth.Cube n) :
+  HeadDepth.progScore M [1, 1] (HeadDepth.lookupProg lam) (HeadDepth.lookupRead ν) 0 x =
+    ∑ j, ν j * TLT.softmax (fun j => lam * (2 * ↑↑j * ↑(HeadDepth.weight x) - ↑↑j ^ 2)) j
+HeadDepth.sign_sum_softmax {N : ℕ} (z ν : Fin (N + 1) → ℝ) (k : Fin (N + 1)) (γ : ℝ)
+  (hν : ∀ (j : Fin (N + 1)), ν j = 1 ∨ ν j = -1) (hgap : ∀ (j : Fin (N + 1)), j ≠ k → z j + γ ≤ z k)
+  (hγ : ↑N * Real.exp (-γ) < 1) : 0 < ∑ j, ν j * TLT.softmax z j ↔ ν k = 1
+'HeadDepth.lookup_score' depends on axioms: [propext, Classical.choice, Quot.sound]

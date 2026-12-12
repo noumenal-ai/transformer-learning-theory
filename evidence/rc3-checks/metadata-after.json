@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "scope": "RC3 editorial metadata, production subpath and controls smoke; no science generators run",
+  "production": {
+    "public_base_url": "https://noumenal-ai.github.io/transformer-learning-theory/",
+    "release_date": "2026-12-12"
+  },
+  "checks": [
+    {
+      "name": "production metadata, date and manuscript status",
+      "status": "passed",
+      "result": {
+        "canonical": "https://noumenal-ai.github.io/transformer-learning-theory/",
+        "metadata": {
+          "viewport": "width=device-width, initial-scale=1",
+          "description": "Constructive capability and precise limits: explore a transformer formalization, an explicit depth-hierarchy witness, and the Presentation and Query demonstration.",
+          "og:title": "What Can Thinking Build?",
+          "og:description": "A constructive formal result and a reproducible query program. Explore what composition makes possible, with the evidence and scope visible.",
+          "og:type": "website",
+          "og:url": "https://noumenal-ai.github.io/transformer-learning-theory/",
+          "og:image": "https://noumenal-ai.github.io/transformer-learning-theory/social-preview.png",
+          "og:image:width": "1200",
+          "og:image:height": "630",
+          "og:image:type": "image/png",
+          "og:image:alt": "What can thinking build? Transformer Learning Theory and Presentation and Query - Noumenal research.",
+          "twitter:card": "summary_large_image",
+          "twitter:image": "https://noumenal-ai.github.io/transformer-learning-theory/social-preview.png",
+          "twitter:image:alt": "What can thinking build? Transformer Learning Theory and Presentation and Query - Noumenal research."
+        },
+        "rendered_date": "12 DECEMBER 2026"
+      }
+    },
+    {
+      "name": "precise witness sentence and verified scope remain visible",
+      "status": "passed",
+      "result": {
+        "sentence": "The witness composes specifically chosen layers into an iterated tent function; a threshold reads out a binary route."
+      }
+    },
+    {
+      "name": "existing witness and recorded query controls smoke",
+      "status": "passed"
+    },
+    {
+      "name": "local links and social image resolve at production subpath",
+      "status": "passed",
+      "result": {
+        "base_path": "/transformer-learning-theory/",
+        "targets": [
+          "evidence/CAPABILITY_CONTEXT.md",
+          "evidence/FORMAL_RESULT_ASSESSMENT.md",
+          "formal-subset.tar.gz",
+          "demo/depth_witness.py",
+          "demo/depth_witness_results.json",
+          "evidence/FORMAL_AUDIT.md",
+          "formal-subset/Audit.lean",
+          "docs/",
+          "demo/README.md",
+          "demo/ancestor_query_results.json",
+          "demo/ancestor_query_demo.py",
+          "evidence/DEMO_AUDIT.md",
+          "evidence/LIMITATIONS.md",
+          "presentation-and-query/",
+          "research/presentation-and-query.pdf",
+          "formal-subset/README.md",
+          "evidence/REPRODUCE.md",
+          "evidence/PAGE_CLAIMS.csv",
+          "evidence/PROVENANCE.json",
+          "evidence/RC3_RELEASE.md",
+          "CITATION.cff",
+          "LICENSE",
+          "evidence/CLAIM_LEDGER.csv",
+          "social-preview.png"
+        ]
+      }
+    },
+    {
+      "name": "layout at 1440x1000",
+      "status": "passed",
+      "result": {
+        "width": 1440,
+        "height": 1000,
+        "document": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "name": "layout at 390x844",
+      "status": "passed",
+      "result": {
+        "width": 390,
+        "height": 844,
+        "document": 390,
+        "body": 390
+      }
+    },
+    {
+      "name": "layout at 320x700",
+      "status": "passed",
+      "result": {
+        "width": 320,
+        "height": 700,
+        "document": 320,
+        "body": 320
+      }
+    },
+    {
+      "name": "no browser errors or external page requests",
+      "status": "passed"
+    }
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "external_requests": [],
+  "browser": "158.0.8127.108",
+  "local_url": "http://127.0.0.1:50954/transformer-learning-theory/",
+  "page_sha256": "8f447fe5d536ced4950f413473065fc5f693a796ff17a20dae597cf8d1d8e882",
+  "checked_at": "2026-12-12T08:26:13.893Z"
+}

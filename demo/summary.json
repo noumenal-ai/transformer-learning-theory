@@ -1,0 +1,1299 @@
+{
+  "all_reported_tables_match": true,
+  "configuration": {
+    "edges": 32,
+    "nodes": 33,
+    "passes": 4,
+    "rounds_per_pass": 6
+  },
+  "original_small_example_descendants": [
+    "bob",
+    "ann",
+    "joe"
+  ],
+  "provenance": {
+    "fresh_counter": "Reset for each condition; increases on each rule attempt in finite passes",
+    "implementation_status": "Independent operational Python port; not formally verified",
+    "not_a_transformer_experiment": true,
+    "port_sha256": "a8aa8c6f94b429edad158f0369e23cd1496db377a051092be9277e07f91c8b8b",
+    "set_difference_order": "Stable answer-discovery order; Common Lisp leaves order unspecified",
+    "source": "presentation-and-query.pdf",
+    "source_pages": [
+      3,
+      4,
+      7,
+      8
+    ],
+    "source_sha256": "7abf2614e3da61a95c59e5c9e29dc39ed4ee498a1e7ea1d7e76c372591b2dd98",
+    "title": "Presentation and query: how a trained model teaches itself",
+    "world_order": "32 parent facts, original two rules, optional new rule, optional dump"
+  },
+  "qualitative_discrepancy": {
+    "finding": "The longest-link table is reproduced, but answer counts increase with the dump even under the original rules.",
+    "pdf_prose": "A thousand copies of (blah blah) change nothing.",
+    "scope": "Do not interpret unchanged longest reach as no change to all outputs.",
+    "with_dump_answer_counts": [
+      63,
+      93,
+      122,
+      150
+    ],
+    "without_dump_answer_counts": [
+      49,
+      79,
+      108,
+      136
+    ]
+  },
+  "results": [
+    {
+      "dump_items": 0,
+      "false_answer_count": 0,
+      "longest_links": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "matches_reported": true,
+      "name": "two_rules",
+      "new_transitive_rule": false,
+      "passes": [
+        {
+          "answer_count": 49,
+          "false_answer_count": 0,
+          "longest_link": 2,
+          "pass": 1,
+          "places": 34,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 0,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 1,
+              "open_kept": 1,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 32,
+              "open_dropped": 30,
+              "open_generated": 64,
+              "open_kept": 34,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 49,
+              "open_at_start": 34,
+              "open_dropped": 0,
+              "open_generated": 17,
+              "open_kept": 17,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 49,
+              "open_at_start": 17,
+              "open_dropped": 0,
+              "open_generated": 17,
+              "open_kept": 17,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 79,
+          "false_answer_count": 0,
+          "longest_link": 3,
+          "pass": 2,
+          "places": 83,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 49,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 49,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 1,
+              "open_kept": 1,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 49,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 79,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 64,
+              "open_kept": 64,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 79,
+              "open_at_start": 64,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 79,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 31,
+              "open_kept": 31,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 108,
+          "false_answer_count": 0,
+          "longest_link": 4,
+          "pass": 3,
+          "places": 113,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 79,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 79,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 1,
+              "open_kept": 1,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 79,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 108,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 64,
+              "open_kept": 64,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 108,
+              "open_at_start": 64,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 108,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 31,
+              "open_kept": 31,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 136,
+          "false_answer_count": 0,
+          "longest_link": 5,
+          "pass": 4,
+          "places": 142,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 108,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 108,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 1,
+              "open_kept": 1,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 108,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 136,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 64,
+              "open_kept": 64,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 136,
+              "open_at_start": 64,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 136,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 31,
+              "open_kept": 31,
+              "round": 6
+            }
+          ]
+        }
+      ],
+      "reported_longest_links": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "dump_items": 1000,
+      "false_answer_count": 0,
+      "longest_links": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "matches_reported": true,
+      "name": "two_rules_1000_dump",
+      "new_transitive_rule": false,
+      "passes": [
+        {
+          "answer_count": 63,
+          "false_answer_count": 0,
+          "longest_link": 2,
+          "pass": 1,
+          "places": 1034,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 0,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 1,
+              "open_kept": 1,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 64,
+              "open_kept": 64,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 64,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 31,
+              "open_kept": 31,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 93,
+          "false_answer_count": 0,
+          "longest_link": 3,
+          "pass": 2,
+          "places": 1097,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 1,
+              "open_kept": 1,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 93,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 64,
+              "open_kept": 64,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 93,
+              "open_at_start": 64,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 93,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 31,
+              "open_kept": 31,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 122,
+          "false_answer_count": 0,
+          "longest_link": 4,
+          "pass": 3,
+          "places": 1127,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 93,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 93,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 1,
+              "open_kept": 1,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 93,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 64,
+              "open_kept": 64,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 64,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 31,
+              "open_kept": 31,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 150,
+          "false_answer_count": 0,
+          "longest_link": 5,
+          "pass": 4,
+          "places": 1156,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 1,
+              "open_kept": 1,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 150,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 64,
+              "open_kept": 64,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 150,
+              "open_at_start": 64,
+              "open_dropped": 0,
+              "open_generated": 32,
+              "open_kept": 32,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 150,
+              "open_at_start": 32,
+              "open_dropped": 0,
+              "open_generated": 31,
+              "open_kept": 31,
+              "round": 6
+            }
+          ]
+        }
+      ],
+      "reported_longest_links": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "dump_items": 0,
+      "false_answer_count": 0,
+      "longest_links": [
+        2,
+        4,
+        8,
+        14
+      ],
+      "matches_reported": true,
+      "name": "new_rule",
+      "new_transitive_rule": true,
+      "passes": [
+        {
+          "answer_count": 44,
+          "false_answer_count": 0,
+          "longest_link": 2,
+          "pass": 1,
+          "places": 35,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 0,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 35,
+              "open_kept": 35,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 35,
+              "open_dropped": 95,
+              "open_generated": 130,
+              "open_kept": 35,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 44,
+              "open_at_start": 35,
+              "open_dropped": 0,
+              "open_generated": 23,
+              "open_kept": 23,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 44,
+              "open_at_start": 23,
+              "open_dropped": 10,
+              "open_generated": 45,
+              "open_kept": 35,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 85,
+          "false_answer_count": 0,
+          "longest_link": 4,
+          "pass": 2,
+          "places": 79,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 44,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 44,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 44,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 79,
+              "open_kept": 79,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 85,
+              "open_at_start": 79,
+              "open_dropped": 183,
+              "open_generated": 262,
+              "open_kept": 79,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 85,
+              "open_at_start": 79,
+              "open_dropped": 0,
+              "open_generated": 52,
+              "open_kept": 52,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 85,
+              "open_at_start": 52,
+              "open_dropped": 62,
+              "open_generated": 141,
+              "open_kept": 79,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 158,
+          "false_answer_count": 0,
+          "longest_link": 8,
+          "pass": 3,
+          "places": 120,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 85,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 85,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 85,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 120,
+              "open_kept": 120,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 158,
+              "open_at_start": 120,
+              "open_dropped": 265,
+              "open_generated": 385,
+              "open_kept": 120,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 158,
+              "open_at_start": 120,
+              "open_dropped": 16,
+              "open_generated": 136,
+              "open_kept": 120,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 158,
+              "open_at_start": 120,
+              "open_dropped": 125,
+              "open_generated": 245,
+              "open_kept": 120,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 270,
+          "false_answer_count": 0,
+          "longest_link": 14,
+          "pass": 4,
+          "places": 193,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 158,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 158,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 158,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 193,
+              "open_kept": 193,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 270,
+              "open_at_start": 193,
+              "open_dropped": 411,
+              "open_generated": 604,
+              "open_kept": 193,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 270,
+              "open_at_start": 193,
+              "open_dropped": 202,
+              "open_generated": 395,
+              "open_kept": 193,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 270,
+              "open_at_start": 193,
+              "open_dropped": 426,
+              "open_generated": 619,
+              "open_kept": 193,
+              "round": 6
+            }
+          ]
+        }
+      ],
+      "reported_longest_links": [
+        2,
+        4,
+        8,
+        14
+      ]
+    },
+    {
+      "dump_items": 100,
+      "false_answer_count": 0,
+      "longest_links": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "matches_reported": true,
+      "name": "new_rule_100_dump",
+      "new_transitive_rule": true,
+      "passes": [
+        {
+          "answer_count": 63,
+          "false_answer_count": 0,
+          "longest_link": 2,
+          "pass": 1,
+          "places": 135,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 0,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 35,
+              "open_kept": 35,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 35,
+              "open_dropped": 0,
+              "open_generated": 130,
+              "open_kept": 130,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 130,
+              "open_dropped": 60,
+              "open_generated": 195,
+              "open_kept": 135,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 135,
+              "open_dropped": 39,
+              "open_generated": 174,
+              "open_kept": 135,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 122,
+          "false_answer_count": 0,
+          "longest_link": 4,
+          "pass": 2,
+          "places": 198,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 98,
+              "open_kept": 98,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 98,
+              "open_dropped": 121,
+              "open_generated": 319,
+              "open_kept": 198,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 198,
+              "open_dropped": 105,
+              "open_generated": 303,
+              "open_kept": 198,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 198,
+              "open_dropped": 260,
+              "open_generated": 458,
+              "open_kept": 198,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 228,
+          "false_answer_count": 0,
+          "longest_link": 8,
+          "pass": 3,
+          "places": 257,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 157,
+              "open_kept": 157,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 157,
+              "open_dropped": 239,
+              "open_generated": 496,
+              "open_kept": 257,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 257,
+              "open_dropped": 144,
+              "open_generated": 401,
+              "open_kept": 257,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 257,
+              "open_dropped": 718,
+              "open_generated": 975,
+              "open_kept": 257,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 392,
+          "false_answer_count": 0,
+          "longest_link": 16,
+          "pass": 4,
+          "places": 363,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 263,
+              "open_kept": 263,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 392,
+              "open_at_start": 263,
+              "open_dropped": 451,
+              "open_generated": 814,
+              "open_kept": 363,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 392,
+              "open_at_start": 363,
+              "open_dropped": 215,
+              "open_generated": 578,
+              "open_kept": 363,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 392,
+              "open_at_start": 363,
+              "open_dropped": 2066,
+              "open_generated": 2429,
+              "open_kept": 363,
+              "round": 6
+            }
+          ]
+        }
+      ],
+      "reported_longest_links": [
+        2,
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "dump_items": 1000,
+      "false_answer_count": 0,
+      "longest_links": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "matches_reported": true,
+      "name": "new_rule_1000_dump",
+      "new_transitive_rule": true,
+      "passes": [
+        {
+          "answer_count": 63,
+          "false_answer_count": 0,
+          "longest_link": 2,
+          "pass": 1,
+          "places": 1035,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 0,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 35,
+              "open_kept": 35,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 32,
+              "open_at_start": 35,
+              "open_dropped": 0,
+              "open_generated": 130,
+              "open_kept": 130,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 130,
+              "open_dropped": 0,
+              "open_generated": 195,
+              "open_kept": 195,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 195,
+              "open_dropped": 0,
+              "open_generated": 321,
+              "open_kept": 321,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 122,
+          "false_answer_count": 0,
+          "longest_link": 4,
+          "pass": 2,
+          "places": 1098,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 63,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 98,
+              "open_kept": 98,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 98,
+              "open_dropped": 0,
+              "open_generated": 319,
+              "open_kept": 319,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 319,
+              "open_dropped": 0,
+              "open_generated": 384,
+              "open_kept": 384,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 384,
+              "open_dropped": 24,
+              "open_generated": 1122,
+              "open_kept": 1098,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 228,
+          "false_answer_count": 0,
+          "longest_link": 8,
+          "pass": 3,
+          "places": 1157,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 122,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 157,
+              "open_kept": 157,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 157,
+              "open_dropped": 0,
+              "open_generated": 496,
+              "open_kept": 496,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 496,
+              "open_dropped": 0,
+              "open_generated": 561,
+              "open_kept": 561,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 561,
+              "open_dropped": 1146,
+              "open_generated": 2303,
+              "open_kept": 1157,
+              "round": 6
+            }
+          ]
+        },
+        {
+          "answer_count": 392,
+          "false_answer_count": 0,
+          "longest_link": 16,
+          "pass": 4,
+          "places": 1263,
+          "rounds": [
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 1,
+              "open_dropped": 0,
+              "open_generated": 3,
+              "open_kept": 3,
+              "round": 1
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 3,
+              "open_dropped": 0,
+              "open_generated": 2,
+              "open_kept": 2,
+              "round": 2
+            },
+            {
+              "distinct_answers_so_far": 228,
+              "open_at_start": 2,
+              "open_dropped": 0,
+              "open_generated": 263,
+              "open_kept": 263,
+              "round": 3
+            },
+            {
+              "distinct_answers_so_far": 392,
+              "open_at_start": 263,
+              "open_dropped": 0,
+              "open_generated": 814,
+              "open_kept": 814,
+              "round": 4
+            },
+            {
+              "distinct_answers_so_far": 392,
+              "open_at_start": 814,
+              "open_dropped": 0,
+              "open_generated": 879,
+              "open_kept": 879,
+              "round": 5
+            },
+            {
+              "distinct_answers_so_far": 392,
+              "open_at_start": 879,
+              "open_dropped": 4158,
+              "open_generated": 5421,
+              "open_kept": 1263,
+              "round": 6
+            }
+          ]
+        }
+      ],
+      "reported_longest_links": [
+        2,
+        4,
+        8,
+        16
+      ]
+    }
+  ],
+  "source_results_sha256": "36a11272b97e94a80f22298cc1cb4ea442615263547f953625b8b6ca6eb45ffa",
+  "total_answer_instances_checked": 2967,
+  "total_false_answers": 0,
+  "verification": "Every returned ancestor pair checked by independent graph BFS"
+}

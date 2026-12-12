@@ -1,0 +1,7 @@
+{
+  "method": "Exact payload copy operations of scripts/build-and-deploy-docs.sh at upstream/main, applied to a temporary fixture; no deployment executed",
+  "article_present_before": true,
+  "article_present_after_legacy_copy": false,
+  "api_present_after_legacy_copy": true,
+  "result": "REPRODUCED: replacing gh-pages with this payload removes the article"
+}

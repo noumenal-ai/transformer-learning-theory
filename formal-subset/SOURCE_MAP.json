@@ -1,0 +1,97 @@
+{
+  "declarations": [
+    "TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ",
+    "TLT.TemperedDesignLaw.polyDepthGrade_succ_subset",
+    "TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade",
+    "TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade",
+    "TLT.TemperedDesignLaw.polyRoute_alternations_le",
+    "TLT.TemperedDesignLaw.polyTentRoute_alternations_eq"
+  ],
+  "files": {
+    "LaunchSupport.lean": {
+      "change": "exact original blocks with original namespaces; new Mathlib-only imports",
+      "extracts": [
+        {
+          "extract_sha256": "5e27d03e29fbf00717de6edfef330fadb34c289eb8b37180e94963f390edb43b",
+          "first_line": 73,
+          "last_line": 111,
+          "source": "TLT_Proofs/Routing/MeasurableScoreRouting.lean",
+          "source_sha256": "9f0f8584a1ca23fb1c1b9131603c87a87d55fdf404a295829047b5dd4e816d2d"
+        },
+        {
+          "extract_sha256": "863623d248c3da11455406963e9ccb4172fd9c5f3039fc90752edf1d4e740dbd",
+          "first_line": 258,
+          "last_line": 266,
+          "source": "TLT_Proofs/TemperedDesignLaw/CertificateReal.lean",
+          "source_sha256": "e54bb0503a14c14780a6c2c5627d742f3106f79668369ff04515cc77ace7736e"
+        }
+      ],
+      "generated_sha256": "505935940d7c7bf75c12448054cca0ded922f03b9ea186186991eb6544c82a69"
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthLadder.lean": {
+      "change": "EOF whitespace only after final namespace; declaration/definition/proof bodies byte-identical",
+      "generated_sha256": "82a5a2ebcb88edd6d6a42f24b47d43926ac27d56cee3bf442eca537ada82ebd9",
+      "original_sha256": "f8206a8716b787365ea4ded60bf1bab2d60541dcc01bce6bb519e89251cb911e",
+      "terminal_newline_bytes_removed": 1
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthLadderGeneral.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "38760c9070af25f2cca8f18c8b3eda894836789f5cc801b0579b09ecddba4eb5",
+      "original_sha256": "38760c9070af25f2cca8f18c8b3eda894836789f5cc801b0579b09ecddba4eb5"
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthSeparationDim.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "3191409a5ed1c9e769936949f828503e95ed909157d8b164fd5eb46fc3128e3d",
+      "original_sha256": "3191409a5ed1c9e769936949f828503e95ed909157d8b164fd5eb46fc3128e3d"
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxHierarchy.lean": {
+      "change": "imports only; declaration/definition/proof bodies byte-identical",
+      "generated_sha256": "4010027c5bdfe14f23f9cab8bcac3fe5c4cc8eb2d99f0cf17ddcce37a4fabe9c",
+      "original_sha256": "ba5f3415cc6a2b821a73fcf069af8ee5a888c93f5f88826147efb41ba122bde2"
+    },
+    "TLT_Proofs/TemperedDesignLaw/MuxWidth.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "00d5d0b8549584042cf987fe9fda47f551d686b7c22a89519579827b60a65c5a",
+      "original_sha256": "00d5d0b8549584042cf987fe9fda47f551d686b7c22a89519579827b60a65c5a"
+    },
+    "TLT_Proofs/TemperedDesignLaw/PolyDepthSeparation.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "426055ac429f0e09635bc0a08eba32a4ec0cf0b268bf771d530996403dd6948e",
+      "original_sha256": "426055ac429f0e09635bc0a08eba32a4ec0cf0b268bf771d530996403dd6948e"
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadDepthSeparation.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "ca86371607c0b3e9cbf2b6c2af87985f0a17a54fcaffe8b72a81d4f9a636108b",
+      "original_sha256": "ca86371607c0b3e9cbf2b6c2af87985f0a17a54fcaffe8b72a81d4f9a636108b"
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadDepthSeparation3.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "ee99ee62205837693d31cd3ea7518a6626f532c36aee2bd8e695e2881e6e7895",
+      "original_sha256": "ee99ee62205837693d31cd3ea7518a6626f532c36aee2bd8e695e2881e6e7895"
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadraticDepth.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "e7eb0a79ad8484c22aeb2daa72c7bcd29313296e244c4dff07051749b1044bb4",
+      "original_sha256": "e7eb0a79ad8484c22aeb2daa72c7bcd29313296e244c4dff07051749b1044bb4"
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadraticExpressivity.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "e13368cca675c49b07be97e739d9939653761369b450d45a1becf01c631ba924",
+      "original_sha256": "e13368cca675c49b07be97e739d9939653761369b450d45a1becf01c631ba924"
+    },
+    "TLT_Proofs/TemperedDesignLaw/QuadraticWidth.lean": {
+      "change": "whole file byte-identical",
+      "generated_sha256": "8a032345b389e6d9dd92500dc06dcace6fa43cf698f4433f244316aad5d54f5a",
+      "original_sha256": "8a032345b389e6d9dd92500dc06dcace6fa43cf698f4433f244316aad5d54f5a"
+    }
+  },
+  "lean_options": {
+    "autoImplicit": false
+  },
+  "lean_toolchain": "leanprover/lean4:v4.29.0",
+  "mathlib_commit": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+  "scope": "Constructive routing-depth hierarchy only. Does not rebuild the original import closure or certify the TorchLean transformer implementation.",
+  "source_commit": "a8f9406f50220faa43eb70f73d4c3be00c098bec",
+  "source_repository": "https://github.com/Zetetic-Dhruv/transformer-learning-theory",
+  "support_context": "Original namespaces and noncomputable section for the coordinate-span block are preserved."
+}

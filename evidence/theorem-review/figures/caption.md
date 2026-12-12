@@ -1,0 +1,7 @@
+# Figure: Float32 produces five tied maxima
+
+**Caption.** Near-target logit differences for the recorded case **n=16,384, k=8,192, λ=16,385**. The blue series shows the nine recorded exact ideal logits after subtracting the exact ideal target logit. The orange series shows the nine recorded float32 formed logits after subtracting the recorded global formed-logit maximum. Both references equal 1,099,578,736,640 in this case, but the two reference definitions are kept distinct. The ideal logits have a unique maximum at j=k; the recorded float32 logits attain their global maximum at five positions, j−k∈{−2,−1,0,1,2}, highlighted by rings and a bracket. Lines connect recorded positions as visual guides.
+
+This figure uses only `independent_gaussian_review.json`: it displays **reduced source equations, one independently checked arithmetic case**. It does not report a full-network or training result, or a new numerical sweep. It is a numerical-realization counterexample, not a contradiction of the exact-real Lean theorem. No softmax probabilities are plotted or recomputed.
+
+**Reproduction.** Run `python3 plot_logit_tie.py` from any directory. The default input path is resolved relative to the script. The script writes `float32_logit_tie.svg`, `float32_logit_tie.png`, and `figure_data.json`, which records the exact plotted differences and input SHA-256. Reference subtraction uses exact recorded integers/Fractions before conversion to display coordinates; the vertical scale is in thousands.

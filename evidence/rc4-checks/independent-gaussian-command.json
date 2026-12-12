@@ -1,0 +1,26 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "/Users/ayush/Development/noumenal_reasoning_work/private-handoff/theorem-integration/received/reproducible/experiments/check_one_gaussian_failure_portable.py",
+    "--source-file",
+    "/Users/ayush/Development/noumenal_reasoning_work/private-handoff/theorem-integration/reproduction-work/lean431/transformer-program/head-depth/HeadDepth/Symmetric.lean",
+    "--diagnostic-script",
+    "/Users/ayush/Development/noumenal_reasoning_work/private-handoff/theorem-integration/received/numerical_evidence/gaussian_lookup_diagnostics.py",
+    "--diagnostic-results",
+    "/Users/ayush/Development/noumenal_reasoning_work/private-handoff/theorem-integration/received/numerical_evidence/gaussian_lookup_results.json",
+    "--output",
+    "launch/evidence/rc4-checks/independent-gaussian-rerun.json"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 0.403,
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "scope": "One fixed reduced-equation case only; no full sweep, matrix-network execution or training."
+}

@@ -1,0 +1,66 @@
+{
+  "completed": 12,
+  "total": 12,
+  "records": [
+    {
+      "module": "NN.Spec.Core.Context",
+      "exit_code": 0,
+      "elapsed_seconds": 4.559
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32",
+      "exit_code": 0,
+      "elapsed_seconds": 5.594
+    },
+    {
+      "module": "NN.Floats.IEEEExec.MkBitsToDyadic",
+      "exit_code": 0,
+      "elapsed_seconds": 7.359
+    },
+    {
+      "module": "NN.Spec.Floats.RoundFinitenessStaged",
+      "exit_code": 0,
+      "elapsed_seconds": 6.139
+    },
+    {
+      "module": "NN.Spec.Core.Shape",
+      "exit_code": 0,
+      "elapsed_seconds": 1.872
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 2.323
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Constructors",
+      "exit_code": 0,
+      "elapsed_seconds": 2.875
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Linalg",
+      "exit_code": 0,
+      "elapsed_seconds": 2.022
+    },
+    {
+      "module": "NN.Spec.Core.TensorOps",
+      "exit_code": 0,
+      "elapsed_seconds": 2.985
+    },
+    {
+      "module": "NN.Spec.Core.TensorReductionShape",
+      "exit_code": 0,
+      "elapsed_seconds": 15.548
+    },
+    {
+      "module": "NN.Spec.Layers.Activation",
+      "exit_code": 0,
+      "elapsed_seconds": 3.489
+    },
+    {
+      "module": "NN.Spec.Layers.SoftmaxVecCoordReadStaged",
+      "exit_code": 0,
+      "elapsed_seconds": 3.077
+    }
+  ]
+}

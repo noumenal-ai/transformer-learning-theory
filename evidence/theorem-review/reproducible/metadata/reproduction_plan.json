@@ -1,0 +1,1307 @@
+{
+  "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+  "import_parser": "Single-line import declarations after nested block/line comment and string removal; module-token validation. Selected original module order unchanged.",
+  "lean429": {
+    "archive_prefix": "Theorem-source-package/torchlean-lean4.29-896f651/",
+    "config_sha256": {
+      "lake-manifest.json": "afb5390ad939d89c332e2cc195d69976ad0bf72a2ae476851b2d88ab64ec51a5",
+      "lakefile.lean": "ade3638eeea005286db8cef3a421d1c915c2ea8f1c2f5ac4ec418568751c5f86",
+      "lean-toolchain": "651c8accb402b0c071cd336e9d3dc0a55516b1bfb434ddc4801f14936785b1d2"
+    },
+    "dependencies": {
+      "NN.Floats.IEEEExec.Exec32": [
+        "NN.Spec.Core.Context"
+      ],
+      "NN.Floats.IEEEExec.MkBitsToDyadic": [
+        "NN.Floats.IEEEExec.Exec32"
+      ],
+      "NN.Spec.Core.Context": [],
+      "NN.Spec.Core.Shape": [],
+      "NN.Spec.Core.Tensor.Constructors": [
+        "NN.Spec.Core.Context",
+        "NN.Spec.Core.Tensor.Core"
+      ],
+      "NN.Spec.Core.Tensor.Core": [
+        "NN.Spec.Core.Shape"
+      ],
+      "NN.Spec.Core.Tensor.Linalg": [
+        "NN.Spec.Core.Tensor.Core"
+      ],
+      "NN.Spec.Core.TensorOps": [
+        "NN.Spec.Core.Context",
+        "NN.Spec.Core.Tensor.Core"
+      ],
+      "NN.Spec.Core.TensorReductionShape": [
+        "NN.Spec.Core.Tensor.Constructors",
+        "NN.Spec.Core.Tensor.Linalg",
+        "NN.Spec.Core.TensorOps"
+      ],
+      "NN.Spec.Floats.RoundFinitenessStaged": [
+        "NN.Floats.IEEEExec.Exec32",
+        "NN.Floats.IEEEExec.MkBitsToDyadic"
+      ],
+      "NN.Spec.Layers.Activation": [
+        "NN.Spec.Core.TensorReductionShape"
+      ],
+      "NN.Spec.Layers.SoftmaxVecCoordReadStaged": [
+        "NN.Spec.Layers.Activation",
+        "NN.Floats.IEEEExec.Exec32"
+      ]
+    },
+    "external_imports": [
+      "Init.Grind",
+      "Mathlib.Algebra.Group.Defs",
+      "Mathlib.Algebra.Group.Pi.Basic",
+      "Mathlib.Algebra.Group.TransferInstance",
+      "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+      "Mathlib.Analysis.Complex.Exponential",
+      "Mathlib.Analysis.Complex.Trigonometric",
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Mathlib.Data.Nat.Bitwise",
+      "Mathlib.Data.Nat.Init",
+      "Mathlib.Data.Real.Basic",
+      "Mathlib.Data.Real.Sqrt",
+      "Mathlib.Logic.Basic",
+      "Mathlib.Logic.Equiv.Defs"
+    ],
+    "extracted_source_files": 12,
+    "mapping_file": "source_mapping429.json",
+    "mapping_sha256": "1b03eb7f96c21d4581037e0d0c07a32490897c39d189e92d48373fba90b112af",
+    "targets": [
+      "NN.Spec.Floats.RoundFinitenessStaged",
+      "NN.Spec.Layers.SoftmaxVecCoordReadStaged"
+    ],
+    "topological_order": [
+      "NN.Spec.Core.Context",
+      "NN.Floats.IEEEExec.Exec32",
+      "NN.Floats.IEEEExec.MkBitsToDyadic",
+      "NN.Spec.Floats.RoundFinitenessStaged",
+      "NN.Spec.Core.Shape",
+      "NN.Spec.Core.Tensor.Core",
+      "NN.Spec.Core.Tensor.Constructors",
+      "NN.Spec.Core.Tensor.Linalg",
+      "NN.Spec.Core.TensorOps",
+      "NN.Spec.Core.TensorReductionShape",
+      "NN.Spec.Layers.Activation",
+      "NN.Spec.Layers.SoftmaxVecCoordReadStaged"
+    ]
+  },
+  "lean431": {
+    "archive_prefix": "Theorem-source-package/internal-54ab74c/",
+    "config_sha256": {
+      "lake-manifest.json": "3395e86b1a55438d63c0d7e4bf8192d6fa25e5c9052c8cd2dc435802b486b3f7",
+      "lakefile.lean": "dec78768cd577237e1172c214fcaad524499c17dff4155d6441efcc83c9334a6",
+      "lean-toolchain": "efac0b94923b2d8b6840cd35be9177ad0fc5ab2332f4f4311c98712cee92fdee"
+    },
+    "dependencies": {
+      "Cslib.Foundations.Lint.Basic": [],
+      "Cslib.Init": [
+        "Cslib.Foundations.Lint.Basic"
+      ],
+      "Cslib.MachineLearning.PACLearning.Defs": [
+        "Cslib.Init"
+      ],
+      "Cslib.MachineLearning.PACLearning.VersionSpace": [
+        "Cslib.MachineLearning.PACLearning.Defs"
+      ],
+      "Cslib.MachineLearning.PACLearning.VersionSpaceLattice": [
+        "Cslib.MachineLearning.PACLearning.VersionSpace"
+      ],
+      "ExchangeWitness.Arithmetic": [
+        "NeuralArtifacts.Pooling"
+      ],
+      "ExchangeWitness.Capacity": [
+        "ExchangeWitness.LinearAttention",
+        "ExchangeWitness.Chains",
+        "NeuralArtifacts.Policy",
+        "NeuralArtifacts.GeneralWidth"
+      ],
+      "ExchangeWitness.Chains": [
+        "NeuralArtifacts.FiniteOrder"
+      ],
+      "ExchangeWitness.Clamped": [
+        "ExchangeWitness.Capacity"
+      ],
+      "ExchangeWitness.LinearAttention": [
+        "ExchangeWitness.Arithmetic"
+      ],
+      "ExchangeWitness.MaxPooling": [
+        "ExchangeWitness.Capacity"
+      ],
+      "ExchangeWitness.Position": [
+        "ExchangeWitness.LinearAttention",
+        "NeuralArtifacts.Policy"
+      ],
+      "ExchangeWitness.Volume": [
+        "ExchangeWitness.Clamped",
+        "ExchangeWitness.Wraparound",
+        "ExchangeWitness.MaxPooling"
+      ],
+      "ExchangeWitness.Wraparound": [
+        "ExchangeWitness.Capacity"
+      ],
+      "FLT_Proofs.Basic": [],
+      "FLT_Proofs.Complexity.Amalgamation": [
+        "FLT_Proofs.Complexity.Interpolation"
+      ],
+      "FLT_Proofs.Complexity.BorelAnalyticBridge": [
+        "FLT_Proofs.Complexity.Measurability",
+        "FLT_Proofs.PureMath.AnalyticMeasurability"
+      ],
+      "FLT_Proofs.Complexity.Generalization": [
+        "FLT_Proofs.Basic",
+        "FLT_Proofs.Data",
+        "FLT_Proofs.Learner.Core",
+        "FLT_Proofs.Learner.Active",
+        "FLT_Proofs.Criterion.Online",
+        "FLT_Proofs.Criterion.PAC",
+        "FLT_Proofs.Complexity.VCDimension",
+        "FLT_Proofs.Complexity.Structures"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.BooleanComb": [
+        "FLT_Proofs.Complexity.VCDimension",
+        "FLT_Proofs.Complexity.IndependentVC.Relabel"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.Dudley": [
+        "FLT_Proofs.Complexity.VCDimension",
+        "FLT_Proofs.Complexity.IndependentVC.VCFinite"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.FiniteSauerShelah": [],
+      "FLT_Proofs.Complexity.IndependentVC.Finiteness": [],
+      "FLT_Proofs.Complexity.IndependentVC.Growth": [
+        "FLT_Proofs.Complexity.IndependentVC.BooleanComb"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.GrowthMul": [
+        "FLT_Proofs.Complexity.IndependentVC.Growth"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.GrowthSauerShelah": [
+        "FLT_Proofs.Complexity.VCDimension",
+        "FLT_Proofs.Complexity.IndependentVC.FiniteSauerShelah"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.Monotone": [
+        "FLT_Proofs.Complexity.VCDimension"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.Pseudodimension": [
+        "FLT_Proofs.Complexity.Structures",
+        "FLT_Proofs.Complexity.IndependentVC.Dudley",
+        "FLT_Proofs.Complexity.IndependentVC.Monotone"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.Relabel": [
+        "FLT_Proofs.Complexity.VCDimension"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.ShatterCount": [
+        "FLT_Proofs.Complexity.IndependentVC.GrowthMul"
+      ],
+      "FLT_Proofs.Complexity.IndependentVC.VCFinite": [
+        "FLT_Proofs.Complexity.IndependentVC.Finiteness",
+        "FLT_Proofs.Complexity.IndependentVC.ShatterCount"
+      ],
+      "FLT_Proofs.Complexity.Interpolation": [
+        "FLT_Proofs.Complexity.BorelAnalyticBridge"
+      ],
+      "FLT_Proofs.Complexity.Littlestone": [
+        "FLT_Proofs.Complexity.VCDimension"
+      ],
+      "FLT_Proofs.Complexity.Measurability": [
+        "FLT_Proofs.Basic",
+        "FLT_Proofs.Data",
+        "FLT_Proofs.Complexity.Symmetrization"
+      ],
+      "FLT_Proofs.Complexity.Ordinal": [
+        "FLT_Proofs.Complexity.VCDimension",
+        "FLT_Proofs.Complexity.Littlestone"
+      ],
+      "FLT_Proofs.Complexity.Rademacher": [
+        "FLT_Proofs.Complexity.VCDimension",
+        "FLT_Proofs.Complexity.Generalization"
+      ],
+      "FLT_Proofs.Complexity.Structures": [
+        "FLT_Proofs.Basic",
+        "FLT_Proofs.Learner.Core",
+        "FLT_Proofs.Complexity.VCDimension",
+        "FLT_Proofs.Criterion.Online"
+      ],
+      "FLT_Proofs.Complexity.Symmetrization": [
+        "FLT_Proofs.Basic",
+        "FLT_Proofs.Complexity.Generalization",
+        "FLT_Proofs.Complexity.Rademacher",
+        "ZPM.Probability.Exchangeability.Basic"
+      ],
+      "FLT_Proofs.Complexity.VCDimension": [
+        "FLT_Proofs.Basic"
+      ],
+      "FLT_Proofs.Computation": [
+        "FLT_Proofs.Basic"
+      ],
+      "FLT_Proofs.Criterion.Gold": [
+        "FLT_Proofs.Basic",
+        "FLT_Proofs.Data",
+        "FLT_Proofs.Learner.Core"
+      ],
+      "FLT_Proofs.Criterion.Online": [
+        "FLT_Proofs.Basic",
+        "FLT_Proofs.Learner.Core"
+      ],
+      "FLT_Proofs.Criterion.PAC": [
+        "FLT_Proofs.Basic",
+        "FLT_Proofs.Data",
+        "FLT_Proofs.Learner.Core",
+        "FLT_Proofs.Learner.Active"
+      ],
+      "FLT_Proofs.Data": [
+        "FLT_Proofs.Basic"
+      ],
+      "FLT_Proofs.Learner.Active": [
+        "FLT_Proofs.Learner.Core"
+      ],
+      "FLT_Proofs.Learner.Core": [
+        "FLT_Proofs.Basic",
+        "FLT_Proofs.Data",
+        "FLT_Proofs.Computation"
+      ],
+      "FLT_Proofs.PureMath.AnalyticMeasurability": [
+        "ZPM.MeasureTheory.AnalyticMeasurability.NullMeasurable"
+      ],
+      "FLT_Proofs.Theorem.BorelAnalyticSeparation": [
+        "FLT_Proofs.Complexity.BorelAnalyticBridge",
+        "FLT_Proofs.Complexity.Generalization"
+      ],
+      "HeadDepth.DepthAxis": [
+        "HeadDepth.Symmetric"
+      ],
+      "HeadDepth.Grammar": [
+        "HeadDepth.Model"
+      ],
+      "HeadDepth.LinearFractional": [
+        "HeadDepth.Grammar"
+      ],
+      "HeadDepth.Model": [
+        "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall"
+      ],
+      "HeadDepth.Symmetric": [
+        "HeadDepth.ThresholdDegree"
+      ],
+      "HeadDepth.ThresholdDegree": [
+        "HeadDepth.LinearFractional"
+      ],
+      "NN.Floats.FP32": [
+        "NN.Floats.FP32.Error",
+        "NN.Floats.FP32.Notation",
+        "NN.Floats.FP32.RuntimeApprox"
+      ],
+      "NN.Floats.FP32.Core": [
+        "NN.Floats.NeuralFloat.Formats",
+        "NN.Floats.NeuralFloat.NF"
+      ],
+      "NN.Floats.FP32.Error": [
+        "NN.Floats.FP32.Notation"
+      ],
+      "NN.Floats.FP32.Notation": [
+        "NN.Floats.FP32.Core"
+      ],
+      "NN.Floats.FP32.RuntimeApprox": [
+        "NN.Floats.FP32.Notation",
+        "NN.Proofs.RuntimeApprox.Core.Tolerance",
+        "NN.Floats.FP32.Error"
+      ],
+      "NN.Floats.IEEEExec.BridgeERealTotal": [
+        "NN.Floats.IEEEExec.BridgeFP32Total"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32": [
+        "NN.Floats.IEEEExec.BridgeFP32.Compare"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32.Compare": [
+        "NN.Floats.IEEEExec.BridgeFP32.Ops"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32.Core": [
+        "NN.Floats.FP32",
+        "NN.Floats.IEEEExec.Exec32",
+        "NN.Floats.IEEEExec.MkBitsToDyadic",
+        "NN.Floats.IEEEExec.RealSemantics",
+        "NN.Floats.IEEEExec.Negation",
+        "NN.Floats.IEEEExec.NatLemmas",
+        "NN.Floats.IEEEExec.RoundShiftRightEven"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32.DyadicRounding": [
+        "NN.Floats.IEEEExec.BridgeFP32.Core"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32.NearestEven": [
+        "NN.Floats.IEEEExec.BridgeFP32.DyadicRounding"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32.Ops": [
+        "NN.Floats.IEEEExec.BridgeFP32.RoundRat"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32.RatBounds": [
+        "NN.Floats.IEEEExec.BridgeFP32.NearestEven"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32.RoundDyadic": [
+        "NN.Floats.IEEEExec.BridgeFP32.RatBounds"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32.RoundRat": [
+        "NN.Floats.IEEEExec.BridgeFP32.RoundDyadic"
+      ],
+      "NN.Floats.IEEEExec.BridgeFP32Total": [
+        "NN.Floats.IEEEExec.BridgeFP32",
+        "NN.Floats.IEEEExec.SpecialRules"
+      ],
+      "NN.Floats.IEEEExec.DirectedRoundingSoundness": [
+        "NN.Floats.IEEEExec.DirectedRoundingSoundness.Positive",
+        "NN.Floats.IEEEExec.DirectedRoundingSoundness.SignedOps"
+      ],
+      "NN.Floats.IEEEExec.DirectedRoundingSoundness.Positive": [
+        "NN.Floats.IEEEExec.ERealSemantics",
+        "NN.Floats.IEEEExec.MkBitsToReal",
+        "NN.Floats.IEEEExec.Negation",
+        "NN.Floats.IEEEExec.NatLemmas"
+      ],
+      "NN.Floats.IEEEExec.DirectedRoundingSoundness.SignedOps": [
+        "NN.Floats.IEEEExec.DirectedRoundingSoundness.Positive"
+      ],
+      "NN.Floats.IEEEExec.ERealSemantics": [
+        "NN.Floats.IEEEExec.BridgeERealTotal"
+      ],
+      "NN.Floats.IEEEExec.ErrorBounds": [
+        "NN.Floats.IEEEExec.BridgeFP32Total",
+        "NN.Floats.FP32.Error"
+      ],
+      "NN.Floats.IEEEExec.Exec32": [
+        "NN.Floats.IEEEExec.Exec32.Core",
+        "NN.Floats.IEEEExec.Exec32.Dyadic",
+        "NN.Floats.IEEEExec.Exec32.Arithmetic",
+        "NN.Floats.IEEEExec.Exec32.Directed",
+        "NN.Floats.IEEEExec.Exec32.Compare",
+        "NN.Floats.IEEEExec.Exec32.Transcendentals",
+        "NN.Floats.IEEEExec.Exec32.Instances"
+      ],
+      "NN.Floats.IEEEExec.Exec32.Arithmetic": [
+        "NN.Floats.IEEEExec.Exec32.Dyadic"
+      ],
+      "NN.Floats.IEEEExec.Exec32.Compare": [
+        "NN.Floats.IEEEExec.Exec32.Directed"
+      ],
+      "NN.Floats.IEEEExec.Exec32.Core": [
+        "NN.Spec.Core.Context"
+      ],
+      "NN.Floats.IEEEExec.Exec32.Directed": [
+        "NN.Floats.IEEEExec.Exec32.Arithmetic"
+      ],
+      "NN.Floats.IEEEExec.Exec32.Dyadic": [
+        "NN.Floats.IEEEExec.Exec32.Core"
+      ],
+      "NN.Floats.IEEEExec.Exec32.Instances": [
+        "NN.Floats.IEEEExec.Exec32.Transcendentals"
+      ],
+      "NN.Floats.IEEEExec.Exec32.Transcendentals": [
+        "NN.Floats.IEEEExec.Exec32.Compare"
+      ],
+      "NN.Floats.IEEEExec.MkBitsToDyadic": [
+        "NN.Floats.IEEEExec.Exec32"
+      ],
+      "NN.Floats.IEEEExec.MkBitsToReal": [
+        "NN.Floats.IEEEExec.MkBitsToDyadic",
+        "NN.Floats.IEEEExec.RealSemantics"
+      ],
+      "NN.Floats.IEEEExec.NatLemmas": [
+        "NN.Floats.IEEEExec.Exec32"
+      ],
+      "NN.Floats.IEEEExec.Negation": [
+        "NN.Floats.IEEEExec.Exec32"
+      ],
+      "NN.Floats.IEEEExec.RatScaling": [
+        "NN.Floats.IEEEExec.Exec32",
+        "NN.Floats.NeuralFloat.Core"
+      ],
+      "NN.Floats.IEEEExec.RealSemantics": [
+        "NN.Floats.IEEEExec.RatScaling"
+      ],
+      "NN.Floats.IEEEExec.RoundShiftRightEven": [
+        "NN.Floats.IEEEExec.Exec32",
+        "NN.Floats.IEEEExec.NatLemmas"
+      ],
+      "NN.Floats.IEEEExec.SpecialRules": [
+        "NN.Floats.IEEEExec.Exec32"
+      ],
+      "NN.Floats.NeuralFloat.Core": [
+        "NN.Floats.NeuralFloat.Metadata"
+      ],
+      "NN.Floats.NeuralFloat.Formats": [
+        "NN.Floats.NeuralFloat.Core"
+      ],
+      "NN.Floats.NeuralFloat.Metadata": [],
+      "NN.Floats.NeuralFloat.NF": [
+        "NN.Floats.NeuralFloat.Rounding",
+        "NN.Spec.Core.Context"
+      ],
+      "NN.Floats.NeuralFloat.Rounding": [
+        "NN.Floats.NeuralFloat.Core"
+      ],
+      "NN.Proofs.RuntimeApprox.Core.Tolerance": [],
+      "NN.Proofs.Tensor.Algebra": [
+        "NN.Spec.Core.Tensor.Constructors",
+        "NN.Spec.Core.Tensor.Linalg",
+        "NN.Spec.Core.TensorOps",
+        "NN.Proofs.Utils.List"
+      ],
+      "NN.Proofs.Tensor.Basic": [
+        "NN.Proofs.Tensor.Basic.Core",
+        "NN.Proofs.Tensor.Basic.Folds",
+        "NN.Proofs.Tensor.Basic.LinearAlgebra",
+        "NN.Proofs.Tensor.Basic.BoundsNorms",
+        "NN.Proofs.Tensor.Basic.Algebra"
+      ],
+      "NN.Proofs.Tensor.Basic.Algebra": [
+        "NN.Proofs.Tensor.Basic.BoundsNorms"
+      ],
+      "NN.Proofs.Tensor.Basic.BoundsNorms": [
+        "NN.Proofs.Tensor.Basic.LinearAlgebra"
+      ],
+      "NN.Proofs.Tensor.Basic.Core": [
+        "NN.Proofs.Tensor.Algebra",
+        "NN.Spec.Core.Context",
+        "NN.Spec.Core.Shape",
+        "NN.Spec.Core.Tensor",
+        "NN.Spec.Core.TensorOps",
+        "NN.Spec.Core.TensorReductionShape"
+      ],
+      "NN.Proofs.Tensor.Basic.Folds": [
+        "NN.Proofs.Tensor.Basic.Core"
+      ],
+      "NN.Proofs.Tensor.Basic.LinearAlgebra": [
+        "NN.Proofs.Tensor.Basic.Folds"
+      ],
+      "NN.Proofs.Utils.List": [],
+      "NN.Spec.Core.Context": [],
+      "NN.Spec.Core.Shape": [],
+      "NN.Spec.Core.Tensor": [
+        "NN.Spec.Core.Tensor.API"
+      ],
+      "NN.Spec.Core.Tensor.API": [
+        "NN.Spec.Core.Tensor.Core",
+        "NN.Spec.Core.Tensor.Constructors",
+        "NN.Spec.Core.Tensor.Linalg",
+        "NN.Spec.Core.Tensor.Vec"
+      ],
+      "NN.Spec.Core.Tensor.Constructors": [
+        "NN.Spec.Core.Context",
+        "NN.Spec.Core.Tensor.Core"
+      ],
+      "NN.Spec.Core.Tensor.Core": [
+        "NN.Spec.Core.Shape"
+      ],
+      "NN.Spec.Core.Tensor.Linalg": [
+        "NN.Spec.Core.Tensor.Core"
+      ],
+      "NN.Spec.Core.Tensor.Vec": [
+        "NN.Spec.Core.Tensor.Core"
+      ],
+      "NN.Spec.Core.TensorOps": [
+        "NN.Spec.Core.Context",
+        "NN.Spec.Core.Tensor.Core"
+      ],
+      "NN.Spec.Core.TensorReductionShape": [
+        "NN.Spec.Core.TensorReductionShape.ShapeChange",
+        "NN.Spec.Core.TensorReductionShape.Broadcasting",
+        "NN.Spec.Core.TensorReductionShape.Reductions",
+        "NN.Spec.Core.TensorReductionShape.LinearAlgebra",
+        "NN.Spec.Core.TensorReductionShape.ConcatSlice"
+      ],
+      "NN.Spec.Core.TensorReductionShape.Broadcasting": [
+        "NN.Spec.Core.TensorReductionShape.ShapeChange"
+      ],
+      "NN.Spec.Core.TensorReductionShape.ConcatSlice": [
+        "NN.Spec.Core.TensorReductionShape.LinearAlgebra"
+      ],
+      "NN.Spec.Core.TensorReductionShape.LinearAlgebra": [
+        "NN.Spec.Core.TensorReductionShape.Reductions"
+      ],
+      "NN.Spec.Core.TensorReductionShape.Reductions": [
+        "NN.Spec.Core.TensorReductionShape.Broadcasting"
+      ],
+      "NN.Spec.Core.TensorReductionShape.ShapeChange": [
+        "NN.Spec.Core.Tensor.Constructors",
+        "NN.Spec.Core.Tensor.Linalg",
+        "NN.Spec.Core.TensorOps"
+      ],
+      "NN.Spec.Floats.RoundFinitenessStaged": [
+        "NN.Floats.IEEEExec.Exec32",
+        "NN.Floats.IEEEExec.MkBitsToDyadic"
+      ],
+      "NeuralArtifacts.CoupledWidth": [
+        "NeuralArtifacts.CutExchange"
+      ],
+      "NeuralArtifacts.CutExchange": [
+        "NeuralArtifacts.Pooling"
+      ],
+      "NeuralArtifacts.FiniteMonoid": [
+        "NeuralArtifacts.FiniteOrder"
+      ],
+      "NeuralArtifacts.FiniteOrder": [
+        "NeuralArtifacts.Prelude"
+      ],
+      "NeuralArtifacts.GeneralWidth": [
+        "NeuralArtifacts.CoupledWidth"
+      ],
+      "NeuralArtifacts.Inference": [
+        "NeuralArtifacts.Prelude"
+      ],
+      "NeuralArtifacts.MindChange": [
+        "NeuralArtifacts.Inference",
+        "NeuralArtifacts.FiniteOrder"
+      ],
+      "NeuralArtifacts.Policy": [
+        "NeuralArtifacts.MindChange",
+        "NeuralArtifacts.CoupledWidth"
+      ],
+      "NeuralArtifacts.Pooling": [
+        "NeuralArtifacts.Inference",
+        "NeuralArtifacts.FiniteMonoid"
+      ],
+      "NeuralArtifacts.Prelude": [],
+      "SLT.Chaining": [
+        "SLT.CoveringNumber"
+      ],
+      "SLT.CoveringNumber": [],
+      "SLT.Dudley": [
+        "SLT.SubGaussian",
+        "SLT.Chaining",
+        "SLT.MetricEntropy",
+        "SLT.SeparableSpaceSup"
+      ],
+      "SLT.MeasureInfrastructure": [],
+      "SLT.MetricEntropy": [
+        "SLT.CoveringNumber",
+        "SLT.MeasureInfrastructure"
+      ],
+      "SLT.SeparableSpaceSup": [],
+      "SLT.SubGaussian": [
+        "SLT.MeasureInfrastructure"
+      ],
+      "TLT_Proofs.Boundary.BaseUpMoECascade": [
+        "TLT_Proofs.Routing.MeasurableScoreRouting",
+        "TLT_Proofs.Strictness.AttentionNonBorelWitness"
+      ],
+      "TLT_Proofs.Boundary.CascadeBorelDichotomy": [
+        "TLT_Proofs.Boundary.BaseUpMoECascade",
+        "TLT_Proofs.Tame.SingletonBadEventBorel"
+      ],
+      "TLT_Proofs.Boundary.CascadeNullMeasurable": [
+        "TLT_Proofs.Boundary.BaseUpMoECascade"
+      ],
+      "TLT_Proofs.Bridge.Fp32.ExpConeError": [
+        "TLT_Proofs.Bridge.Fp32.ExpExecutedValue",
+        "TLT_Proofs.Bridge.Fp32.RelativeUlpAndSummation",
+        "TLT_Proofs.Capacity.Discretization.Float32IsDyadic",
+        "NN.Spec.Floats.RoundFinitenessStaged"
+      ],
+      "TLT_Proofs.Bridge.Fp32.ExpExecutedValue": [
+        "TLT_Proofs.Bridge.Fp32.ExpPolynomialError",
+        "NN.Floats.IEEEExec.RatScaling",
+        "NN.Floats.IEEEExec.BridgeFP32",
+        "NN.Floats.IEEEExec.DirectedRoundingSoundness",
+        "NN.Floats.IEEEExec.ErrorBounds"
+      ],
+      "TLT_Proofs.Bridge.Fp32.ExpPolynomialError": [
+        "NN.Floats.IEEEExec.Exec32",
+        "NN.Floats.IEEEExec.NatLemmas"
+      ],
+      "TLT_Proofs.Bridge.Fp32.RelativeUlpAndSummation": [
+        "NN.Floats.NeuralFloat.Core",
+        "NN.Floats.FP32.Core",
+        "NN.Floats.FP32.Notation",
+        "NN.Floats.IEEEExec.ErrorBounds"
+      ],
+      "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall": [
+        "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian"
+      ],
+      "TLT_Proofs.Bridge.Lipschitz.ParameterPerturbationEnvelope": [],
+      "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian": [],
+      "TLT_Proofs.Bridge.Spec.ScaledDotProductScoreRouter": [
+        "TLT_Proofs.Tame.FiniteCellRouter",
+        "TLT_Proofs.Tame.SingletonBadEventBorel",
+        "NN.Spec.Core.Tensor",
+        "NN.Proofs.Tensor.Basic",
+        "NN.Proofs.Tensor.Algebra"
+      ],
+      "TLT_Proofs.Capacity.Chaining.DudleyEntropyIntegralFiniteness": [
+        "TLT_Proofs.Capacity.Chaining.MetricEntropy"
+      ],
+      "TLT_Proofs.Capacity.Chaining.LipschitzCoveringDischarge": [
+        "SLT.CoveringNumber",
+        "TLT_Proofs.Capacity.Chaining.DudleyEntropyIntegralFiniteness",
+        "TLT_Proofs.Capacity.Discretization.SymmetrizationBaseInvariantBound"
+      ],
+      "TLT_Proofs.Capacity.Chaining.MetricEntropy": [],
+      "TLT_Proofs.Capacity.Chaining.RademacherDudleyBound": [
+        "TLT_Proofs.Capacity.Chaining.RademacherSymmetrization",
+        "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherDudleyBound"
+      ],
+      "TLT_Proofs.Capacity.Chaining.RademacherSymmetrization": [
+        "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherIsSubGaussian"
+      ],
+      "TLT_Proofs.Capacity.Discretization.DenseBaseChangeCapacity": [
+        "TLT_Proofs.Capacity.Chaining.RademacherSymmetrization"
+      ],
+      "TLT_Proofs.Capacity.Discretization.DyadicNumericalBase": [
+        "TLT_Proofs.Capacity.Discretization.DenseBaseChangeCapacity"
+      ],
+      "TLT_Proofs.Capacity.Discretization.Float32IsDyadic": [
+        "TLT_Proofs.Capacity.Discretization.DyadicNumericalBase",
+        "NN.Floats.NeuralFloat.Core",
+        "NN.Floats.IEEEExec.RatScaling",
+        "NN.Floats.IEEEExec.RealSemantics",
+        "NN.Floats.IEEEExec.BridgeFP32Total"
+      ],
+      "TLT_Proofs.Capacity.Discretization.SymmetrizationBaseInvariantBound": [
+        "TLT_Proofs.Capacity.Discretization.DyadicNumericalBase",
+        "TLT_Proofs.Capacity.Chaining.RademacherDudleyBound"
+      ],
+      "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherDudleyBound": [
+        "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherIsSubGaussian",
+        "SLT.Dudley"
+      ],
+      "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherIsSubGaussian": [
+        "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherProcess",
+        "SLT.SubGaussian"
+      ],
+      "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherProcess": [
+        "FLT_Proofs.Complexity.Rademacher"
+      ],
+      "TLT_Proofs.ModelStore.Machine.Characterization": [
+        "TLT_Proofs.ModelStore.Machine.Omega"
+      ],
+      "TLT_Proofs.ModelStore.Machine.Compiler": [
+        "TLT_Proofs.ModelStore.Machine.Ladder"
+      ],
+      "TLT_Proofs.ModelStore.Machine.CompilerOpt": [
+        "TLT_Proofs.ModelStore.Machine.VersionSpace"
+      ],
+      "TLT_Proofs.ModelStore.Machine.Faithfulness": [
+        "TLT_Proofs.ModelStore.Machine.Compiler",
+        "TLT_Proofs.ModelStore.Machine.CompilerOpt"
+      ],
+      "TLT_Proofs.ModelStore.Machine.GateGap": [
+        "TLT_Proofs.ModelStore.Witness.Closure"
+      ],
+      "TLT_Proofs.ModelStore.Machine.GateGapSatellites": [
+        "TLT_Proofs.ModelStore.Machine.GateGap",
+        "FLT_Proofs.Criterion.Gold"
+      ],
+      "TLT_Proofs.ModelStore.Machine.GibbsChart": [
+        "TLT_Proofs.ModelStore.Machine.WidthLawSatellites",
+        "TLT_Proofs.ModelStore.Machine.ModelSelectionLaw"
+      ],
+      "TLT_Proofs.ModelStore.Machine.GoldSettling": [
+        "TLT_Proofs.ModelStore.Machine.GibbsChart"
+      ],
+      "TLT_Proofs.ModelStore.Machine.Ladder": [
+        "TLT_Proofs.ModelStore.Machine.GateGap"
+      ],
+      "TLT_Proofs.ModelStore.Machine.ModelSelectionLaw": [
+        "TLT_Proofs.TemperedDesignLaw.SymbolRouteGenGap",
+        "TLT_Proofs.TemperedDesignLaw.CertificateReal",
+        "TLT_Proofs.ModelStore.Witness.Closure"
+      ],
+      "TLT_Proofs.ModelStore.Machine.Omega": [
+        "TLT_Proofs.ModelStore.Machine.GoldSettling"
+      ],
+      "TLT_Proofs.ModelStore.Machine.VersionSpace": [
+        "TLT_Proofs.ModelStore.Machine.GateGapSatellites",
+        "TLT_Proofs.ModelStore.Machine.Ladder",
+        "Cslib.MachineLearning.PACLearning.VersionSpaceLattice"
+      ],
+      "TLT_Proofs.ModelStore.Machine.WidthLaw": [
+        "TLT_Proofs.ModelStore.Machine.Faithfulness"
+      ],
+      "TLT_Proofs.ModelStore.Machine.WidthLawSatellites": [
+        "TLT_Proofs.ModelStore.Machine.WidthLaw"
+      ],
+      "TLT_Proofs.ModelStore.Witness.Closure": [
+        "FLT_Proofs.Complexity.VCDimension",
+        "TLT_Proofs.ModelStore.Witness.Generator"
+      ],
+      "TLT_Proofs.ModelStore.Witness.Forest": [
+        "TLT_Proofs.Routing.MeasurableScoreRouting",
+        "TLT_Proofs.TemperedDesignLaw.MuxHierarchy"
+      ],
+      "TLT_Proofs.ModelStore.Witness.Generator": [
+        "TLT_Proofs.ModelStore.Witness.Forest",
+        "TLT_Proofs.TemperedDesignLaw.CascadePolyFunctor"
+      ],
+      "TLT_Proofs.Routing.MeasurableScoreRouting": [
+        "FLT_Proofs.Complexity.Amalgamation",
+        "FLT_Proofs.Theorem.BorelAnalyticSeparation"
+      ],
+      "TLT_Proofs.Routing.SymbolOpcountCapacity": [
+        "TLT_Proofs.TemperedDesignLaw.SymbolCapacity",
+        "FLT_Proofs.Complexity.IndependentVC.Pseudodimension"
+      ],
+      "TLT_Proofs.Strictness.AttentionNonBorelWitness": [
+        "FLT_Proofs.Theorem.BorelAnalyticSeparation",
+        "FLT_Proofs.Complexity.Amalgamation",
+        "TLT_Proofs.Routing.MeasurableScoreRouting"
+      ],
+      "TLT_Proofs.Tame.FiniteCellRouter": [
+        "TLT_Proofs.Routing.MeasurableScoreRouting"
+      ],
+      "TLT_Proofs.Tame.SigmaCompactParam": [],
+      "TLT_Proofs.Tame.SingletonBadEventBorel": [
+        "TLT_Proofs.Tame.SigmaCompactParam",
+        "FLT_Proofs.Theorem.BorelAnalyticSeparation"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.ArrangementVC": [
+        "TLT_Proofs.Routing.SymbolOpcountCapacity",
+        "FLT_Proofs.Complexity.IndependentVC.Growth",
+        "FLT_Proofs.Complexity.IndependentVC.GrowthMul",
+        "FLT_Proofs.Complexity.IndependentVC.GrowthSauerShelah",
+        "FLT_Proofs.Complexity.Ordinal"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.CascadePolyFunctor": [
+        "TLT_Proofs.TemperedDesignLaw.MuxHierarchy"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.CertificateAssembly": [
+        "TLT_Proofs.TemperedDesignLaw.TemperedDesignLawRoot_v2_3_nonvacuous",
+        "TLT_Proofs.TemperedDesignLaw.RootContractInhabitation",
+        "TLT_Proofs.TemperedDesignLaw.ExpressivityLattice",
+        "TLT_Proofs.TemperedDesignLaw.LiteralAttentionTempered",
+        "TLT_Proofs.TemperedDesignLaw.GapIdentification"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.CertificateReal": [
+        "TLT_Proofs.TemperedDesignLaw.CertificateAssembly",
+        "FLT_Proofs.Complexity.BorelAnalyticBridge"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.Conjectures": [
+        "TLT_Proofs.Routing.MeasurableScoreRouting"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.DecisionCascade": [
+        "TLT_Proofs.TemperedDesignLaw.Stability"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.ExpressivityLattice": [
+        "TLT_Proofs.TemperedDesignLaw.DecisionCascade"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.GapIdentification": [
+        "TLT_Proofs.TemperedDesignLaw.SymbolRouteGenGap",
+        "TLT_Proofs.TemperedDesignLaw.SmoothCertDischarge",
+        "TLT_Proofs.TemperedDesignLaw.HardeningEnvelope",
+        "TLT_Proofs.TemperedDesignLaw.RiskDecomposition",
+        "TLT_Proofs.Capacity.Discretization.SymmetrizationBaseInvariantBound",
+        "SLT.MeasureInfrastructure",
+        "SLT.SubGaussian",
+        "SLT.MetricEntropy"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.HardCertDischarge": [
+        "TLT_Proofs.Routing.SymbolOpcountCapacity"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.HardeningEnvelope": [
+        "TLT_Proofs.TemperedDesignLaw.MixtureOutput",
+        "TLT_Proofs.TemperedDesignLaw.LeakageLaw"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.LeakageLaw": [
+        "TLT_Proofs.TemperedDesignLaw.SymbolChannel"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.LiteralAttentionTempered": [
+        "TLT_Proofs.TemperedDesignLaw.HardeningEnvelope",
+        "TLT_Proofs.TemperedDesignLaw.Stability",
+        "TLT_Proofs.Bridge.Spec.ScaledDotProductScoreRouter"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.MixtureCapacityDudley": [
+        "TLT_Proofs.TemperedDesignLaw.MixtureParamLayer",
+        "TLT_Proofs.Capacity.Chaining.LipschitzCoveringDischarge"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.MixtureLayer": [
+        "TLT_Proofs.TemperedDesignLaw.MixtureOutput"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.MixtureLipschitz": [
+        "TLT_Proofs.TemperedDesignLaw.Conjectures",
+        "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.MixtureOutput": [
+        "TLT_Proofs.TemperedDesignLaw.MixtureLipschitz"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.MixtureParamLayer": [
+        "TLT_Proofs.TemperedDesignLaw.MixtureLayer",
+        "TLT_Proofs.Bridge.Lipschitz.ParameterPerturbationEnvelope"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.MuxHierarchy": [
+        "TLT_Proofs.Routing.MeasurableScoreRouting",
+        "TLT_Proofs.TemperedDesignLaw.CertificateReal"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.RiskDecomposition": [
+        "TLT_Proofs.TemperedDesignLaw.RouteFactoredLoss"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.RootContractInhabitation": [
+        "TLT_Proofs.TemperedDesignLaw.TwoCertificateCrossover",
+        "TLT_Proofs.TemperedDesignLaw.LiteralAttentionTempered",
+        "TLT_Proofs.TemperedDesignLaw.MixtureCapacityDudley",
+        "TLT_Proofs.Boundary.CascadeBorelDichotomy",
+        "TLT_Proofs.Boundary.CascadeNullMeasurable",
+        "TLT_Proofs.Tame.SingletonBadEventBorel"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.RouteFactoredLoss": [
+        "TLT_Proofs.TemperedDesignLaw.MixtureOutput"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.SmoothCertDischarge": [
+        "TLT_Proofs.TemperedDesignLaw.MixtureCapacityDudley",
+        "TLT_Proofs.TemperedDesignLaw.RootContractInhabitation"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.Stability": [
+        "TLT_Proofs.TemperedDesignLaw.LeakageLaw"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.SymbolCapacity": [
+        "TLT_Proofs.Routing.MeasurableScoreRouting",
+        "FLT_Proofs.Complexity.VCDimension"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.SymbolChannel": [
+        "TLT_Proofs.TemperedDesignLaw.Conjectures"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.SymbolRouteGenGap": [
+        "FLT_Proofs.Complexity.Symmetrization",
+        "TLT_Proofs.TemperedDesignLaw.HardCertDischarge",
+        "TLT_Proofs.TemperedDesignLaw.ArrangementVC"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.TemperedDesignLawRoot_v2_3_nonvacuous": [
+        "TLT_Proofs.TemperedDesignLaw.TwoCertificateCrossover",
+        "TLT_Proofs.TemperedDesignLaw.TemperedFloatCone"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.TemperedFloatCone": [
+        "TLT_Proofs.Bridge.Fp32.ExpConeError"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.TwoCertificateCrossover": [
+        "TLT_Proofs.TemperedDesignLaw.TwoLedger"
+      ],
+      "TLT_Proofs.TemperedDesignLaw.TwoLedger": [
+        "TLT_Proofs.TemperedDesignLaw.HardeningEnvelope"
+      ],
+      "ZPM.MeasureTheory.AnalyticMeasurability.NullMeasurable": [
+        "ZPM.MeasureTheory.ChoquetCapacity.AnalyticCompactCap"
+      ],
+      "ZPM.MeasureTheory.ChoquetCapacity.AnalyticCompactCap": [
+        "ZPM.MeasureTheory.ChoquetCapacity.Def",
+        "ZPM.MeasureTheory.ChoquetCapacity.Capacitability"
+      ],
+      "ZPM.MeasureTheory.ChoquetCapacity.Capacitability": [
+        "ZPM.MeasureTheory.ChoquetCapacity.Def",
+        "ZPM.MeasureTheory.ChoquetCapacity.CylinderMachinery"
+      ],
+      "ZPM.MeasureTheory.ChoquetCapacity.CylinderMachinery": [],
+      "ZPM.MeasureTheory.ChoquetCapacity.Def": [],
+      "ZPM.Probability.Exchangeability.Basic": [
+        "ZPM.Probability.Exchangeability.DoubleSample",
+        "ZPM.Probability.Exchangeability.ValidSplit",
+        "ZPM.Probability.Exchangeability.SplitMeasure"
+      ],
+      "ZPM.Probability.Exchangeability.DoubleSample": [],
+      "ZPM.Probability.Exchangeability.SplitMeasure": [
+        "ZPM.Probability.Exchangeability.DoubleSample",
+        "ZPM.Probability.Exchangeability.ValidSplit"
+      ],
+      "ZPM.Probability.Exchangeability.ValidSplit": []
+    },
+    "external_imports": [
+      "Batteries.Tactic.Lint.Basic",
+      "Init.Data.Nat.Bitwise.Lemmas",
+      "Init.Grind",
+      "Lean.Message",
+      "Mathlib",
+      "Mathlib.Algebra.BigOperators.Field",
+      "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+      "Mathlib.Algebra.BigOperators.GroupWithZero.Action",
+      "Mathlib.Algebra.BigOperators.Option",
+      "Mathlib.Algebra.BigOperators.Ring.Finset",
+      "Mathlib.Algebra.BigOperators.Ring.List",
+      "Mathlib.Algebra.BigOperators.Ring.Multiset",
+      "Mathlib.Algebra.BigOperators.Ring.Nat",
+      "Mathlib.Algebra.Group.Defs",
+      "Mathlib.Algebra.Group.Pi.Basic",
+      "Mathlib.Algebra.Group.TransferInstance",
+      "Mathlib.Algebra.Module.TransferInstance",
+      "Mathlib.Algebra.MvPolynomial.Degrees",
+      "Mathlib.Algebra.Order.Algebra",
+      "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+      "Mathlib.Algebra.Order.Chebyshev",
+      "Mathlib.Algebra.Order.Field.Basic",
+      "Mathlib.Algebra.Order.Floor.Semiring",
+      "Mathlib.Algebra.Order.Group.MinMax",
+      "Mathlib.Algebra.Order.Group.Unbundled.Abs",
+      "Mathlib.Algebra.Order.Ring.Unbundled.Basic",
+      "Mathlib.Algebra.Polynomial.Roots",
+      "Mathlib.Algebra.Ring.Basic",
+      "Mathlib.Analysis.Calculus.Deriv.Inv",
+      "Mathlib.Analysis.Calculus.FDeriv.Mul",
+      "Mathlib.Analysis.Calculus.FDeriv.Pi",
+      "Mathlib.Analysis.Calculus.MeanValue",
+      "Mathlib.Analysis.Calculus.Monotone",
+      "Mathlib.Analysis.Complex.Exponential",
+      "Mathlib.Analysis.Complex.ExponentialBounds",
+      "Mathlib.Analysis.Complex.Trigonometric",
+      "Mathlib.Analysis.Convex.Basic",
+      "Mathlib.Analysis.Convex.Integral",
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Analysis.InnerProductSpace.EuclideanDist",
+      "Mathlib.Analysis.Normed.Lp.PiLp",
+      "Mathlib.Analysis.Polynomial.Basic",
+      "Mathlib.Analysis.Real.Sqrt",
+      "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+      "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+      "Mathlib.Analysis.SpecialFunctions.Integrability.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Log.Base",
+      "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "Mathlib.Analysis.SpecialFunctions.Sqrt",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic",
+      "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series",
+      "Mathlib.Analysis.SpecificLimits.Normed",
+      "Mathlib.Combinatorics.SetFamily.Shatter",
+      "Mathlib.Computability.Encoding",
+      "Mathlib.Computability.Partrec",
+      "Mathlib.Computability.PartrecCode",
+      "Mathlib.Computability.Primrec.List",
+      "Mathlib.Computability.TuringMachine.StackTuringMachine",
+      "Mathlib.Data.Countable.Defs",
+      "Mathlib.Data.ENat.Lattice",
+      "Mathlib.Data.EReal.Basic",
+      "Mathlib.Data.Fin.Basic",
+      "Mathlib.Data.Fin.Tuple.Basic",
+      "Mathlib.Data.Finset.Basic",
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Data.Finset.Pairwise",
+      "Mathlib.Data.Finset.Sort",
+      "Mathlib.Data.Fintype.Basic",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Data.Fintype.Option",
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.List.FinRange",
+      "Mathlib.Data.List.Fold",
+      "Mathlib.Data.List.OfFn",
+      "Mathlib.Data.Matrix.Mul",
+      "Mathlib.Data.NNReal.Defs",
+      "Mathlib.Data.Nat.Bitwise",
+      "Mathlib.Data.Nat.Choose.Bounds",
+      "Mathlib.Data.Nat.Choose.Sum",
+      "Mathlib.Data.Nat.Init",
+      "Mathlib.Data.Nat.Log",
+      "Mathlib.Data.Nat.Sqrt",
+      "Mathlib.Data.Nat.WithBot",
+      "Mathlib.Data.PFunctor.Univariate.Basic",
+      "Mathlib.Data.Rat.Floor",
+      "Mathlib.Data.Real.Basic",
+      "Mathlib.Data.Set.Card",
+      "Mathlib.Data.Set.Countable",
+      "Mathlib.Data.Set.Finite.Basic",
+      "Mathlib.Data.Set.Finite.Powerset",
+      "Mathlib.Init",
+      "Mathlib.LinearAlgebra.Dimension.Constructions",
+      "Mathlib.LinearAlgebra.Dimension.Finite",
+      "Mathlib.LinearAlgebra.Dimension.Finrank",
+      "Mathlib.LinearAlgebra.Dual.Lemmas",
+      "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+      "Mathlib.LinearAlgebra.Lagrange",
+      "Mathlib.LinearAlgebra.Pi",
+      "Mathlib.Logic.Basic",
+      "Mathlib.Logic.Equiv.Defs",
+      "Mathlib.Logic.Equiv.List",
+      "Mathlib.Logic.Function.Basic",
+      "Mathlib.MeasureTheory.Constructions.BorelSpace.Basic",
+      "Mathlib.MeasureTheory.Constructions.BorelSpace.Order",
+      "Mathlib.MeasureTheory.Constructions.Pi",
+      "Mathlib.MeasureTheory.Constructions.Polish.Basic",
+      "Mathlib.MeasureTheory.Function.LocallyIntegrable",
+      "Mathlib.MeasureTheory.Integral.Bochner.Basic",
+      "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+      "Mathlib.MeasureTheory.Integral.Layercake",
+      "Mathlib.MeasureTheory.Integral.Lebesgue.Basic",
+      "Mathlib.MeasureTheory.Integral.Pi",
+      "Mathlib.MeasureTheory.MeasurableSpace.Defs",
+      "Mathlib.MeasureTheory.Measure.Count",
+      "Mathlib.MeasureTheory.Measure.Dirac",
+      "Mathlib.MeasureTheory.Measure.FiniteMeasureProd",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls",
+      "Mathlib.MeasureTheory.Measure.Map",
+      "Mathlib.MeasureTheory.Measure.MeasureSpace",
+      "Mathlib.MeasureTheory.Measure.MeasureSpaceDef",
+      "Mathlib.MeasureTheory.Measure.NullMeasurable",
+      "Mathlib.MeasureTheory.Measure.Prod",
+      "Mathlib.MeasureTheory.Measure.Real",
+      "Mathlib.MeasureTheory.Measure.Regular",
+      "Mathlib.MeasureTheory.Measure.RegularityCompacts",
+      "Mathlib.Order.BoundedOrder.Basic",
+      "Mathlib.Order.ConditionallyCompleteLattice.Basic",
+      "Mathlib.Order.ConditionallyCompleteLattice.Indexed",
+      "Mathlib.Order.Interval.Finset.Nat",
+      "Mathlib.Order.SymmDiff",
+      "Mathlib.Probability.Independence.Basic",
+      "Mathlib.Probability.Moments.Basic",
+      "Mathlib.Probability.Moments.IntegrableExpMul",
+      "Mathlib.Probability.Moments.MGFAnalytic",
+      "Mathlib.Probability.Moments.SubGaussian",
+      "Mathlib.Probability.Moments.Variance",
+      "Mathlib.Probability.ProbabilityMassFunction.Basic",
+      "Mathlib.Probability.ProbabilityMassFunction.Integrals",
+      "Mathlib.Probability.ProductMeasure",
+      "Mathlib.RingTheory.Polynomial.Pochhammer",
+      "Mathlib.SetTheory.Ordinal.Arithmetic",
+      "Mathlib.Tactic.Common",
+      "Mathlib.Topology.Algebra.InfiniteSum.Basic",
+      "Mathlib.Topology.Algebra.Polynomial",
+      "Mathlib.Topology.Algebra.Ring.Real",
+      "Mathlib.Topology.Bases",
+      "Mathlib.Topology.Basic",
+      "Mathlib.Topology.Compactness.SigmaCompact",
+      "Mathlib.Topology.Instances.Real.Lemmas",
+      "Mathlib.Topology.MetricSpace.Basic",
+      "Mathlib.Topology.MetricSpace.CoveringNumbers",
+      "Mathlib.Topology.MetricSpace.Lipschitz",
+      "Mathlib.Topology.MetricSpace.Pseudo.Lemmas",
+      "Mathlib.Topology.Metrizable.Basic",
+      "Mathlib.Topology.Order.IntermediateValue",
+      "Mathlib.Topology.Order.IsLUB",
+      "Mathlib.Topology.Order.Lattice",
+      "Mathlib.Topology.Sequences"
+    ],
+    "extracted_source_files": 233,
+    "mapping_file": "source_mapping431.json",
+    "mapping_sha256": "25fafed1c1a50793f2b175d3cf81ac47b270a26bb0f713c90d365db44f5cd078",
+    "targets": [
+      "NeuralArtifacts.GeneralWidth",
+      "NeuralArtifacts.Policy",
+      "HeadDepth.DepthAxis",
+      "ExchangeWitness.Arithmetic",
+      "ExchangeWitness.Capacity",
+      "ExchangeWitness.Chains",
+      "ExchangeWitness.Clamped",
+      "ExchangeWitness.LinearAttention",
+      "ExchangeWitness.MaxPooling",
+      "ExchangeWitness.Position",
+      "ExchangeWitness.Volume",
+      "ExchangeWitness.Wraparound",
+      "TLT_Proofs.ModelStore.Machine.Characterization"
+    ],
+    "topological_order": [
+      "NeuralArtifacts.Prelude",
+      "NeuralArtifacts.Inference",
+      "NeuralArtifacts.FiniteOrder",
+      "NeuralArtifacts.FiniteMonoid",
+      "NeuralArtifacts.Pooling",
+      "NeuralArtifacts.CutExchange",
+      "NeuralArtifacts.CoupledWidth",
+      "NeuralArtifacts.GeneralWidth",
+      "NeuralArtifacts.MindChange",
+      "NeuralArtifacts.Policy",
+      "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+      "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+      "HeadDepth.Model",
+      "HeadDepth.Grammar",
+      "HeadDepth.LinearFractional",
+      "HeadDepth.ThresholdDegree",
+      "HeadDepth.Symmetric",
+      "HeadDepth.DepthAxis",
+      "ExchangeWitness.Arithmetic",
+      "ExchangeWitness.LinearAttention",
+      "ExchangeWitness.Chains",
+      "ExchangeWitness.Capacity",
+      "ExchangeWitness.Clamped",
+      "ExchangeWitness.MaxPooling",
+      "ExchangeWitness.Position",
+      "ExchangeWitness.Wraparound",
+      "ExchangeWitness.Volume",
+      "FLT_Proofs.Basic",
+      "FLT_Proofs.Complexity.VCDimension",
+      "FLT_Proofs.Data",
+      "FLT_Proofs.Computation",
+      "FLT_Proofs.Learner.Core",
+      "FLT_Proofs.Learner.Active",
+      "FLT_Proofs.Criterion.Online",
+      "FLT_Proofs.Criterion.PAC",
+      "FLT_Proofs.Complexity.Structures",
+      "FLT_Proofs.Complexity.Generalization",
+      "FLT_Proofs.Complexity.Rademacher",
+      "ZPM.Probability.Exchangeability.DoubleSample",
+      "ZPM.Probability.Exchangeability.ValidSplit",
+      "ZPM.Probability.Exchangeability.SplitMeasure",
+      "ZPM.Probability.Exchangeability.Basic",
+      "FLT_Proofs.Complexity.Symmetrization",
+      "FLT_Proofs.Complexity.Measurability",
+      "ZPM.MeasureTheory.ChoquetCapacity.Def",
+      "ZPM.MeasureTheory.ChoquetCapacity.CylinderMachinery",
+      "ZPM.MeasureTheory.ChoquetCapacity.Capacitability",
+      "ZPM.MeasureTheory.ChoquetCapacity.AnalyticCompactCap",
+      "ZPM.MeasureTheory.AnalyticMeasurability.NullMeasurable",
+      "FLT_Proofs.PureMath.AnalyticMeasurability",
+      "FLT_Proofs.Complexity.BorelAnalyticBridge",
+      "FLT_Proofs.Complexity.Interpolation",
+      "FLT_Proofs.Complexity.Amalgamation",
+      "FLT_Proofs.Theorem.BorelAnalyticSeparation",
+      "TLT_Proofs.Routing.MeasurableScoreRouting",
+      "TLT_Proofs.TemperedDesignLaw.Conjectures",
+      "TLT_Proofs.TemperedDesignLaw.MixtureLipschitz",
+      "TLT_Proofs.TemperedDesignLaw.MixtureOutput",
+      "TLT_Proofs.TemperedDesignLaw.SymbolChannel",
+      "TLT_Proofs.TemperedDesignLaw.LeakageLaw",
+      "TLT_Proofs.TemperedDesignLaw.HardeningEnvelope",
+      "TLT_Proofs.TemperedDesignLaw.TwoLedger",
+      "TLT_Proofs.TemperedDesignLaw.TwoCertificateCrossover",
+      "NN.Spec.Core.Context",
+      "NN.Floats.IEEEExec.Exec32.Core",
+      "NN.Floats.IEEEExec.Exec32.Dyadic",
+      "NN.Floats.IEEEExec.Exec32.Arithmetic",
+      "NN.Floats.IEEEExec.Exec32.Directed",
+      "NN.Floats.IEEEExec.Exec32.Compare",
+      "NN.Floats.IEEEExec.Exec32.Transcendentals",
+      "NN.Floats.IEEEExec.Exec32.Instances",
+      "NN.Floats.IEEEExec.Exec32",
+      "NN.Floats.IEEEExec.NatLemmas",
+      "TLT_Proofs.Bridge.Fp32.ExpPolynomialError",
+      "NN.Floats.NeuralFloat.Metadata",
+      "NN.Floats.NeuralFloat.Core",
+      "NN.Floats.IEEEExec.RatScaling",
+      "NN.Floats.NeuralFloat.Formats",
+      "NN.Floats.NeuralFloat.Rounding",
+      "NN.Floats.NeuralFloat.NF",
+      "NN.Floats.FP32.Core",
+      "NN.Floats.FP32.Notation",
+      "NN.Floats.FP32.Error",
+      "NN.Proofs.RuntimeApprox.Core.Tolerance",
+      "NN.Floats.FP32.RuntimeApprox",
+      "NN.Floats.FP32",
+      "NN.Floats.IEEEExec.MkBitsToDyadic",
+      "NN.Floats.IEEEExec.RealSemantics",
+      "NN.Floats.IEEEExec.Negation",
+      "NN.Floats.IEEEExec.RoundShiftRightEven",
+      "NN.Floats.IEEEExec.BridgeFP32.Core",
+      "NN.Floats.IEEEExec.BridgeFP32.DyadicRounding",
+      "NN.Floats.IEEEExec.BridgeFP32.NearestEven",
+      "NN.Floats.IEEEExec.BridgeFP32.RatBounds",
+      "NN.Floats.IEEEExec.BridgeFP32.RoundDyadic",
+      "NN.Floats.IEEEExec.BridgeFP32.RoundRat",
+      "NN.Floats.IEEEExec.BridgeFP32.Ops",
+      "NN.Floats.IEEEExec.BridgeFP32.Compare",
+      "NN.Floats.IEEEExec.BridgeFP32",
+      "NN.Floats.IEEEExec.SpecialRules",
+      "NN.Floats.IEEEExec.BridgeFP32Total",
+      "NN.Floats.IEEEExec.BridgeERealTotal",
+      "NN.Floats.IEEEExec.ERealSemantics",
+      "NN.Floats.IEEEExec.MkBitsToReal",
+      "NN.Floats.IEEEExec.DirectedRoundingSoundness.Positive",
+      "NN.Floats.IEEEExec.DirectedRoundingSoundness.SignedOps",
+      "NN.Floats.IEEEExec.DirectedRoundingSoundness",
+      "NN.Floats.IEEEExec.ErrorBounds",
+      "TLT_Proofs.Bridge.Fp32.ExpExecutedValue",
+      "TLT_Proofs.Bridge.Fp32.RelativeUlpAndSummation",
+      "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherProcess",
+      "SLT.MeasureInfrastructure",
+      "SLT.SubGaussian",
+      "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherIsSubGaussian",
+      "TLT_Proofs.Capacity.Chaining.RademacherSymmetrization",
+      "TLT_Proofs.Capacity.Discretization.DenseBaseChangeCapacity",
+      "TLT_Proofs.Capacity.Discretization.DyadicNumericalBase",
+      "TLT_Proofs.Capacity.Discretization.Float32IsDyadic",
+      "NN.Spec.Floats.RoundFinitenessStaged",
+      "TLT_Proofs.Bridge.Fp32.ExpConeError",
+      "TLT_Proofs.TemperedDesignLaw.TemperedFloatCone",
+      "TLT_Proofs.TemperedDesignLaw.TemperedDesignLawRoot_v2_3_nonvacuous",
+      "TLT_Proofs.TemperedDesignLaw.Stability",
+      "TLT_Proofs.Tame.FiniteCellRouter",
+      "TLT_Proofs.Tame.SigmaCompactParam",
+      "TLT_Proofs.Tame.SingletonBadEventBorel",
+      "NN.Spec.Core.Shape",
+      "NN.Spec.Core.Tensor.Core",
+      "NN.Spec.Core.Tensor.Constructors",
+      "NN.Spec.Core.Tensor.Linalg",
+      "NN.Spec.Core.Tensor.Vec",
+      "NN.Spec.Core.Tensor.API",
+      "NN.Spec.Core.Tensor",
+      "NN.Spec.Core.TensorOps",
+      "NN.Proofs.Utils.List",
+      "NN.Proofs.Tensor.Algebra",
+      "NN.Spec.Core.TensorReductionShape.ShapeChange",
+      "NN.Spec.Core.TensorReductionShape.Broadcasting",
+      "NN.Spec.Core.TensorReductionShape.Reductions",
+      "NN.Spec.Core.TensorReductionShape.LinearAlgebra",
+      "NN.Spec.Core.TensorReductionShape.ConcatSlice",
+      "NN.Spec.Core.TensorReductionShape",
+      "NN.Proofs.Tensor.Basic.Core",
+      "NN.Proofs.Tensor.Basic.Folds",
+      "NN.Proofs.Tensor.Basic.LinearAlgebra",
+      "NN.Proofs.Tensor.Basic.BoundsNorms",
+      "NN.Proofs.Tensor.Basic.Algebra",
+      "NN.Proofs.Tensor.Basic",
+      "TLT_Proofs.Bridge.Spec.ScaledDotProductScoreRouter",
+      "TLT_Proofs.TemperedDesignLaw.LiteralAttentionTempered",
+      "TLT_Proofs.TemperedDesignLaw.MixtureLayer",
+      "TLT_Proofs.Bridge.Lipschitz.ParameterPerturbationEnvelope",
+      "TLT_Proofs.TemperedDesignLaw.MixtureParamLayer",
+      "SLT.CoveringNumber",
+      "TLT_Proofs.Capacity.Chaining.MetricEntropy",
+      "TLT_Proofs.Capacity.Chaining.DudleyEntropyIntegralFiniteness",
+      "SLT.Chaining",
+      "SLT.MetricEntropy",
+      "SLT.SeparableSpaceSup",
+      "SLT.Dudley",
+      "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherDudleyBound",
+      "TLT_Proofs.Capacity.Chaining.RademacherDudleyBound",
+      "TLT_Proofs.Capacity.Discretization.SymmetrizationBaseInvariantBound",
+      "TLT_Proofs.Capacity.Chaining.LipschitzCoveringDischarge",
+      "TLT_Proofs.TemperedDesignLaw.MixtureCapacityDudley",
+      "TLT_Proofs.Strictness.AttentionNonBorelWitness",
+      "TLT_Proofs.Boundary.BaseUpMoECascade",
+      "TLT_Proofs.Boundary.CascadeBorelDichotomy",
+      "TLT_Proofs.Boundary.CascadeNullMeasurable",
+      "TLT_Proofs.TemperedDesignLaw.RootContractInhabitation",
+      "TLT_Proofs.TemperedDesignLaw.DecisionCascade",
+      "TLT_Proofs.TemperedDesignLaw.ExpressivityLattice",
+      "TLT_Proofs.TemperedDesignLaw.SymbolCapacity",
+      "FLT_Proofs.Complexity.IndependentVC.Finiteness",
+      "FLT_Proofs.Complexity.IndependentVC.Relabel",
+      "FLT_Proofs.Complexity.IndependentVC.BooleanComb",
+      "FLT_Proofs.Complexity.IndependentVC.Growth",
+      "FLT_Proofs.Complexity.IndependentVC.GrowthMul",
+      "FLT_Proofs.Complexity.IndependentVC.ShatterCount",
+      "FLT_Proofs.Complexity.IndependentVC.VCFinite",
+      "FLT_Proofs.Complexity.IndependentVC.Dudley",
+      "FLT_Proofs.Complexity.IndependentVC.Monotone",
+      "FLT_Proofs.Complexity.IndependentVC.Pseudodimension",
+      "TLT_Proofs.Routing.SymbolOpcountCapacity",
+      "TLT_Proofs.TemperedDesignLaw.HardCertDischarge",
+      "FLT_Proofs.Complexity.IndependentVC.FiniteSauerShelah",
+      "FLT_Proofs.Complexity.IndependentVC.GrowthSauerShelah",
+      "FLT_Proofs.Complexity.Littlestone",
+      "FLT_Proofs.Complexity.Ordinal",
+      "TLT_Proofs.TemperedDesignLaw.ArrangementVC",
+      "TLT_Proofs.TemperedDesignLaw.SymbolRouteGenGap",
+      "TLT_Proofs.TemperedDesignLaw.SmoothCertDischarge",
+      "TLT_Proofs.TemperedDesignLaw.RouteFactoredLoss",
+      "TLT_Proofs.TemperedDesignLaw.RiskDecomposition",
+      "TLT_Proofs.TemperedDesignLaw.GapIdentification",
+      "TLT_Proofs.TemperedDesignLaw.CertificateAssembly",
+      "TLT_Proofs.TemperedDesignLaw.CertificateReal",
+      "TLT_Proofs.TemperedDesignLaw.MuxHierarchy",
+      "TLT_Proofs.ModelStore.Witness.Forest",
+      "TLT_Proofs.TemperedDesignLaw.CascadePolyFunctor",
+      "TLT_Proofs.ModelStore.Witness.Generator",
+      "TLT_Proofs.ModelStore.Witness.Closure",
+      "TLT_Proofs.ModelStore.Machine.GateGap",
+      "TLT_Proofs.ModelStore.Machine.Ladder",
+      "TLT_Proofs.ModelStore.Machine.Compiler",
+      "FLT_Proofs.Criterion.Gold",
+      "TLT_Proofs.ModelStore.Machine.GateGapSatellites",
+      "Cslib.Foundations.Lint.Basic",
+      "Cslib.Init",
+      "Cslib.MachineLearning.PACLearning.Defs",
+      "Cslib.MachineLearning.PACLearning.VersionSpace",
+      "Cslib.MachineLearning.PACLearning.VersionSpaceLattice",
+      "TLT_Proofs.ModelStore.Machine.VersionSpace",
+      "TLT_Proofs.ModelStore.Machine.CompilerOpt",
+      "TLT_Proofs.ModelStore.Machine.Faithfulness",
+      "TLT_Proofs.ModelStore.Machine.WidthLaw",
+      "TLT_Proofs.ModelStore.Machine.WidthLawSatellites",
+      "TLT_Proofs.ModelStore.Machine.ModelSelectionLaw",
+      "TLT_Proofs.ModelStore.Machine.GibbsChart",
+      "TLT_Proofs.ModelStore.Machine.GoldSettling",
+      "TLT_Proofs.ModelStore.Machine.Omega",
+      "TLT_Proofs.ModelStore.Machine.Characterization"
+    ]
+  },
+  "scope": "Selected original source closures under their separate original toolchains; review-time proofs and audit drivers remain separate."
+}

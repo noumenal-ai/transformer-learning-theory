@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-12",
+  "page_content_groups": 22,
+  "sentence_and_dynamic_claim_rows": 93,
+  "unmapped_data_claim_groups": [],
+  "required_evidence_fields_complete": true,
+  "html_sha256": "b65c98df554b468cf2824febadf213dee4fd9231389ab0d675544a5ca6743fec",
+  "note": "RC2 two-asset framing. Exact formal status maps to separate proof record; finite witness counts do not establish the universal bound."
+}

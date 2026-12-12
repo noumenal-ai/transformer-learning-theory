@@ -1,0 +1,12 @@
+{
+  "command": "scripts/build-launch.py build() against complete local published snapshot in temporary directory",
+  "status": "PASS",
+  "files": 5246,
+  "preserved_files": 5213,
+  "published_base": "c91df02f609199f8a1d32637d73771c8b63d4afa",
+  "git_refs_unchanged": true,
+  "remote_calls": 0,
+  "duration_seconds": 2.12,
+  "source_dirty": true,
+  "note": "This engineering preservation check is not the final content snapshot; rebuild after all evidence edits."
+}

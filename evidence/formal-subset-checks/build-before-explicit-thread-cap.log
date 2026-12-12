@@ -1,0 +1,53 @@
+✔ [3286/3299] Built LaunchSupport (1.7s)
+✔ [3287/3299] Built TLT_Proofs.TemperedDesignLaw.MuxHierarchy (1.8s)
+✔ [3288/3299] Built TLT_Proofs.TemperedDesignLaw.MuxDepthLadder (2.4s)
+✔ [3289/3299] Built TLT_Proofs.TemperedDesignLaw.MuxDepthLadderGeneral (2.2s)
+✔ [3290/3299] Built TLT_Proofs.TemperedDesignLaw.MuxDepthSeparationDim (2.7s)
+✔ [3291/3299] Built TLT_Proofs.TemperedDesignLaw.MuxWidth (3.1s)
+✔ [3292/3299] Built TLT_Proofs.TemperedDesignLaw.QuadraticExpressivity (2.2s)
+✔ [3293/3299] Built TLT_Proofs.TemperedDesignLaw.QuadraticWidth (2.8s)
+✔ [3294/3299] Built TLT_Proofs.TemperedDesignLaw.QuadraticDepth (2.2s)
+✔ [3295/3299] Built TLT_Proofs.TemperedDesignLaw.QuadDepthSeparation (1.7s)
+✔ [3296/3299] Built TLT_Proofs.TemperedDesignLaw.QuadDepthSeparation3 (3.1s)
+✔ [3297/3299] Built TLT_Proofs.TemperedDesignLaw.PolyDepthSeparation (4.1s)
+ℹ [3298/3299] Built Audit (2.3s)
+info: Audit.lean:3:0: TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ (d L : ℕ) (hd : 1 ≤ d) :
+  TLT.TemperedDesignLaw.polyDepthGrade d L ⊂ TLT.TemperedDesignLaw.polyDepthGrade d (L + 1)
+info: Audit.lean:4:0: 'TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:6:0: TLT.TemperedDesignLaw.polyDepthGrade_succ_subset {d L : ℕ} :
+  TLT.TemperedDesignLaw.polyDepthGrade d L ⊆ TLT.TemperedDesignLaw.polyDepthGrade d (L + 1)
+info: Audit.lean:7:0: 'TLT.TemperedDesignLaw.polyDepthGrade_succ_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:9:0: TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade (d L : ℕ) :
+  TLT.TemperedDesignLaw.polyTentRouteFn d L ∈ TLT.TemperedDesignLaw.polyDepthGrade d L
+info: Audit.lean:10:0: 'TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:12:0: TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade (d L : ℕ) (hd : 1 ≤ d) :
+  TLT.TemperedDesignLaw.polyTentRouteFn d (L + 1) ∉ TLT.TemperedDesignLaw.polyDepthGrade d L
+info: Audit.lean:13:0: 'TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:15:0: TLT.TemperedDesignLaw.polyRoute_alternations_le {d L : ℕ} (hd : 1 ≤ d)
+  (layers : Fin L → TLT.TemperedDesignLaw.PolyMuxLayer d 1)
+  (rs : Fin 2 → TLT.TemperedDesignLaw.MuxHierarchy.AffineFunctional 1) {M : ℕ} (pts : Fin (M + 1) → ℝ)
+  (hinc : TLT.TemperedDesignLaw.MuxHierarchy.Increasing pts) :
+  (TLT.TemperedDesignLaw.MuxHierarchy.seqChanges fun k =>
+      TLT.TemperedDesignLaw.polyCascadeRoute { layers := layers } rs fun x => pts k) ≤
+    (d + 1) ^ (L + 1) - 1
+info: Audit.lean:16:0: 'TLT.TemperedDesignLaw.polyRoute_alternations_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:18:0: TLT.TemperedDesignLaw.polyTentRoute_alternations_eq (d L : ℕ) :
+  (TLT.TemperedDesignLaw.MuxHierarchy.seqChanges fun k =>
+      TLT.TemperedDesignLaw.polyCascadeRoute (TLT.TemperedDesignLaw.polyTentCascade d L)
+        TLT.TemperedDesignLaw.polyTentRouteScores fun x => TLT.TemperedDesignLaw.polyGrid d L k) =
+    (d + 1) ^ L
+info: Audit.lean:19:0: 'TLT.TemperedDesignLaw.polyTentRoute_alternations_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:21:0: structure TLT.TemperedDesignLaw.PolyMuxLayer (d D : ℕ) : Type
+number of parameters: 2
+fields:
+  TLT.TemperedDesignLaw.PolyMuxLayer.Mcommon : Fin D → Fin D → ℝ
+  TLT.TemperedDesignLaw.PolyMuxLayer.gateLin : Fin (d + 1) → Fin D → ℝ
+  TLT.TemperedDesignLaw.PolyMuxLayer.gateConst : Fin (d + 1) → ℝ
+  TLT.TemperedDesignLaw.PolyMuxLayer.branches : Fin (d + 1) → TLT.TemperedDesignLaw.MuxHierarchy.AffineSelfMap D
+constructor:
+  TLT.TemperedDesignLaw.PolyMuxLayer.mk {d D : ℕ} (Mcommon : Fin D → Fin D → ℝ) (gateLin : Fin (d + 1) → Fin D → ℝ)
+    (gateConst : Fin (d + 1) → ℝ) (branches : Fin (d + 1) → TLT.TemperedDesignLaw.MuxHierarchy.AffineSelfMap D) :
+    TLT.TemperedDesignLaw.PolyMuxLayer d D
+info: Audit.lean:22:0: def TLT.TemperedDesignLaw.polyDepthGrade : ℕ → ℕ → Set ((Fin 1 → ℝ) → Fin 2) :=
+fun d L => {f | ∃ layers routeScores, f = TLT.TemperedDesignLaw.polyCascadeRoute { layers := layers } routeScores}
+Build completed successfully (3299 jobs).

@@ -1,0 +1,195 @@
+{
+  "status": "PASS",
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j2",
+    "-DwarningAsError=true",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/exchange/AuditExchange.lean"
+  ],
+  "working_directory": "/workspace/scratch/72b46a5b00a8/theorem_source_review/build431",
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 132.53,
+  "lean_toolchain": "4.31.0",
+  "mathlib_commit": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "original_source_revision": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+  "source_sha256_before": "f6c1cc688def781b2d802f1c4cf6ed58e2188c989ffd30f1cc08baff739957fc",
+  "source_sha256_after": "f6c1cc688def781b2d802f1c4cf6ed58e2188c989ffd30f1cc08baff739957fc",
+  "source_sha256": "f6c1cc688def781b2d802f1c4cf6ed58e2188c989ffd30f1cc08baff739957fc",
+  "source_unchanged_during_check": true,
+  "log_sha256": "44a00d90478201eb7004c6dbc8acc09e15556082689c44f797864543acfe6855",
+  "axiom_reports": {
+    "NeuralArtifacts.FiniteMonoid.exchange_height": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "NeuralArtifacts.Pooling.independent_height": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "NeuralArtifacts.CutExchange.feasible_iff": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "NeuralArtifacts.CoupledWidth.feasible_iff": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.QLA.state_eq_aggregate": [
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.QLA.exchange_height": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.chainFeasible_iff": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.QLA.descents_le": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.search_depth_exact": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "NeuralArtifacts.GeneralWidth.boolean_independent_exact": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "NeuralArtifacts.GeneralWidth.boolean_coupled_exact": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.saturating_volume_exact": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.clamp_lawful_iff": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.maxPool_capacity_optimal": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ],
+    "ExchangeWitness.wrap_computable_iff": [
+      "propext",
+      "Classical.choice.{u}",
+      "Quot.sound.{u}"
+    ]
+  },
+  "expected_declarations": [
+    "NeuralArtifacts.FiniteMonoid.exchange_height",
+    "NeuralArtifacts.Pooling.independent_height",
+    "NeuralArtifacts.CutExchange.feasible_iff",
+    "NeuralArtifacts.CoupledWidth.feasible_iff",
+    "ExchangeWitness.QLA.state_eq_aggregate",
+    "ExchangeWitness.QLA.exchange_height",
+    "ExchangeWitness.chainFeasible_iff",
+    "ExchangeWitness.QLA.descents_le",
+    "ExchangeWitness.search_depth_exact",
+    "NeuralArtifacts.GeneralWidth.boolean_independent_exact",
+    "NeuralArtifacts.GeneralWidth.boolean_coupled_exact",
+    "ExchangeWitness.saturating_volume_exact",
+    "ExchangeWitness.clamp_lawful_iff",
+    "ExchangeWitness.maxPool_capacity_optimal",
+    "ExchangeWitness.wrap_computable_iff"
+  ],
+  "axiom_reports_complete": true,
+  "only_standard_axioms": true,
+  "scope": "11 original exchange/capacity/QLA/Boolean-interface declarations plus 4 original arithmetic examples; signatures, premises, definitions and transitive axiom dependencies",
+  "original_dependency_build_started": false,
+  "axiom_names_normalized": {
+    "NeuralArtifacts.FiniteMonoid.exchange_height": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NeuralArtifacts.Pooling.independent_height": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NeuralArtifacts.CutExchange.feasible_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NeuralArtifacts.CoupledWidth.feasible_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExchangeWitness.QLA.state_eq_aggregate": [
+      "Quot.sound"
+    ],
+    "ExchangeWitness.QLA.exchange_height": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExchangeWitness.chainFeasible_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExchangeWitness.QLA.descents_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExchangeWitness.search_depth_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NeuralArtifacts.GeneralWidth.boolean_independent_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NeuralArtifacts.GeneralWidth.boolean_coupled_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExchangeWitness.saturating_volume_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExchangeWitness.clamp_lawful_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExchangeWitness.maxPool_capacity_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ExchangeWitness.wrap_computable_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "classification_note": "pp.universes=true prints Classical.choice.{u} and Quot.sound.{u}; strip only the trailing universe annotation before applying the standard-axiom allowlist. Raw axiom reports retained. Lean check itself exited 0 on the first run; source and log unchanged."
+}

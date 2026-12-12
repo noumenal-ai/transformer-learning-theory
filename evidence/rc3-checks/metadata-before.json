@@ -1,0 +1,33 @@
+{
+  "status": "reproduced",
+  "url": "http://127.0.0.1:8000/",
+  "http_status": 200,
+  "checked_at": "2026-12-12T08:22:26.917738+00:00",
+  "source_commit": "69eda9ed88afdf2961865664cab7b75c4cbb780d",
+  "page_sha256": "b65c98df554b468cf2824febadf213dee4fd9231389ab0d675544a5ca6743fec",
+  "observed_metadata": {
+    "": null,
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Constructive capability and precise limits: explore a transformer formalization, an explicit depth-hierarchy witness, and the Presentation and Query demonstration.",
+    "og:title": "What Can Thinking Build?",
+    "og:description": "A constructive formal result and a reproducible query program. Explore what composition makes possible, with the evidence and scope visible.",
+    "og:type": "website",
+    "og:image": "social-preview.png",
+    "twitter:card": "summary_large_image"
+  },
+  "canonical": [],
+  "reproduction_checks": {
+    "old_sentence_present": true,
+    "corrected_sentence_absent": true,
+    "canonical_absent": true,
+    "og_url_absent": true,
+    "og_image_relative": true,
+    "twitter_image_absent": true,
+    "image_dimensions_absent": true,
+    "image_alt_absent": true
+  },
+  "old_sentence": "Composing those layers produces an iterated tent function; a threshold reads out a binary route.",
+  "required_correction": "The witness composes specifically chosen layers into an iterated tent function; a threshold reads out a binary route.",
+  "research_draft_present": true,
+  "local_rc2_present": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "preserved_public_files": 5213,
+  "formal_archive_entries": 21,
+  "formal_archive_bytes": 133371,
+  "formal_archive_sha256": "ceb0679cd939e98ae045fcc519a1b647bbadb5f959f6f3059df6eed0ad11e151",
+  "cache_or_git_metadata_entries": 0,
+  "note": "Engineering check; final release archive is rebuilt from the committed review candidate."
+}

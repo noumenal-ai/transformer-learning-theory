@@ -1,0 +1,14 @@
+{
+  "source_revision": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+  "local_lean_files": 233,
+  "source_changes": [],
+  "adaptations": [
+    "New scoped Lake package registers supplied original modules only.",
+    "NN is registered as a local proof library with original Lean options; no native backend execution/linking is checked.",
+    "Original SLT and Cslib Lean-option overrides are retained.",
+    "Unrelated Physlib, doc-generation, native executables and unsupplied monorepo targets are omitted.",
+    "Mathlib uses the exact original resolved commit; core transitive package revisions retained.",
+    "Lean elaboration is limited to two threads per process."
+  ],
+  "full_monorepo_build_claimed": false
+}

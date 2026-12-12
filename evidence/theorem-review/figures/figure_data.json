@@ -1,0 +1,56 @@
+{
+  "source": "/workspace/scratch/72b46a5b00a8/theorem_source_review/modelstore_integrity/numerical_review/independent_gaussian_review.json",
+  "source_sha256": "338d970c30776332a0c7bae799152d35eb5235ae2b923e8b1c2dfd03368e283a",
+  "case": {
+    "count": 8192,
+    "dtype": "float32",
+    "lambda": 16385,
+    "n_bits": 16384,
+    "pattern": "prefix"
+  },
+  "rows_plotted": 9,
+  "offsets": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ideal_reference": "1099578736640",
+  "formed_reference": "1099578736640",
+  "ideal_logit_differences": [
+    "-262160",
+    "-147465",
+    "-65540",
+    "-16385",
+    "0",
+    "-16385",
+    "-65540",
+    "-147465",
+    "-262160"
+  ],
+  "formed_logit_differences": [
+    "-262144",
+    "-262144",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "-131072",
+    "-393216"
+  ],
+  "recorded_maximizing_offsets": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "transformations": "Exact subtraction of recorded references, then division by 1000 for display; no new numerical experiment",
+  "matplotlib_version": "3.10.8"
+}

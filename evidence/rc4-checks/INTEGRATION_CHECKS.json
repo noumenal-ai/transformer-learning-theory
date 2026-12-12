@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-12",
+  "status": "PASS",
+  "pipeline_tests": 17,
+  "browser_groups": 21,
+  "claim_groups": 41,
+  "new_claim_groups": 19,
+  "sentence_ledger_rows": 152,
+  "unchanged_review_members": 313,
+  "unchanged_original_source_records_verified": 1330,
+  "offline_prepared_source_files": 245,
+  "supplied_lean_module_builds": {
+    "lean4.31": 222,
+    "lean4.29": 12
+  },
+  "supplied_new_proof_files": 4,
+  "supplied_selected_axiom_reports": 56,
+  "local_lean_build_performed": false,
+  "local_numerical_rerun": "n16384,k8192,lambda16385: all16385logits, five tied maxima, wrong sign confirmed",
+  "matrix_program_executed": false,
+  "local_protected_source_paths_unchanged": [
+    "launch/demo",
+    "launch/formal-subset",
+    "launch/source",
+    "launch/evidence/formal-subset-checks",
+    "launch/evidence/rc3-checks",
+    "launch/evidence/independent-rc2-review",
+    "LICENSE",
+    "CITATION.cff"
+  ],
+  "authored_whitespace_check": "PASS",
+  "verbatim_import_note": "Original supplied SVG contains trailing whitespace; preserved unchanged with all original review bytes.",
+  "freeze_audit": "Final commit/archive identity and complete RC3 payload comparison are recorded beside candidate.json after the clean source commit."
+}

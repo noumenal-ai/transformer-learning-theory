@@ -1,0 +1,29 @@
+{
+  "stage": "cache",
+  "command": [
+    "mise",
+    "exec",
+    "ubi:leanprover/elan",
+    "--",
+    "elan",
+    "run",
+    "leanprover/lean4:v4.29.0",
+    "lake",
+    "exe",
+    "cache",
+    "get",
+    "Mathlib.Tactic",
+    "Mathlib.Analysis.Convex.Topology",
+    "Mathlib.LinearAlgebra.Dimension.Finrank",
+    "Mathlib.Data.List.Destutter",
+    "Mathlib.Data.List.NodupEquivFin"
+  ],
+  "directory": "launch/formal-subset",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_limit_seconds": 600,
+  "elapsed_seconds": 6.3,
+  "lean_num_threads": 2,
+  "paid_compute_used": false,
+  "status": "PASS"
+}

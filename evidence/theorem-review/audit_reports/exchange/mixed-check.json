@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j2",
+    "-DwarningAsError=true",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/exchange/MixedExchange.lean"
+  ],
+  "working_directory": "/workspace/scratch/72b46a5b00a8/theorem_source_review/build431",
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 212.05,
+  "lean_toolchain": "4.31.0",
+  "mathlib_commit": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "original_source_revision": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+  "source_sha256_before": "3248622931e877a567d868227bbff396947aee516914b62b4f8513db9691b98e",
+  "source_sha256_after": "3248622931e877a567d868227bbff396947aee516914b62b4f8513db9691b98e",
+  "source_sha256": "3248622931e877a567d868227bbff396947aee516914b62b4f8513db9691b98e",
+  "source_unchanged_during_check": true,
+  "log_sha256": "94ba43ccee61246d3136242163e5fe32f4821ff98d9ab2f6f2d6eddf240b8579",
+  "axiom_reports": {
+    "Noumenal.MixedExchange.feasible_iff": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "Noumenal.MixedExchange.capacity_attained": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "Noumenal.MixedExchange.observational_height_le": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ],
+    "Noumenal.MixedExchange.descents_le": [
+      "propext",
+      "choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "new explicit mixed-budget specialization of original recovered theorems; no original source changes or novelty claim",
+  "original_dependency_build_started": false,
+  "initial_attempt": "mixed-check-initial.json: sole failure unnecessarySimpa warning under warningAsError, fixed by simpa to simp"
+}

@@ -1,0 +1,41 @@
+{
+  "review": "RC2 extracted hierarchy scientific source review",
+  "source_commit": "a8f9406f50220faa43eb70f73d4c3be00c098bec",
+  "source_identity": "PASS",
+  "whole_file_byte_identical_modules": 9,
+  "imports_only_modified_modules": 1,
+  "terminal_whitespace_only_modified_modules": 1,
+  "exact_support_blocks": 2,
+  "all_recorded_source_and_generated_hashes_matched": true,
+  "definition_statement_or_proof_substitutions_found": false,
+  "extra_ordinary_hypotheses_found": false,
+  "unsafe_or_admitted_code_found_in_extracted_lean_sources": false,
+  "source_scan_note": "Occurrences of sorry were only sorry-free comments. No custom axiom, admit, unsafe, implemented_by, extern, initialize, or custom macro was found.",
+  "support_context": "Global leastArgmax names retained; coordinate span remains in TLT.TemperedDesignLaw under noncomputable section; no original implicit section variable is used in the extracted definitions.",
+  "manifest": "Lean 4.29.0 and original Mathlib commit retained; all resolved manifest dependencies have full Git revisions.",
+  "logged_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "six_logged_declaration_signatures_match_expected_source_statements": true,
+  "selected_theorem": "TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ",
+  "selected_theorem_explicit_hypotheses": "d L : Nat; hd : 1 <= d",
+  "definition_scope": [
+    "one real-valued state coordinate",
+    "d+1 available affine branches per layer",
+    "shared quadratic gate term cancels from comparisons",
+    "least-index argmax tie handling",
+    "binary affine readout",
+    "exact representation",
+    "per-layer branch count fixed while depth changes"
+  ],
+  "proof_check_replayed_by_this_agent": false,
+  "remaining_limitations": [
+    "Source identity and declaration context do not independently execute the Lean kernel. The supplied build and axiom logs were inspected; root is assessing a fresh rebuild.",
+    "The original whole library and TorchLean execution bridge remain outside this extracted subset.",
+    "No historical novelty, approximation, learning, finite-precision, or deployed-LLM claims follow from the selected theorem."
+  ],
+  "wording_review": "PASS for the scoped wording in formal-subset/README.md and FORMAL_RESULT_ASSESSMENT.md; no theorem wording correction required.",
+  "evidence": "source_identity_independent.json"
+}

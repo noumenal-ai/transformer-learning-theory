@@ -1,0 +1,83 @@
+{
+  "targets": [
+    "NN.Spec.Floats.RoundFinitenessStaged",
+    "NN.Spec.Layers.SoftmaxVecCoordReadStaged"
+  ],
+  "topological_order": [
+    "NN.Spec.Core.Context",
+    "NN.Floats.IEEEExec.Exec32",
+    "NN.Floats.IEEEExec.MkBitsToDyadic",
+    "NN.Spec.Floats.RoundFinitenessStaged",
+    "NN.Spec.Core.Shape",
+    "NN.Spec.Core.Tensor.Core",
+    "NN.Spec.Core.Tensor.Constructors",
+    "NN.Spec.Core.Tensor.Linalg",
+    "NN.Spec.Core.TensorOps",
+    "NN.Spec.Core.TensorReductionShape",
+    "NN.Spec.Layers.Activation",
+    "NN.Spec.Layers.SoftmaxVecCoordReadStaged"
+  ],
+  "files": [
+    {
+      "module": "NN.Spec.Core.Context",
+      "path": "NN/Spec/Core/Context.lean",
+      "sha256": "540767065301b7fec0b9ceb807c252c74f08a07b7a6c39289dd5c5dff0d85d54"
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32",
+      "path": "NN/Floats/IEEEExec/Exec32.lean",
+      "sha256": "88afe1067e7febc953909ffc78151e4b3a0cdc5df85ad9a2b07e095c3096f8a3"
+    },
+    {
+      "module": "NN.Floats.IEEEExec.MkBitsToDyadic",
+      "path": "NN/Floats/IEEEExec/MkBitsToDyadic.lean",
+      "sha256": "5e9942e9a532696eab7874d098ab80abf7ad9bb4d64bcf79f3f9ba7b3f705ba6"
+    },
+    {
+      "module": "NN.Spec.Floats.RoundFinitenessStaged",
+      "path": "NN/Spec/Floats/RoundFinitenessStaged.lean",
+      "sha256": "f619f6c228d833e4f97c82c4f6196d0c9eaabef4d34897eae3e12aae57a0aeaf"
+    },
+    {
+      "module": "NN.Spec.Core.Shape",
+      "path": "NN/Spec/Core/Shape.lean",
+      "sha256": "697b1cd5b50f83d62625cbd57e7b09a908a4e0d4bbbd84331922793859231c1f"
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Core",
+      "path": "NN/Spec/Core/Tensor/Core.lean",
+      "sha256": "e94e941ba47e7b470d6eb2cb5a09b81d2b5bf6d9ab9a5934bd1f8aa531a15801"
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Constructors",
+      "path": "NN/Spec/Core/Tensor/Constructors.lean",
+      "sha256": "c373102d5d84ef24cf129f1fe55d8a18026f5be29850340783649beaafdd1431"
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Linalg",
+      "path": "NN/Spec/Core/Tensor/Linalg.lean",
+      "sha256": "889a5b59f2b2dfc80b495e0b839d526b94edfbb7ce60d45a95f23d7f5efc6119"
+    },
+    {
+      "module": "NN.Spec.Core.TensorOps",
+      "path": "NN/Spec/Core/TensorOps.lean",
+      "sha256": "3f92a34d051844395c5bae4716e4f2b51746c1f7544b331a4c872e4d3d2f63a5"
+    },
+    {
+      "module": "NN.Spec.Core.TensorReductionShape",
+      "path": "NN/Spec/Core/TensorReductionShape.lean",
+      "sha256": "b0eea41d4eed09bf44f14ecd022ebc5f42a5f6d199d17c1446ab157993353a76"
+    },
+    {
+      "module": "NN.Spec.Layers.Activation",
+      "path": "NN/Spec/Layers/Activation.lean",
+      "sha256": "aad9544ae6acaa4cabc0396bf15cd84a1ac56426990bd43344af15acc4ad1481"
+    },
+    {
+      "module": "NN.Spec.Layers.SoftmaxVecCoordReadStaged",
+      "path": "NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean",
+      "sha256": "459134df02370acae186b76984d9c018c853584990d28c07f106f65ea636b247"
+    }
+  ],
+  "scope": "Two recovered custom bridge modules and their unchanged NN source closure; no full TorchLean/runtime build claimed."
+}

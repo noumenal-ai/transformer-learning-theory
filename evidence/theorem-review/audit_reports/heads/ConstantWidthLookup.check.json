@@ -1,0 +1,17 @@
+{
+  "module": "ConstantWidthLookup",
+  "source_sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/toolchain/lean-4.31.0-linux/bin/lean",
+    "-DwarningAsError=true",
+    "--root=/workspace/scratch/72b46a5b00a8/theorem_source_review/heads",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/ConstantWidthLookup.olean",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/ConstantWidthLookup.lean"
+  ],
+  "working_directory": "/workspace/scratch/72b46a5b00a8/theorem_source_review/build431",
+  "exit_code": 0,
+  "elapsed_seconds": 5.234,
+  "lean_version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "dependency_source": "Existing parent's build431; no updates or dependency compilation performed"
+}

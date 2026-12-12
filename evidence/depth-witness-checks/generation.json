@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "conditions": 6,
+  "grid_points_checked": 59,
+  "midpoints_checked": 53,
+  "negative_controls": {
+    "incorrect_grid_output": "rejected as expected",
+    "incorrect_route_bit": "rejected as expected",
+    "incorrect_midpoint": "rejected as expected",
+    "incorrect_route_change_count": "rejected as expected"
+  },
+  "results_sha256": "f792ac52d311313b344714858cfb6dd9e3f5a9b41da176c3802a1172058b3142",
+  "reproduced_saved_output": false,
+  "scope": "Exact rational evaluation of six finite tent-map witnesses; not a universal proof or a trained-transformer experiment"
+}

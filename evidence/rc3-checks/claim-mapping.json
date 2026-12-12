@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-12",
+  "status": "PASS",
+  "baseline": {
+    "source_commit": "69eda9ed88afdf2961865664cab7b75c4cbb780d",
+    "archive_sha256": "0b508b77b99707bdbb48274d7a0c1d2b68ed62700c469045f764408dbb91eda9",
+    "page_sha256": "b65c98df554b468cf2824febadf213dee4fd9231389ab0d675544a5ca6743fec",
+    "page_claims_sha256": "fc4700c08e63e0361cf4e60531639eb6b74466d1b80e2ee0aca977a74e035845"
+  },
+  "current": {
+    "page_path": "launch/site/index.html",
+    "page_sha256": "3e4f899625d71ecc880a886a9735e0efda9d857e34c373399125d9f8fdcf8279",
+    "page_claims_path": "launch/evidence/PAGE_CLAIMS.csv",
+    "page_claims_sha256": "60ea2f8e4b973ce18301c92c54c727d040b6fea497e10d742d05db0f9a95b88b"
+  },
+  "claim_ledger": {
+    "rows_compared": 93,
+    "columns_compared": [
+      "page_claim_id",
+      "exact_sentence_or_display",
+      "evidence",
+      "precise_locator",
+      "assumptions_and_scope",
+      "source_revision_or_sha256",
+      "verification_status",
+      "release_revision"
+    ],
+    "exact_changes": [
+      {
+        "page_claim_id": "Q05.2",
+        "field": "exact_sentence_or_display",
+        "before": "Composing those layers produces an iterated tent function; a threshold reads out a binary route.",
+        "after": "The witness composes specifically chosen layers into an iterated tent function; a threshold reads out a binary route."
+      }
+    ],
+    "all_other_cells_unchanged": true
+  },
+  "html_scientific_copy": {
+    "data_claim_groups_compared": 22,
+    "changed_groups": [
+      "Q05"
+    ],
+    "exact_change": "Only the supplied witness-specific sentence replacement.",
+    "other_groups_unchanged": 21
+  },
+  "historical_evidence": {
+    "files_hash_matched": 70,
+    "all_unchanged": true,
+    "page_claim_check_json_unchanged": true,
+    "exception": "PAGE_CLAIMS.csv has only the approved Q05.2 sentence correction."
+  },
+  "proof_and_demonstration_sources": {
+    "files_hash_matched": 30,
+    "all_unchanged": true
+  },
+  "scope": "Parsed CSV-cell and HTML data-claim text comparison plus SHA-256 comparison to the frozen RC2 manifest. No fresh proof build or demonstration execution."
+}

@@ -1,0 +1,86 @@
+{
+  "actual_files": 1347,
+  "manifest_entries": 1345,
+  "manifest_mismatches": {},
+  "manifest_unlisted_files": [
+    "MANIFEST.json",
+    "SHA256SUMS"
+  ],
+  "sha256sum_entries": 1346,
+  "sha256sum_mismatches": [],
+  "sha256sum_unlisted_files": [
+    "SHA256SUMS"
+  ],
+  "source_files": 1330,
+  "source_groups": {
+    "internal-54ab74c": 240,
+    "torchlean-lean4.29-896f651": 1090
+  },
+  "lean_files_by_group": {
+    "internal-54ab74c": 235,
+    "torchlean-lean4.29-896f651": 866
+  },
+  "source_commits": {
+    "54ab74cfc5c3b905f36efe60740b3f5531fe7d42": 240,
+    "896f651255b0465c25cf4446e081139b9f98f571": 1090
+  },
+  "source_paths_unique": true,
+  "source_record_mismatches": {},
+  "source_path_mapping_mismatches": [],
+  "unrecorded_files_under_source_roots": [],
+  "historical_manifest_mismatches": {},
+  "historical_tree_reconstructed": "9737ea92a0e36729a9271e51856093d3fa901b55",
+  "historical_tree_matches_record": true,
+  "public_base_comparison": {
+    "base_blob_records": 1102,
+    "historical_files": 1090,
+    "shared": 1088,
+    "shared_blob_mismatches": [],
+    "added": [
+      "NN/Spec/Floats/RoundFinitenessStaged.lean",
+      "NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean"
+    ],
+    "omitted": [
+      "NN/API/Data/README.md",
+      "NN/API/Data/Transforms.lean",
+      "NN/Examples/Data/Loaders.lean",
+      "NN/Examples/Data/Loaders/Cifar10Images.lean",
+      "NN/Examples/Data/Loaders/Csv.lean",
+      "NN/Examples/Data/Loaders/Npy.lean",
+      "NN/Examples/Data/README.md",
+      "NN/Examples/Data/RealPaths.lean",
+      "NN/Examples/Data/ToyPaths.lean",
+      "NN/Examples/Data/generate_toy_data.py",
+      "NN/Examples/Data/plot_fno1d_burgers.py",
+      "NN/Examples/Data/prepare_fno1d_burgers.py",
+      "NN/Runtime/External/Julia.lean",
+      "NN/Runtime/External/Process.lean"
+    ],
+    "source_of_base_records": "Supplied public API response; not independently retrieved in this audit."
+  },
+  "public_tree_record_internal_mismatches": [],
+  "public_root_tree_reconstructed_from_records": "80d5d8f360414cde268582910d4d17e275d59b6d",
+  "public_api_sha_field": "60e3f151bc537cacf4b3fbe17ab03b98efcee447",
+  "public_api_sha_equals_reconstructed_tree": false,
+  "independently_read_public_commit_tree_matches": true,
+  "public_sha_field_explanation": "The supplied API sha field is the requested public commit identifier. Its independently read commit object points to the reconstructed root tree; it is not a source mismatch.",
+  "historical_nn_closure_files": 61,
+  "historical_nn_closure_mismatches": {},
+  "omitted_public_files_in_nn_closure": [],
+  "selected_modelstore_closure_count": 196,
+  "selected_modelstore_closure_mismatches": {},
+  "selected_configuration_mismatches": {},
+  "selected_declaration_hash_mismatches": [],
+  "older_inventory_revision": "220fee51d040b21bc1f29e41b3e98190bd7394c1",
+  "older_inventory_differs_from_selected_source": [
+    "learning-theory/FLT_Proofs/Complexity/Generalization.lean",
+    "learning-theory/FLT_Proofs/Complexity/Ordinal.lean",
+    "learning-theory/FLT_Proofs/Complexity/Rademacher.lean",
+    "learning-theory/FLT_Proofs/Complexity/Structures.lean",
+    "learning-theory/FLT_Proofs/Complexity/Symmetrization.lean",
+    "measurements/ZPM/MeasureTheory/ChoquetCapacity/CylinderMachinery.lean",
+    "transformers/TLT_Proofs/TemperedDesignLaw/CertificateAssembly.lean",
+    "transformers/TLT_Proofs/TemperedDesignLaw/TemperedDesignLawRoot_v2_3_nonvacuous.lean"
+  ],
+  "verification_boundary": "All byte/blob/tree checks use supplied identities. A matching Git blob identifies content, not repository ownership or commit ancestry. The full historical subtree tree is reconstructed, but no authenticated private commit object/ancestry has been independently fetched. The partial internal export cannot reconstruct its whole monorepo tree. Remote access and manuscript correspondence remain separately reported facts."
+}

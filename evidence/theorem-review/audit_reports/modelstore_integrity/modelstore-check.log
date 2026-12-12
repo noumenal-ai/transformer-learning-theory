@@ -1,0 +1,212 @@
+TLT.TemperedDesignLaw.modelStore_characterized.{u} {X' Y' C : Type u} [DecidableEq Y'] [DecidableEq C] (D : C → X' → Y')
+  (cands : List C) : TLT.TemperedDesignLaw.StoreCharacterization D cands
+'TLT.TemperedDesignLaw.modelStore_characterized' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.fitSet_settles.{u} {X' Y' C : Type u} [DecidableEq Y'] (D : C → X' → Y') (cands : List C)
+  (f : ℕ → X' × Y') :
+  ∃ N,
+    ∀ (n : ℕ),
+      N ≤ n →
+        TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n) =
+          TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f N)
+'TLT.TemperedDesignLaw.fitSet_settles' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.dials_settle.{u, u_1} {X' Y' C : Type u} [DecidableEq Y'] {α : Type u_1} (D : C → X' → Y')
+  (cands : List C) (g : Finset (Fin cands.length) → α) (f : ℕ → X' × Y') :
+  ∃ N,
+    ∀ (n : ℕ),
+      N ≤ n →
+        g (TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n)) =
+          g (TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f N))
+'TLT.TemperedDesignLaw.dials_settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.abduce_settles.{u} {X' Y' C : Type u} [DecidableEq Y'] (D : C → X' → Y') (cands : List C)
+  (f : ℕ → X' × Y') :
+  ∃ N,
+    ∀ (n : ℕ),
+      N ≤ n →
+        TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f n) =
+          TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f N)
+'TLT.TemperedDesignLaw.abduce_settles' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.ReflectiveTower.pooledIndex_isLeast.{u} {X' Y' C : Type u} [DecidableEq Y'] {P : Set (X' × Y')}
+  (D : C → X' → Y') (cands : List C) {pats : List (Finset (Fin cands.length))}
+  (hcomp : TLT.TemperedDesignLaw.ReflectiveTower.PatternComplete P D cands pats)
+  (hsound : TLT.TemperedDesignLaw.ReflectiveTower.PatternSound P D cands pats)
+  (hsep : ∀ (i j : Fin cands.length), i ≠ j → ∃ x, (x, D (cands.get i) x) ∈ P ∧ D (cands.get j) x ≠ D (cands.get i) x) :
+  IsLeast
+    {n |
+      ∃ M x x_1 mach,
+        (∀ (s : List (X' × Y')),
+            TLT.TemperedDesignLaw.ReflectiveTower.SampleOn P s →
+              TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior D cands mach s =
+                TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s) ∧
+          Fintype.card M = n}
+    (TLT.TemperedDesignLaw.ReflectiveTower.versionIndexOn P D cands)
+'TLT.TemperedDesignLaw.ReflectiveTower.pooledIndex_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.mindChanges_le_length.{u} {X' Y' C : Type u} [DecidableEq Y'] [DecidableEq C] (D : C → X' → Y')
+  (cands : List C) (s : List (X' × Y')) : TLT.TemperedDesignLaw.ReflectiveTower.mindChanges D cands s ≤ cands.length
+'TLT.TemperedDesignLaw.mindChanges_le_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.mindChanges_killEnum.{u} {X' Y' C : Type u} [DecidableEq Y'] [DecidableEq C] (D : C → X' → Y')
+  (cands : List C) {kill : Fin cands.length → X' × Y'}
+  (hkill : ∀ (i j : Fin cands.length), D (cands.get j) (kill i).1 = (kill i).2 ↔ j ≠ i) :
+  TLT.TemperedDesignLaw.ReflectiveTower.mindChanges D cands (List.map kill (List.finRange cands.length)) = cands.length
+'TLT.TemperedDesignLaw.mindChanges_killEnum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.abduce_gold_identifies.{u} {X' Y' C : Type u} [DecidableEq Y'] (D : C → X' → Y') (cands : List C)
+  (f : ℕ → X' × Y') {i₀ : Fin cands.length}
+  (hcons :
+    ∀ (n : ℕ), i₀ ∈ TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n)) :
+  ∃ N i,
+    (∀ (n : ℕ),
+        N ≤ n →
+          TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f n) =
+            some (cands.get i)) ∧
+      ∀ (n : ℕ), i ∈ TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n)
+'TLT.TemperedDesignLaw.abduce_gold_identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.settlingTime.{u} {X' Y' C : Type u} [DecidableEq Y'] (D : C → X' → Y') (cands : List C)
+  (f : ℕ → X' × Y') : ℕ
+'TLT.TemperedDesignLaw.settlingTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.limitAbduce_gold.{u} {X' Y' C : Type u} [DecidableEq Y'] (D : C → X' → Y') (cands : List C)
+  (f : ℕ → X' × Y') {i₀ : Fin cands.length}
+  (hcons :
+    ∀ (n : ℕ), i₀ ∈ TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n)) :
+  ∃ i,
+    TLT.TemperedDesignLaw.limitAbduce D cands f = some (cands.get i) ∧
+      ∀ (n : ℕ), i ∈ TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n)
+'TLT.TemperedDesignLaw.limitAbduce_gold' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.limit_event_not_prefixDetermined (n : ℕ) :
+  ¬TLT.TemperedDesignLaw.PrefixDetermined
+      {f | TLT.TemperedDesignLaw.limitAbduce TLT.TemperedDesignLaw.hardnessDecode [4, 5] f = some 4} n
+'TLT.TemperedDesignLaw.limit_event_not_prefixDetermined' depends on axioms: [propext, Classical.choice, Quot.sound]
+TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior_killUnionExact.{u} {X' Y' C : Type u} [DecidableEq Y']
+  {P : Set (X' × Y')} {D : C → X' → Y'} {cands : List C} {pats : List (Finset (Fin cands.length))}
+  (hcomp : TLT.TemperedDesignLaw.ReflectiveTower.PatternComplete P D cands pats) (s : List (X' × Y')) :
+  TLT.TemperedDesignLaw.ReflectiveTower.SampleOn P s →
+    TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior D cands
+        (TLT.TemperedDesignLaw.ReflectiveTower.killUnionExact cands pats) s =
+      TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s
+'TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior_killUnionExact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+structure TLT.TemperedDesignLaw.StoreCharacterization.{u} {X' Y' C : Type u} [DecidableEq Y'] [DecidableEq C]
+  (D : C → X' → Y') (cands : List C) : Prop
+number of parameters: 7
+fields:
+  TLT.TemperedDesignLaw.StoreCharacterization.compiled : ∀ (s : List (X' × Y')),
+      TLT.TemperedDesignLaw.ReflectiveTower.autBehavior D cands
+          (TLT.TemperedDesignLaw.ReflectiveTower.killUnionCompiler cands) s =
+        TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s
+  TLT.TemperedDesignLaw.StoreCharacterization.pooled : ∀ (s : List (X' × Y')),
+      TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior D cands
+          (TLT.TemperedDesignLaw.ReflectiveTower.killUnionPooled cands) s =
+        TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s
+  TLT.TemperedDesignLaw.StoreCharacterization.selection : ∀ (s : List (X' × Y'))
+      (hne : (TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands s).Nonempty),
+      TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s =
+        some (cands.get ((TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands s).min' hne))
+  TLT.TemperedDesignLaw.StoreCharacterization.price : ∀ (P : Set (X' × Y')) (pats : List (Finset (Fin cands.length))),
+      TLT.TemperedDesignLaw.ReflectiveTower.PatternComplete P D cands pats →
+        TLT.TemperedDesignLaw.ReflectiveTower.PatternSound P D cands pats →
+          (∀ (i j : Fin cands.length),
+              i ≠ j → ∃ x, (x, D (cands.get i) x) ∈ P ∧ D (cands.get j) x ≠ D (cands.get i) x) →
+            IsLeast
+              {n |
+                ∃ M x x_1 mach,
+                  (∀ (s : List (X' × Y')),
+                      TLT.TemperedDesignLaw.ReflectiveTower.SampleOn P s →
+                        TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior D cands mach s =
+                          TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s) ∧
+                    Fintype.card M = n}
+              (TLT.TemperedDesignLaw.ReflectiveTower.versionIndexOn P D cands)
+  TLT.TemperedDesignLaw.StoreCharacterization.revisions : ∀ (s : List (X' × Y')),
+      TLT.TemperedDesignLaw.ReflectiveTower.mindChanges D cands s ≤ cands.length
+  TLT.TemperedDesignLaw.StoreCharacterization.revisions_tight : ∀ (kill : Fin cands.length → X' × Y'),
+      (∀ (i j : Fin cands.length), D (cands.get j) (kill i).1 = (kill i).2 ↔ j ≠ i) →
+        TLT.TemperedDesignLaw.ReflectiveTower.mindChanges D cands (List.map kill (List.finRange cands.length)) =
+          cands.length
+  TLT.TemperedDesignLaw.StoreCharacterization.settles : ∀ (f : ℕ → X' × Y'),
+      ∃ N,
+        ∀ (n : ℕ),
+          N ≤ n →
+            TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f n) =
+              TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f N)
+  TLT.TemperedDesignLaw.StoreCharacterization.gold : ∀ (f : ℕ → X' × Y') (i₀ : Fin cands.length),
+      (∀ (n : ℕ), i₀ ∈ TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n)) →
+        ∃ i,
+          TLT.TemperedDesignLaw.limitAbduce D cands f = some (cands.get i) ∧
+            ∀ (n : ℕ), i ∈ TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n)
+  TLT.TemperedDesignLaw.StoreCharacterization.floor : ∀ (o : Option C),
+      {f | TLT.TemperedDesignLaw.limitAbduce D cands f = o} =
+        ⋃ N,
+          ⋂ n,
+            ⋂ (_ : N ≤ n),
+              {f | TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f n) = o}
+constructor:
+  TLT.TemperedDesignLaw.StoreCharacterization.mk.{u} {X' Y' C : Type u} [DecidableEq Y'] [DecidableEq C]
+    {D : C → X' → Y'} {cands : List C}
+    (compiled :
+      ∀ (s : List (X' × Y')),
+        TLT.TemperedDesignLaw.ReflectiveTower.autBehavior D cands
+            (TLT.TemperedDesignLaw.ReflectiveTower.killUnionCompiler cands) s =
+          TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s)
+    (pooled :
+      ∀ (s : List (X' × Y')),
+        TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior D cands
+            (TLT.TemperedDesignLaw.ReflectiveTower.killUnionPooled cands) s =
+          TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s)
+    (selection :
+      ∀ (s : List (X' × Y')) (hne : (TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands s).Nonempty),
+        TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s =
+          some (cands.get ((TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands s).min' hne)))
+    (price :
+      ∀ (P : Set (X' × Y')) (pats : List (Finset (Fin cands.length))),
+        TLT.TemperedDesignLaw.ReflectiveTower.PatternComplete P D cands pats →
+          TLT.TemperedDesignLaw.ReflectiveTower.PatternSound P D cands pats →
+            (∀ (i j : Fin cands.length),
+                i ≠ j → ∃ x, (x, D (cands.get i) x) ∈ P ∧ D (cands.get j) x ≠ D (cands.get i) x) →
+              IsLeast
+                {n |
+                  ∃ M x x_1 mach,
+                    (∀ (s : List (X' × Y')),
+                        TLT.TemperedDesignLaw.ReflectiveTower.SampleOn P s →
+                          TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior D cands mach s =
+                            TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands s) ∧
+                      Fintype.card M = n}
+                (TLT.TemperedDesignLaw.ReflectiveTower.versionIndexOn P D cands))
+    (revisions : ∀ (s : List (X' × Y')), TLT.TemperedDesignLaw.ReflectiveTower.mindChanges D cands s ≤ cands.length)
+    (revisions_tight :
+      ∀ (kill : Fin cands.length → X' × Y'),
+        (∀ (i j : Fin cands.length), D (cands.get j) (kill i).1 = (kill i).2 ↔ j ≠ i) →
+          TLT.TemperedDesignLaw.ReflectiveTower.mindChanges D cands (List.map kill (List.finRange cands.length)) =
+            cands.length)
+    (settles :
+      ∀ (f : ℕ → X' × Y'),
+        ∃ N,
+          ∀ (n : ℕ),
+            N ≤ n →
+              TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f n) =
+                TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f N))
+    (gold :
+      ∀ (f : ℕ → X' × Y') (i₀ : Fin cands.length),
+        (∀ (n : ℕ),
+            i₀ ∈ TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n)) →
+          ∃ i,
+            TLT.TemperedDesignLaw.limitAbduce D cands f = some (cands.get i) ∧
+              ∀ (n : ℕ),
+                i ∈ TLT.TemperedDesignLaw.ReflectiveTower.fitSet D cands (TLT.TemperedDesignLaw.streamPrefix f n))
+    (floor :
+      ∀ (o : Option C),
+        {f | TLT.TemperedDesignLaw.limitAbduce D cands f = o} =
+          ⋃ N,
+            ⋂ n,
+              ⋂ (_ : N ≤ n),
+                {f |
+                  TLT.TemperedDesignLaw.ReflectiveTower.abduce D cands (TLT.TemperedDesignLaw.streamPrefix f n) = o}) :
+    TLT.TemperedDesignLaw.StoreCharacterization D cands
+structure TLT.TemperedDesignLaw.ReflectiveTower.PooledCode.{u} (Y' C : Type u) (M : Type) (k : ℕ) : Type u
+number of parameters: 4
+fields:
+  TLT.TemperedDesignLaw.ReflectiveTower.PooledCode.emb : (Fin k → Y') → Y' → M
+  TLT.TemperedDesignLaw.ReflectiveTower.PooledCode.head : M → Option C
+constructor:
+  TLT.TemperedDesignLaw.ReflectiveTower.PooledCode.mk.{u} {Y' C : Type u} {M : Type} {k : ℕ}
+    (emb : (Fin k → Y') → Y' → M) (head : M → Option C) : TLT.TemperedDesignLaw.ReflectiveTower.PooledCode Y' C M k
+def TLT.TemperedDesignLaw.settlingTime.{u} : {X' Y' C : Type u} →
+  [DecidableEq Y'] → (C → X' → Y') → List C → (ℕ → X' × Y') → ℕ :=
+fun {X' Y' C} [DecidableEq Y'] D cands f => ⋯.choose

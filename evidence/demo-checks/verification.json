@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "complete_runs": 2,
+  "byte_identical_to_saved_output": true,
+  "sha256": "36a11272b97e94a80f22298cc1cb4ea442615263547f953625b8b6ca6eb45ffa",
+  "answer_instances_per_run": 2967,
+  "oracle": "Closed-form reachability: 0 <= i < j <= 32; independent of interpreter and BFS",
+  "all_five_reach_rows_match": true,
+  "false_answers": 0,
+  "scope": "Specified finite-round symbolic program only; no LLM or Lean theorem verification"
+}

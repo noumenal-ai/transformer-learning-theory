@@ -1,0 +1,116 @@
+{
+  "stage": "build",
+  "commands": [
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+LaunchSupport"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.MuxHierarchy"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.MuxDepthLadder"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.MuxDepthLadderGeneral"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.MuxWidth"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.MuxDepthSeparationDim"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.QuadraticExpressivity"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.QuadraticWidth"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.QuadraticDepth"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.QuadDepthSeparation"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.QuadDepthSeparation3"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+TLT_Proofs.TemperedDesignLaw.PolyDepthSeparation"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+        "build",
+        "+Audit"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "status": "PASS",
+  "elapsed_seconds": 112.4,
+  "wall_limit_seconds": 600,
+  "timed_out": false,
+  "compiler_threads": 2,
+  "paid_compute_used": false,
+  "log_sha256": "fba87438d6842c14d2f5dc5144161cdbac19394fe02fbe71072724e78c5a7368"
+}

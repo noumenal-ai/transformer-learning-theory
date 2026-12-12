@@ -1,0 +1,18 @@
+{
+  "checked_date": "2026-12-12",
+  "authenticated_user": "ayushmi",
+  "organization": "noumenal-ai",
+  "membership": {
+    "state": "active",
+    "role": "admin"
+  },
+  "source_repository_permissions": {
+    "pull": true,
+    "push": false,
+    "admin": false
+  },
+  "same_name_destination_http_status": 404,
+  "org_listing_same_name_destination_found": false,
+  "org_listing_org_pages_repository_found": false,
+  "remote_mutations": []
+}

@@ -1,0 +1,4 @@
+✔ [1978/1980] Built Mathlib.Data.List.GetD (769ms)
+✔ [1979/1980] Built Mathlib.Data.Nat.Bitwise (2.9s)
+✔ [1980/1980] Built NN.Floats.IEEEExec.MkBitsToDyadic (2.7s)
+Build completed successfully (1980 jobs).

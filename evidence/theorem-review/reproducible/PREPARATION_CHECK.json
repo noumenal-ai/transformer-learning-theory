@@ -1,0 +1,42 @@
+{
+  "constant_width_payload_extension": {
+    "current_helper_help_exit_code": 0,
+    "numerical_experiment_rerun": false,
+    "original_build_rerun": false,
+    "preparation_rerun": false,
+    "proof": "proofs/lean431/ConstantWidthLookup.lean",
+    "proof_order": [
+      "GaussianMargin",
+      "HeadDepthMarginBridge",
+      "ConstantWidthLookup",
+      "MixedExchange"
+    ],
+    "required_payload_files": 10,
+    "source_sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1"
+  },
+  "dependency_download_executed": false,
+  "existing_work_rejected": true,
+  "help_commands_passed": 2,
+  "helper_sha256": "c1b0c8418ed3499dc828705285d401be21997fec5f174e147813687d87933c9b",
+  "lean_build_executed": false,
+  "numerical_experiment_executed": false,
+  "plan_sha256": "2b9171cdcce49f67d6725e28f418ece326166057dcf0320d7cfb72fdea400a31",
+  "preparation": {
+    "lean429": {
+      "config_files_rehashed": 3,
+      "selected_module_order_length": 12,
+      "source_files_independently_rehashed": 12
+    },
+    "lean431": {
+      "config_files_rehashed": 3,
+      "selected_module_order_length": 222,
+      "source_files_independently_rehashed": 233
+    }
+  },
+  "preparation_checked_helper_sha256": "eb35413ea2ec064efda5f47dcf7cc3c71f6bcafcd5a70b4904fa59287a364bcd",
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "scope": "Preparation, source/config rehashes and failure guards were checked on the preparation_checked_helper_sha256 revision. The current helper adds ConstantWidthLookup to the separate proof order and ten-file payload requirement; only --help was rerun after that change. No Lean build or numerical experiment was repeated.",
+  "status": "PASS",
+  "toolchain_download_executed": false,
+  "wrong_archive_rejected_before_extraction": true
+}

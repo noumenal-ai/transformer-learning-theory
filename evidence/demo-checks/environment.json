@@ -1,0 +1,20 @@
+{
+  "common_lisp_runtime": "sbcl not found on PATH; original Lisp runtime not executed",
+  "compute": "local CPU only; no external Python packages or model APIs",
+  "date": "2026-12-12",
+  "pdf_sha256": "7abf2614e3da61a95c59e5c9e29dc39ed4ee498a1e7ea1d7e76c372591b2dd98",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "port_sha256": "a8aa8c6f94b429edad158f0369e23cd1496db377a051092be9277e07f91c8b8b",
+  "python": "3.14.6",
+  "result_sha256": "36a11272b97e94a80f22298cc1cb4ea442615263547f953625b8b6ca6eb45ffa",
+  "source_pages_text_inspected": [
+    3,
+    4,
+    7,
+    8
+  ],
+  "source_pages_visually_inspected": [
+    7,
+    8
+  ]
+}

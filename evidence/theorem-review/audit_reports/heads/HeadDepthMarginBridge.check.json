@@ -1,0 +1,17 @@
+{
+  "module": "HeadDepthMarginBridge",
+  "source_sha256": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/toolchain/lean-4.31.0-linux/bin/lean",
+    "-DwarningAsError=true",
+    "--root=/workspace/scratch/72b46a5b00a8/theorem_source_review/heads",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/HeadDepthMarginBridge.olean",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/HeadDepthMarginBridge.lean"
+  ],
+  "working_directory": "/workspace/scratch/72b46a5b00a8/theorem_source_review/build431",
+  "exit_code": 0,
+  "elapsed_seconds": 4.35,
+  "lean_version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "dependency_source": "Existing parent's build431; no updates or dependency compilation performed"
+}

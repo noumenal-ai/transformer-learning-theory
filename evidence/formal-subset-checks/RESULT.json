@@ -1,0 +1,67 @@
+{
+  "status": "PASS: rechecked extracted dependency subset",
+  "source_commit": "a8f9406f50220faa43eb70f73d4c3be00c098bec",
+  "lean_toolchain": "leanprover/lean4:v4.29.0",
+  "mathlib_commit": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+  "whole_original_import_graph_rebuilt": false,
+  "private_TorchLean_used_or_substituted": false,
+  "selected_declarations": {
+    "TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyDepthGrade_succ_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyRoute_alternations_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRoute_alternations_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "all_selected_axioms_standard_only": true,
+  "declaration_or_proof_body_changes": 0,
+  "extraction": {
+    "whole_identical_modules": 9,
+    "imports_only_modified_modules": 1,
+    "exact_support_blocks": 2,
+    "source_map": "../../formal-subset/SOURCE_MAP.json",
+    "terminal_whitespace_only_modified_modules": 1,
+    "terminal_normalization": "MuxDepthLadder.lean: remove one surplus newline after final namespace; all declaration/definition/proof bytes unchanged"
+  },
+  "final_build_elapsed_seconds": 15.86,
+  "report_elapsed_seconds": 2.57,
+  "wall_limit_per_stage_seconds": 600,
+  "compiler_threads": 2,
+  "selected_module_scheduling": "sequential",
+  "compute": "local CPU; no paid resources or model APIs",
+  "initial_resolved_failures": [
+    "ProofWidgets release assets were omitted on first cache attempt; fetched exact standard release assets",
+    "Original noncomputable section context was omitted from support wrapper; restored without changing declaration bodies",
+    "Staged whitespace check flagged a surplus EOF blank line in original MuxDepthLadder copy; generator now normalizes only that terminal newline and explicitly records the difference"
+  ],
+  "verification_logs": {
+    "build": "build.log",
+    "signatures_and_axioms": "report.log",
+    "source_identity": "source-identity.json"
+  },
+  "public_wording": "For every d >= 1 and depth L, the specified one-dimensional (d+1)-branch routing family has a strict depth hierarchy, witnessed by an explicit tent route. The dependency subset was rechecked in Lean; this does not certify a pretrained transformer or the full original project."
+}

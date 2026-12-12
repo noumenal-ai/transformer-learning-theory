@@ -1,0 +1,92 @@
+{
+  "review_date": "2026-12-12",
+  "timezone": "Asia/Calcutta",
+  "status": "PASS",
+  "environment": "separate Linux x86_64 workspace",
+  "lean_version": "4.29.0",
+  "lean_commit": "98dc76e3c0a9b856c9b98726b713fb04fab16740",
+  "mathlib_revision": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+  "all_nine_dependency_revisions_match": true,
+  "fresh_build_source_files_unchanged": {
+    "LaunchSupport.lean": true,
+    "Audit.lean": true,
+    "lakefile.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/PolyDepthSeparation.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/QuadraticWidth.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/MuxHierarchy.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/QuadDepthSeparation.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/QuadraticDepth.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthLadderGeneral.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthSeparationDim.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/MuxWidth.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/QuadDepthSeparation3.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/MuxDepthLadder.lean": true,
+    "TLT_Proofs/TemperedDesignLaw/QuadraticExpressivity.lean": true
+  },
+  "axioms": {
+    "TLT.TemperedDesignLaw.polyDepthGrade_ssubset_succ": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyDepthGrade_succ_subset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRouteFn_mem_grade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRouteFn_not_mem_grade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyRoute_alternations_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "TLT.TemperedDesignLaw.polyTentRoute_alternations_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "printed_statements_and_definitions_match_supplied_report": true,
+  "stages": {
+    "update": {
+      "status": "PASS",
+      "elapsed_seconds": 174.07,
+      "compiler_threads": 2,
+      "timed_out": false,
+      "log_sha256": "b547af66f793cae77a6d3c99e56aa4e6b04e9abf48c350cc97222b5323a72190"
+    },
+    "cache": {
+      "status": "PASS",
+      "elapsed_seconds": 101.32,
+      "compiler_threads": 2,
+      "timed_out": false,
+      "log_sha256": "ca97a07e0ed31788d06e8e5dbe0a492098dd4d0981d21d0582a3177f7ddb6f59"
+    },
+    "build": {
+      "status": "PASS",
+      "elapsed_seconds": 112.4,
+      "compiler_threads": 2,
+      "timed_out": false,
+      "log_sha256": "fba87438d6842c14d2f5dc5144161cdbac19394fe02fbe71072724e78c5a7368"
+    },
+    "report": {
+      "status": "PASS",
+      "elapsed_seconds": 5.44,
+      "compiler_threads": 2,
+      "timed_out": false,
+      "log_sha256": "16ff9cdff4dd5ef268e036e99d7817adaeb82c172271711cce787a58bb4e283b"
+    }
+  },
+  "scope": "Fresh rebuild and report for the extracted dependency subset, not the full TorchLean-dependent library",
+  "new_custom_axioms_or_sorryAx_in_selected_reports": false,
+  "paid_compute_used": false
+}

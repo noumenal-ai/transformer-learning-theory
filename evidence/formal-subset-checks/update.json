@@ -1,0 +1,22 @@
+{
+  "stage": "update",
+  "command": [
+    "mise",
+    "exec",
+    "ubi:leanprover/elan",
+    "--",
+    "elan",
+    "run",
+    "leanprover/lean4:v4.29.0",
+    "lake",
+    "update"
+  ],
+  "directory": "launch/formal-subset",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_limit_seconds": 600,
+  "elapsed_seconds": 35.28,
+  "lean_num_threads": 2,
+  "paid_compute_used": false,
+  "status": "PASS"
+}

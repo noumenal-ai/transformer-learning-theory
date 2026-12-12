@@ -1,0 +1,21 @@
+{
+  "archival_script_sha256": "e68ae5fadece372e0d8a534f3befe77914ce15f435b040057f7fc6747509b5b0",
+  "archival_script_unchanged": true,
+  "changes": [
+    "Add argparse and explicit source/script/results/output path arguments.",
+    "Remove hardcoded workspace ROOT/OUT and reviewed_dir path variables.",
+    "Bind hashing and result-reading paths to the supplied arguments.",
+    "Create requested output parent directory."
+  ],
+  "numerical_changes": [],
+  "numerical_main_block_byte_identical": true,
+  "numerical_main_block_lines": 65,
+  "numerical_main_block_sha256": "95f2fe2bda4d6675d9de615f3e570af6d36635cfb843fd05c6ed88f75bec4cf1",
+  "portable_script_sha256": "fce21692f177fef102e8d7f5d1a37b4eadcde012771dbd81e11658974f6060ee",
+  "unchanged_function_asts": [
+    "round32",
+    "rational",
+    "encoded",
+    "digest"
+  ]
+}
