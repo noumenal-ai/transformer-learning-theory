@@ -1,0 +1,28 @@
+TorchLean.Floats.IEEE754.IEEE32Exec.expField_ofBits_mkBits_of_lt (sign : Bool) (exp frac : ℕ) (hexp : exp < 256) :
+  (TorchLean.Floats.IEEE754.IEEE32Exec.ofBits (TorchLean.Floats.IEEE754.IEEE32Exec.mkBits sign exp frac)).expField =
+    UInt32.ofNat exp
+'TorchLean.Floats.IEEE754.IEEE32Exec.expField_ofBits_mkBits_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TorchLean.Floats.IEEE754.IEEE32Exec.isFinite_ofBits_mkBits_of_lt (sign : Bool) (exp frac : ℕ) (hexp : exp < 255) :
+  (TorchLean.Floats.IEEE754.IEEE32Exec.ofBits (TorchLean.Floats.IEEE754.IEEE32Exec.mkBits sign exp frac)).isFinite =
+    true
+'TorchLean.Floats.IEEE754.IEEE32Exec.isFinite_ofBits_mkBits_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TorchLean.Floats.IEEE754.IEEE32Exec.isFinite_roundDyadicToIEEE32_of_le (d : TorchLean.Floats.IEEE754.IEEE32Exec.Dyadic)
+  (hmant : d.mant ≠ 0) (hk : Int.ofNat d.mant.log2 + d.exp ≤ 126) :
+  (TorchLean.Floats.IEEE754.IEEE32Exec.roundDyadicToIEEE32 d).isFinite = true
+'TorchLean.Floats.IEEE754.IEEE32Exec.isFinite_roundDyadicToIEEE32_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+TorchLean.Staged.SoftmaxCoord.softmaxVecSpec_eq_fp32 {n' : ℕ}
+  (t : Spec.Tensor TorchLean.Floats.IEEE754.IEEE32Exec (Spec.Shape.dim (n' + 1) Spec.Shape.scalar)) :
+  Activation.softmaxVecSpec t = TorchLean.Staged.SoftmaxCoord.softmaxVecFp32 t
+'TorchLean.Staged.SoftmaxCoord.softmaxVecSpec_eq_fp32' depends on axioms: [propext, Classical.choice, Quot.sound]
+TorchLean.Staged.SoftmaxCoord.vecGet_softmaxVecSpec_ie {n' : ℕ}
+  (t : Spec.Tensor TorchLean.Floats.IEEE754.IEEE32Exec (Spec.Shape.dim (n' + 1) Spec.Shape.scalar)) (i : Fin (n' + 1)) :
+  (Activation.softmaxVecSpec t).vecGet i =
+    MathFunctions.exp (TorchLean.Staged.SoftmaxCoord.softmaxShiftedIE t i) /
+      TorchLean.Staged.SoftmaxCoord.softmaxDenomIE t
+'TorchLean.Staged.SoftmaxCoord.vecGet_softmaxVecSpec_ie' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1096,7 +1096,129 @@ footer p {
   padding: 0 0 25px;
   color: var(--muted);
 }
+.head-tradeoff {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 30px;
+  align-items: center;
+  padding: 34px;
+  border: 1px solid var(--line);
+  background: var(--wash);
+}
+.head-tradeoff span {
+  font: 11px/1.6 var(--mono);
+  color: var(--muted);
+}
+.head-tradeoff strong {
+  display: block;
+  font: 42px/1.5 Georgia, serif;
+  color: var(--blue);
+}
+.head-tradeoff p, .model-contract, .resource-contract, .result-cards p, .related-results p {
+  font-size: 15px;
+  color: var(--muted);
+}
+.tradeoff-arrow {
+  color: var(--blue);
+  font-size: 32px;
+}
+.model-contract {
+  margin-top: 22px;
+}
+.result-cards, .related-results {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 32px;
+}
+.result-cards article {
+  border-top: 3px solid var(--blue);
+  padding: 25px;
+  background: var(--wash);
+}
+.result-cards h3 {
+  font-size: 34px;
+  line-height: 1.3;
+  font-weight: 500;
+  margin: 20px 0;
+}
+.result-cards em {
+  color: var(--blue);
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.result-cards a {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 13px;
+}
+.resource-contract, .archive-notice {
+  padding: 22px 25px;
+  border-left: 3px solid #9b681e;
+  background: #faf7f0;
+  margin-top: 28px;
+}
+.resource-contract p {
+  margin-top: 8px;
+}
+.numerical-section {
+  padding: 64px 0;
+  background: var(--wash);
+}
+.precision-figure {
+  margin: 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+  background: white;
+}
+.precision-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 900px;
+  margin: auto;
+}
+.precision-figure figcaption {
+  margin-top: 15px;
+}
+.related-results {
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+.related-results h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+.archive-notice {
+  font-size: 14px;
+}
 @media(max-width: 740px) {
+  .head-tradeoff {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 22px;
+  }
+  .head-tradeoff strong {
+    font-size: 34px;
+  }
+  .tradeoff-arrow {
+    transform: rotate(90deg);
+    width: 30px;
+    margin: 4px 0;
+  }
+  .result-cards, .related-results {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .result-cards article, .resource-contract, .archive-notice {
+    padding: 20px;
+  }
+  .numerical-section {
+    padding: 42px 0;
+  }
+  .precision-figure {
+    padding: 12px;
+  }
   nav a:first-child {
     display: inline;
   }

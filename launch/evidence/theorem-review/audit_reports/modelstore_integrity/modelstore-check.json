@@ -1,0 +1,20 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 3.575,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j2",
+    "-DwarningAsError=true",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/modelstore_integrity/AuditModelStore.lean"
+  ],
+  "working_directory": "/workspace/scratch/72b46a5b00a8/theorem_source_review/build431",
+  "source_sha256": "1eef93653732f7929a3359222d71def09acf88c42ec97c2682afdae6c1d50448",
+  "source_sha256_after": "1eef93653732f7929a3359222d71def09acf88c42ec97c2682afdae6c1d50448",
+  "source_unchanged_during_check": true,
+  "log_sha256": "2f1c3cd9878e3828fe4d53bf9f292cbc8109dee66f627705782075d1f1699d6f",
+  "source_revision": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+  "lean_version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "scope": "Selected original ModelStore signatures, defining contracts and axiom dependencies; no original source/dependency compilation in this audit call."
+}

@@ -1,0 +1,1358 @@
+{
+  "status": "PASS",
+  "targets": [
+    "NeuralArtifacts.GeneralWidth",
+    "NeuralArtifacts.Policy",
+    "HeadDepth.DepthAxis",
+    "ExchangeWitness.Arithmetic",
+    "ExchangeWitness.Capacity",
+    "ExchangeWitness.Chains",
+    "ExchangeWitness.Clamped",
+    "ExchangeWitness.LinearAttention",
+    "ExchangeWitness.MaxPooling",
+    "ExchangeWitness.Position",
+    "ExchangeWitness.Volume",
+    "ExchangeWitness.Wraparound",
+    "TLT_Proofs.ModelStore.Machine.Characterization"
+  ],
+  "required_modules": [
+    "NeuralArtifacts.Prelude",
+    "NeuralArtifacts.Inference",
+    "NeuralArtifacts.FiniteOrder",
+    "NeuralArtifacts.FiniteMonoid",
+    "NeuralArtifacts.Pooling",
+    "NeuralArtifacts.CutExchange",
+    "NeuralArtifacts.CoupledWidth",
+    "NeuralArtifacts.GeneralWidth",
+    "NeuralArtifacts.MindChange",
+    "NeuralArtifacts.Policy",
+    "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+    "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+    "HeadDepth.Model",
+    "HeadDepth.Grammar",
+    "HeadDepth.LinearFractional",
+    "HeadDepth.ThresholdDegree",
+    "HeadDepth.Symmetric",
+    "HeadDepth.DepthAxis",
+    "ExchangeWitness.Arithmetic",
+    "ExchangeWitness.LinearAttention",
+    "ExchangeWitness.Chains",
+    "ExchangeWitness.Capacity",
+    "ExchangeWitness.Clamped",
+    "ExchangeWitness.MaxPooling",
+    "ExchangeWitness.Position",
+    "ExchangeWitness.Wraparound",
+    "ExchangeWitness.Volume",
+    "FLT_Proofs.Basic",
+    "FLT_Proofs.Complexity.VCDimension",
+    "FLT_Proofs.Data",
+    "FLT_Proofs.Computation",
+    "FLT_Proofs.Learner.Core",
+    "FLT_Proofs.Learner.Active",
+    "FLT_Proofs.Criterion.Online",
+    "FLT_Proofs.Criterion.PAC",
+    "FLT_Proofs.Complexity.Structures",
+    "FLT_Proofs.Complexity.Generalization",
+    "FLT_Proofs.Complexity.Rademacher",
+    "ZPM.Probability.Exchangeability.DoubleSample",
+    "ZPM.Probability.Exchangeability.ValidSplit",
+    "ZPM.Probability.Exchangeability.SplitMeasure",
+    "ZPM.Probability.Exchangeability.Basic",
+    "FLT_Proofs.Complexity.Symmetrization",
+    "FLT_Proofs.Complexity.Measurability",
+    "ZPM.MeasureTheory.ChoquetCapacity.Def",
+    "ZPM.MeasureTheory.ChoquetCapacity.CylinderMachinery",
+    "ZPM.MeasureTheory.ChoquetCapacity.Capacitability",
+    "ZPM.MeasureTheory.ChoquetCapacity.AnalyticCompactCap",
+    "ZPM.MeasureTheory.AnalyticMeasurability.NullMeasurable",
+    "FLT_Proofs.PureMath.AnalyticMeasurability",
+    "FLT_Proofs.Complexity.BorelAnalyticBridge",
+    "FLT_Proofs.Complexity.Interpolation",
+    "FLT_Proofs.Complexity.Amalgamation",
+    "FLT_Proofs.Theorem.BorelAnalyticSeparation",
+    "TLT_Proofs.Routing.MeasurableScoreRouting",
+    "TLT_Proofs.TemperedDesignLaw.Conjectures",
+    "TLT_Proofs.TemperedDesignLaw.MixtureLipschitz",
+    "TLT_Proofs.TemperedDesignLaw.MixtureOutput",
+    "TLT_Proofs.TemperedDesignLaw.SymbolChannel",
+    "TLT_Proofs.TemperedDesignLaw.LeakageLaw",
+    "TLT_Proofs.TemperedDesignLaw.HardeningEnvelope",
+    "TLT_Proofs.TemperedDesignLaw.TwoLedger",
+    "TLT_Proofs.TemperedDesignLaw.TwoCertificateCrossover",
+    "NN.Spec.Core.Context",
+    "NN.Floats.IEEEExec.Exec32.Core",
+    "NN.Floats.IEEEExec.Exec32.Dyadic",
+    "NN.Floats.IEEEExec.Exec32.Arithmetic",
+    "NN.Floats.IEEEExec.Exec32.Directed",
+    "NN.Floats.IEEEExec.Exec32.Compare",
+    "NN.Floats.IEEEExec.Exec32.Transcendentals",
+    "NN.Floats.IEEEExec.Exec32.Instances",
+    "NN.Floats.IEEEExec.Exec32",
+    "NN.Floats.IEEEExec.NatLemmas",
+    "TLT_Proofs.Bridge.Fp32.ExpPolynomialError",
+    "NN.Floats.NeuralFloat.Metadata",
+    "NN.Floats.NeuralFloat.Core",
+    "NN.Floats.IEEEExec.RatScaling",
+    "NN.Floats.NeuralFloat.Formats",
+    "NN.Floats.NeuralFloat.Rounding",
+    "NN.Floats.NeuralFloat.NF",
+    "NN.Floats.FP32.Core",
+    "NN.Floats.FP32.Notation",
+    "NN.Floats.FP32.Error",
+    "NN.Proofs.RuntimeApprox.Core.Tolerance",
+    "NN.Floats.FP32.RuntimeApprox",
+    "NN.Floats.FP32",
+    "NN.Floats.IEEEExec.MkBitsToDyadic",
+    "NN.Floats.IEEEExec.RealSemantics",
+    "NN.Floats.IEEEExec.Negation",
+    "NN.Floats.IEEEExec.RoundShiftRightEven",
+    "NN.Floats.IEEEExec.BridgeFP32.Core",
+    "NN.Floats.IEEEExec.BridgeFP32.DyadicRounding",
+    "NN.Floats.IEEEExec.BridgeFP32.NearestEven",
+    "NN.Floats.IEEEExec.BridgeFP32.RatBounds",
+    "NN.Floats.IEEEExec.BridgeFP32.RoundDyadic",
+    "NN.Floats.IEEEExec.BridgeFP32.RoundRat",
+    "NN.Floats.IEEEExec.BridgeFP32.Ops",
+    "NN.Floats.IEEEExec.BridgeFP32.Compare",
+    "NN.Floats.IEEEExec.BridgeFP32",
+    "NN.Floats.IEEEExec.SpecialRules",
+    "NN.Floats.IEEEExec.BridgeFP32Total",
+    "NN.Floats.IEEEExec.BridgeERealTotal",
+    "NN.Floats.IEEEExec.ERealSemantics",
+    "NN.Floats.IEEEExec.MkBitsToReal",
+    "NN.Floats.IEEEExec.DirectedRoundingSoundness.Positive",
+    "NN.Floats.IEEEExec.DirectedRoundingSoundness.SignedOps",
+    "NN.Floats.IEEEExec.DirectedRoundingSoundness",
+    "NN.Floats.IEEEExec.ErrorBounds",
+    "TLT_Proofs.Bridge.Fp32.ExpExecutedValue",
+    "TLT_Proofs.Bridge.Fp32.RelativeUlpAndSummation",
+    "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherProcess",
+    "SLT.MeasureInfrastructure",
+    "SLT.SubGaussian",
+    "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherIsSubGaussian",
+    "TLT_Proofs.Capacity.Chaining.RademacherSymmetrization",
+    "TLT_Proofs.Capacity.Discretization.DenseBaseChangeCapacity",
+    "TLT_Proofs.Capacity.Discretization.DyadicNumericalBase",
+    "TLT_Proofs.Capacity.Discretization.Float32IsDyadic",
+    "NN.Spec.Floats.RoundFinitenessStaged",
+    "TLT_Proofs.Bridge.Fp32.ExpConeError",
+    "TLT_Proofs.TemperedDesignLaw.TemperedFloatCone",
+    "TLT_Proofs.TemperedDesignLaw.TemperedDesignLawRoot_v2_3_nonvacuous",
+    "TLT_Proofs.TemperedDesignLaw.Stability",
+    "TLT_Proofs.Tame.FiniteCellRouter",
+    "TLT_Proofs.Tame.SigmaCompactParam",
+    "TLT_Proofs.Tame.SingletonBadEventBorel",
+    "NN.Spec.Core.Shape",
+    "NN.Spec.Core.Tensor.Core",
+    "NN.Spec.Core.Tensor.Constructors",
+    "NN.Spec.Core.Tensor.Linalg",
+    "NN.Spec.Core.Tensor.Vec",
+    "NN.Spec.Core.Tensor.API",
+    "NN.Spec.Core.Tensor",
+    "NN.Spec.Core.TensorOps",
+    "NN.Proofs.Utils.List",
+    "NN.Proofs.Tensor.Algebra",
+    "NN.Spec.Core.TensorReductionShape.ShapeChange",
+    "NN.Spec.Core.TensorReductionShape.Broadcasting",
+    "NN.Spec.Core.TensorReductionShape.Reductions",
+    "NN.Spec.Core.TensorReductionShape.LinearAlgebra",
+    "NN.Spec.Core.TensorReductionShape.ConcatSlice",
+    "NN.Spec.Core.TensorReductionShape",
+    "NN.Proofs.Tensor.Basic.Core",
+    "NN.Proofs.Tensor.Basic.Folds",
+    "NN.Proofs.Tensor.Basic.LinearAlgebra",
+    "NN.Proofs.Tensor.Basic.BoundsNorms",
+    "NN.Proofs.Tensor.Basic.Algebra",
+    "NN.Proofs.Tensor.Basic",
+    "TLT_Proofs.Bridge.Spec.ScaledDotProductScoreRouter",
+    "TLT_Proofs.TemperedDesignLaw.LiteralAttentionTempered",
+    "TLT_Proofs.TemperedDesignLaw.MixtureLayer",
+    "TLT_Proofs.Bridge.Lipschitz.ParameterPerturbationEnvelope",
+    "TLT_Proofs.TemperedDesignLaw.MixtureParamLayer",
+    "SLT.CoveringNumber",
+    "TLT_Proofs.Capacity.Chaining.MetricEntropy",
+    "TLT_Proofs.Capacity.Chaining.DudleyEntropyIntegralFiniteness",
+    "SLT.Chaining",
+    "SLT.MetricEntropy",
+    "SLT.SeparableSpaceSup",
+    "SLT.Dudley",
+    "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherDudleyBound",
+    "TLT_Proofs.Capacity.Chaining.RademacherDudleyBound",
+    "TLT_Proofs.Capacity.Discretization.SymmetrizationBaseInvariantBound",
+    "TLT_Proofs.Capacity.Chaining.LipschitzCoveringDischarge",
+    "TLT_Proofs.TemperedDesignLaw.MixtureCapacityDudley",
+    "TLT_Proofs.Strictness.AttentionNonBorelWitness",
+    "TLT_Proofs.Boundary.BaseUpMoECascade",
+    "TLT_Proofs.Boundary.CascadeBorelDichotomy",
+    "TLT_Proofs.Boundary.CascadeNullMeasurable",
+    "TLT_Proofs.TemperedDesignLaw.RootContractInhabitation",
+    "TLT_Proofs.TemperedDesignLaw.DecisionCascade",
+    "TLT_Proofs.TemperedDesignLaw.ExpressivityLattice",
+    "TLT_Proofs.TemperedDesignLaw.SymbolCapacity",
+    "FLT_Proofs.Complexity.IndependentVC.Finiteness",
+    "FLT_Proofs.Complexity.IndependentVC.Relabel",
+    "FLT_Proofs.Complexity.IndependentVC.BooleanComb",
+    "FLT_Proofs.Complexity.IndependentVC.Growth",
+    "FLT_Proofs.Complexity.IndependentVC.GrowthMul",
+    "FLT_Proofs.Complexity.IndependentVC.ShatterCount",
+    "FLT_Proofs.Complexity.IndependentVC.VCFinite",
+    "FLT_Proofs.Complexity.IndependentVC.Dudley",
+    "FLT_Proofs.Complexity.IndependentVC.Monotone",
+    "FLT_Proofs.Complexity.IndependentVC.Pseudodimension",
+    "TLT_Proofs.Routing.SymbolOpcountCapacity",
+    "TLT_Proofs.TemperedDesignLaw.HardCertDischarge",
+    "FLT_Proofs.Complexity.IndependentVC.FiniteSauerShelah",
+    "FLT_Proofs.Complexity.IndependentVC.GrowthSauerShelah",
+    "FLT_Proofs.Complexity.Littlestone",
+    "FLT_Proofs.Complexity.Ordinal",
+    "TLT_Proofs.TemperedDesignLaw.ArrangementVC",
+    "TLT_Proofs.TemperedDesignLaw.SymbolRouteGenGap",
+    "TLT_Proofs.TemperedDesignLaw.SmoothCertDischarge",
+    "TLT_Proofs.TemperedDesignLaw.RouteFactoredLoss",
+    "TLT_Proofs.TemperedDesignLaw.RiskDecomposition",
+    "TLT_Proofs.TemperedDesignLaw.GapIdentification",
+    "TLT_Proofs.TemperedDesignLaw.CertificateAssembly",
+    "TLT_Proofs.TemperedDesignLaw.CertificateReal",
+    "TLT_Proofs.TemperedDesignLaw.MuxHierarchy",
+    "TLT_Proofs.ModelStore.Witness.Forest",
+    "TLT_Proofs.TemperedDesignLaw.CascadePolyFunctor",
+    "TLT_Proofs.ModelStore.Witness.Generator",
+    "TLT_Proofs.ModelStore.Witness.Closure",
+    "TLT_Proofs.ModelStore.Machine.GateGap",
+    "TLT_Proofs.ModelStore.Machine.Ladder",
+    "TLT_Proofs.ModelStore.Machine.Compiler",
+    "FLT_Proofs.Criterion.Gold",
+    "TLT_Proofs.ModelStore.Machine.GateGapSatellites",
+    "Cslib.Foundations.Lint.Basic",
+    "Cslib.Init",
+    "Cslib.MachineLearning.PACLearning.Defs",
+    "Cslib.MachineLearning.PACLearning.VersionSpace",
+    "Cslib.MachineLearning.PACLearning.VersionSpaceLattice",
+    "TLT_Proofs.ModelStore.Machine.VersionSpace",
+    "TLT_Proofs.ModelStore.Machine.CompilerOpt",
+    "TLT_Proofs.ModelStore.Machine.Faithfulness",
+    "TLT_Proofs.ModelStore.Machine.WidthLaw",
+    "TLT_Proofs.ModelStore.Machine.WidthLawSatellites",
+    "TLT_Proofs.ModelStore.Machine.ModelSelectionLaw",
+    "TLT_Proofs.ModelStore.Machine.GibbsChart",
+    "TLT_Proofs.ModelStore.Machine.GoldSettling",
+    "TLT_Proofs.ModelStore.Machine.Omega",
+    "TLT_Proofs.ModelStore.Machine.Characterization"
+  ],
+  "records": [
+    {
+      "module": "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+      "exit_code": 0,
+      "elapsed_seconds": 7.66
+    },
+    {
+      "module": "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+      "exit_code": 0,
+      "elapsed_seconds": 5.601
+    },
+    {
+      "module": "HeadDepth.Model",
+      "exit_code": 0,
+      "elapsed_seconds": 5.796
+    },
+    {
+      "module": "HeadDepth.Grammar",
+      "exit_code": 0,
+      "elapsed_seconds": 5.958
+    },
+    {
+      "module": "HeadDepth.LinearFractional",
+      "exit_code": 0,
+      "elapsed_seconds": 10.008
+    },
+    {
+      "module": "HeadDepth.ThresholdDegree",
+      "exit_code": 0,
+      "elapsed_seconds": 10.238
+    },
+    {
+      "module": "HeadDepth.Symmetric",
+      "exit_code": 0,
+      "elapsed_seconds": 14.877
+    },
+    {
+      "module": "HeadDepth.DepthAxis",
+      "exit_code": 0,
+      "elapsed_seconds": 15.23
+    },
+    {
+      "module": "FLT_Proofs.Basic",
+      "exit_code": 0,
+      "elapsed_seconds": 8.454
+    },
+    {
+      "module": "FLT_Proofs.Complexity.VCDimension",
+      "exit_code": 0,
+      "elapsed_seconds": 5.695
+    },
+    {
+      "module": "FLT_Proofs.Data",
+      "exit_code": 0,
+      "elapsed_seconds": 4.643
+    },
+    {
+      "module": "FLT_Proofs.Computation",
+      "exit_code": 0,
+      "elapsed_seconds": 3.83
+    },
+    {
+      "module": "FLT_Proofs.Learner.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 3.691
+    },
+    {
+      "module": "NeuralArtifacts.Prelude",
+      "exit_code": 0,
+      "elapsed_seconds": 104.311
+    },
+    {
+      "module": "FLT_Proofs.Learner.Active",
+      "exit_code": 0,
+      "elapsed_seconds": 3.441
+    },
+    {
+      "module": "NeuralArtifacts.FiniteOrder",
+      "exit_code": 0,
+      "elapsed_seconds": 79.537
+    },
+    {
+      "module": "NeuralArtifacts.Inference",
+      "exit_code": 0,
+      "elapsed_seconds": 80.361
+    },
+    {
+      "module": "NeuralArtifacts.FiniteMonoid",
+      "exit_code": 0,
+      "elapsed_seconds": 76.866
+    },
+    {
+      "module": "NeuralArtifacts.MindChange",
+      "exit_code": 0,
+      "elapsed_seconds": 76.918
+    },
+    {
+      "module": "NeuralArtifacts.Pooling",
+      "exit_code": 0,
+      "elapsed_seconds": 71.059
+    },
+    {
+      "module": "ExchangeWitness.Chains",
+      "exit_code": 0,
+      "elapsed_seconds": 71.007
+    },
+    {
+      "module": "ExchangeWitness.Arithmetic",
+      "exit_code": 0,
+      "elapsed_seconds": 75.86
+    },
+    {
+      "module": "NeuralArtifacts.CutExchange",
+      "exit_code": 0,
+      "elapsed_seconds": 78.483
+    },
+    {
+      "module": "ExchangeWitness.LinearAttention",
+      "exit_code": 0,
+      "elapsed_seconds": 76.273
+    },
+    {
+      "module": "NeuralArtifacts.CoupledWidth",
+      "exit_code": 0,
+      "elapsed_seconds": 74.748
+    },
+    {
+      "module": "FLT_Proofs.Criterion.Online",
+      "exit_code": 0,
+      "elapsed_seconds": 8.805
+    },
+    {
+      "module": "NeuralArtifacts.Policy",
+      "exit_code": 0,
+      "elapsed_seconds": 65.235
+    },
+    {
+      "module": "NeuralArtifacts.GeneralWidth",
+      "exit_code": 0,
+      "elapsed_seconds": 73.13
+    },
+    {
+      "module": "ExchangeWitness.Capacity",
+      "exit_code": 0,
+      "elapsed_seconds": 209.839
+    },
+    {
+      "module": "ExchangeWitness.Position",
+      "exit_code": 0,
+      "elapsed_seconds": 210.045
+    },
+    {
+      "module": "ExchangeWitness.MaxPooling",
+      "exit_code": 0,
+      "elapsed_seconds": 154.689
+    },
+    {
+      "module": "ExchangeWitness.Clamped",
+      "exit_code": 0,
+      "elapsed_seconds": 156.289
+    },
+    {
+      "module": "FLT_Proofs.Criterion.PAC",
+      "exit_code": 0,
+      "elapsed_seconds": 14.508
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Structures",
+      "exit_code": 0,
+      "elapsed_seconds": 43.981
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Generalization",
+      "exit_code": 0,
+      "elapsed_seconds": 76.767
+    },
+    {
+      "module": "ExchangeWitness.Wraparound",
+      "exit_code": 0,
+      "elapsed_seconds": 172.784
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Rademacher",
+      "exit_code": 0,
+      "elapsed_seconds": 74.676
+    },
+    {
+      "module": "ZPM.Probability.Exchangeability.DoubleSample",
+      "exit_code": 0,
+      "elapsed_seconds": 13.088
+    },
+    {
+      "module": "ZPM.Probability.Exchangeability.ValidSplit",
+      "exit_code": 0,
+      "elapsed_seconds": 5.295
+    },
+    {
+      "module": "ZPM.Probability.Exchangeability.SplitMeasure",
+      "exit_code": 0,
+      "elapsed_seconds": 20.127
+    },
+    {
+      "module": "ZPM.Probability.Exchangeability.Basic",
+      "exit_code": 0,
+      "elapsed_seconds": 11.35
+    },
+    {
+      "module": "ExchangeWitness.Volume",
+      "exit_code": 0,
+      "elapsed_seconds": 109.957
+    },
+    {
+      "module": "ZPM.MeasureTheory.ChoquetCapacity.Def",
+      "exit_code": 0,
+      "elapsed_seconds": 8.808
+    },
+    {
+      "module": "ZPM.MeasureTheory.ChoquetCapacity.CylinderMachinery",
+      "exit_code": 0,
+      "elapsed_seconds": 3.781
+    },
+    {
+      "module": "ZPM.MeasureTheory.ChoquetCapacity.Capacitability",
+      "exit_code": 0,
+      "elapsed_seconds": 3.739
+    },
+    {
+      "module": "ZPM.MeasureTheory.ChoquetCapacity.AnalyticCompactCap",
+      "exit_code": 0,
+      "elapsed_seconds": 3.38
+    },
+    {
+      "module": "ZPM.MeasureTheory.AnalyticMeasurability.NullMeasurable",
+      "exit_code": 0,
+      "elapsed_seconds": 4.397
+    },
+    {
+      "module": "FLT_Proofs.PureMath.AnalyticMeasurability",
+      "exit_code": 0,
+      "elapsed_seconds": 4.239
+    },
+    {
+      "module": "NN.Spec.Core.Context",
+      "exit_code": 0,
+      "elapsed_seconds": 4.45
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 4.987
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32.Dyadic",
+      "exit_code": 0,
+      "elapsed_seconds": 6.117
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32.Arithmetic",
+      "exit_code": 0,
+      "elapsed_seconds": 5.288
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32.Directed",
+      "exit_code": 0,
+      "elapsed_seconds": 6.08
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32.Compare",
+      "exit_code": 0,
+      "elapsed_seconds": 5.217
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32.Transcendentals",
+      "exit_code": 0,
+      "elapsed_seconds": 5.561
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32.Instances",
+      "exit_code": 0,
+      "elapsed_seconds": 4.736
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Exec32",
+      "exit_code": 0,
+      "elapsed_seconds": 4.135
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Symmetrization",
+      "exit_code": 0,
+      "elapsed_seconds": 96.693
+    },
+    {
+      "module": "NN.Floats.IEEEExec.NatLemmas",
+      "exit_code": 0,
+      "elapsed_seconds": 3.478
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Measurability",
+      "exit_code": 0,
+      "elapsed_seconds": 14.416
+    },
+    {
+      "module": "TLT_Proofs.Bridge.Fp32.ExpPolynomialError",
+      "exit_code": 0,
+      "elapsed_seconds": 16.138
+    },
+    {
+      "module": "NN.Floats.NeuralFloat.Metadata",
+      "exit_code": 0,
+      "elapsed_seconds": 8.413
+    },
+    {
+      "module": "NN.Floats.NeuralFloat.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 9.074
+    },
+    {
+      "module": "NN.Floats.IEEEExec.RatScaling",
+      "exit_code": 0,
+      "elapsed_seconds": 7.542
+    },
+    {
+      "module": "FLT_Proofs.Complexity.BorelAnalyticBridge",
+      "exit_code": 0,
+      "elapsed_seconds": 29.985
+    },
+    {
+      "module": "NN.Floats.NeuralFloat.Formats",
+      "exit_code": 0,
+      "elapsed_seconds": 10.491
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Interpolation",
+      "exit_code": 0,
+      "elapsed_seconds": 15.23
+    },
+    {
+      "module": "FLT_Proofs.Theorem.BorelAnalyticSeparation",
+      "exit_code": 0,
+      "elapsed_seconds": 8.359
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Amalgamation",
+      "exit_code": 0,
+      "elapsed_seconds": 11.873
+    },
+    {
+      "module": "NN.Floats.NeuralFloat.Rounding",
+      "exit_code": 0,
+      "elapsed_seconds": 8.497
+    },
+    {
+      "module": "NN.Floats.NeuralFloat.NF",
+      "exit_code": 0,
+      "elapsed_seconds": 5.265
+    },
+    {
+      "module": "NN.Floats.FP32.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 3.477
+    },
+    {
+      "module": "TLT_Proofs.Routing.MeasurableScoreRouting",
+      "exit_code": 0,
+      "elapsed_seconds": 9.792
+    },
+    {
+      "module": "NN.Floats.FP32.Notation",
+      "exit_code": 0,
+      "elapsed_seconds": 3.28
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.Conjectures",
+      "exit_code": 0,
+      "elapsed_seconds": 4.489
+    },
+    {
+      "module": "NN.Floats.FP32.Error",
+      "exit_code": 0,
+      "elapsed_seconds": 3.175
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.MixtureLipschitz",
+      "exit_code": 0,
+      "elapsed_seconds": 4.431
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.SymbolChannel",
+      "exit_code": 0,
+      "elapsed_seconds": 4.879
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.MixtureOutput",
+      "exit_code": 0,
+      "elapsed_seconds": 5.185
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.LeakageLaw",
+      "exit_code": 0,
+      "elapsed_seconds": 5.184
+    },
+    {
+      "module": "NN.Proofs.RuntimeApprox.Core.Tolerance",
+      "exit_code": 0,
+      "elapsed_seconds": 3.126
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.HardeningEnvelope",
+      "exit_code": 0,
+      "elapsed_seconds": 5.201
+    },
+    {
+      "module": "NN.Floats.FP32.RuntimeApprox",
+      "exit_code": 0,
+      "elapsed_seconds": 3.555
+    },
+    {
+      "module": "NN.Floats.FP32",
+      "exit_code": 0,
+      "elapsed_seconds": 3.497
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.TwoLedger",
+      "exit_code": 0,
+      "elapsed_seconds": 5.457
+    },
+    {
+      "module": "NN.Floats.IEEEExec.MkBitsToDyadic",
+      "exit_code": 0,
+      "elapsed_seconds": 4.343
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.TwoCertificateCrossover",
+      "exit_code": 0,
+      "elapsed_seconds": 4.807
+    },
+    {
+      "module": "NN.Floats.IEEEExec.RealSemantics",
+      "exit_code": 0,
+      "elapsed_seconds": 3.479
+    },
+    {
+      "module": "NN.Floats.IEEEExec.Negation",
+      "exit_code": 0,
+      "elapsed_seconds": 3.788
+    },
+    {
+      "module": "NN.Floats.IEEEExec.RoundShiftRightEven",
+      "exit_code": 0,
+      "elapsed_seconds": 3.584
+    },
+    {
+      "module": "NN.Floats.IEEEExec.SpecialRules",
+      "exit_code": 0,
+      "elapsed_seconds": 4.291
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 4.391
+    },
+    {
+      "module": "NN.Floats.IEEEExec.MkBitsToReal",
+      "exit_code": 0,
+      "elapsed_seconds": 4.202
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32.DyadicRounding",
+      "exit_code": 0,
+      "elapsed_seconds": 6.608
+    },
+    {
+      "module": "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherProcess",
+      "exit_code": 0,
+      "elapsed_seconds": 5.693
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32.NearestEven",
+      "exit_code": 0,
+      "elapsed_seconds": 6.801
+    },
+    {
+      "module": "SLT.MeasureInfrastructure",
+      "exit_code": 0,
+      "elapsed_seconds": 6.849
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32.RatBounds",
+      "exit_code": 0,
+      "elapsed_seconds": 6.353
+    },
+    {
+      "module": "SLT.SubGaussian",
+      "exit_code": 0,
+      "elapsed_seconds": 9.368
+    },
+    {
+      "module": "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherIsSubGaussian",
+      "exit_code": 0,
+      "elapsed_seconds": 5.591
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32.RoundDyadic",
+      "exit_code": 0,
+      "elapsed_seconds": 15.177
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32.RoundRat",
+      "exit_code": 0,
+      "elapsed_seconds": 15.518
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32.Ops",
+      "exit_code": 0,
+      "elapsed_seconds": 28.042
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Chaining.RademacherSymmetrization",
+      "exit_code": 0,
+      "elapsed_seconds": 48.576
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32.Compare",
+      "exit_code": 0,
+      "elapsed_seconds": 6.367
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Discretization.DenseBaseChangeCapacity",
+      "exit_code": 0,
+      "elapsed_seconds": 9.481
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32",
+      "exit_code": 0,
+      "elapsed_seconds": 4.334
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Discretization.DyadicNumericalBase",
+      "exit_code": 0,
+      "elapsed_seconds": 5.791
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeFP32Total",
+      "exit_code": 0,
+      "elapsed_seconds": 5.543
+    },
+    {
+      "module": "NN.Floats.IEEEExec.BridgeERealTotal",
+      "exit_code": 0,
+      "elapsed_seconds": 4.141
+    },
+    {
+      "module": "NN.Spec.Floats.RoundFinitenessStaged",
+      "exit_code": 0,
+      "elapsed_seconds": 6.812
+    },
+    {
+      "module": "NN.Floats.IEEEExec.ERealSemantics",
+      "exit_code": 0,
+      "elapsed_seconds": 4.142
+    },
+    {
+      "module": "NN.Floats.IEEEExec.ErrorBounds",
+      "exit_code": 0,
+      "elapsed_seconds": 3.755
+    },
+    {
+      "module": "TLT_Proofs.Bridge.Fp32.RelativeUlpAndSummation",
+      "exit_code": 0,
+      "elapsed_seconds": 4.4
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Discretization.Float32IsDyadic",
+      "exit_code": 0,
+      "elapsed_seconds": 5.393
+    },
+    {
+      "module": "NN.Floats.IEEEExec.DirectedRoundingSoundness.Positive",
+      "exit_code": 0,
+      "elapsed_seconds": 12.224
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.Stability",
+      "exit_code": 0,
+      "elapsed_seconds": 4.992
+    },
+    {
+      "module": "NN.Floats.IEEEExec.DirectedRoundingSoundness.SignedOps",
+      "exit_code": 0,
+      "elapsed_seconds": 6.713
+    },
+    {
+      "module": "NN.Floats.IEEEExec.DirectedRoundingSoundness",
+      "exit_code": 0,
+      "elapsed_seconds": 3.589
+    },
+    {
+      "module": "TLT_Proofs.Tame.FiniteCellRouter",
+      "exit_code": 0,
+      "elapsed_seconds": 5.959
+    },
+    {
+      "module": "TLT_Proofs.Tame.SigmaCompactParam",
+      "exit_code": 0,
+      "elapsed_seconds": 4.006
+    },
+    {
+      "module": "TLT_Proofs.Bridge.Fp32.ExpExecutedValue",
+      "exit_code": 0,
+      "elapsed_seconds": 5.52
+    },
+    {
+      "module": "TLT_Proofs.Tame.SingletonBadEventBorel",
+      "exit_code": 0,
+      "elapsed_seconds": 5.6
+    },
+    {
+      "module": "NN.Spec.Core.Shape",
+      "exit_code": 0,
+      "elapsed_seconds": 2.276
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 2.778
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Constructors",
+      "exit_code": 0,
+      "elapsed_seconds": 3.741
+    },
+    {
+      "module": "TLT_Proofs.Bridge.Fp32.ExpConeError",
+      "exit_code": 0,
+      "elapsed_seconds": 14.594
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Linalg",
+      "exit_code": 0,
+      "elapsed_seconds": 2.229
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.Vec",
+      "exit_code": 0,
+      "elapsed_seconds": 1.924
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.TemperedFloatCone",
+      "exit_code": 0,
+      "elapsed_seconds": 6.398
+    },
+    {
+      "module": "NN.Spec.Core.Tensor.API",
+      "exit_code": 0,
+      "elapsed_seconds": 3.74
+    },
+    {
+      "module": "NN.Spec.Core.Tensor",
+      "exit_code": 0,
+      "elapsed_seconds": 3.756
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.TemperedDesignLawRoot_v2_3_nonvacuous",
+      "exit_code": 0,
+      "elapsed_seconds": 6.005
+    },
+    {
+      "module": "NN.Spec.Core.TensorOps",
+      "exit_code": 0,
+      "elapsed_seconds": 3.835
+    },
+    {
+      "module": "NN.Proofs.Utils.List",
+      "exit_code": 0,
+      "elapsed_seconds": 2.474
+    },
+    {
+      "module": "NN.Spec.Core.TensorReductionShape.ShapeChange",
+      "exit_code": 0,
+      "elapsed_seconds": 4.238
+    },
+    {
+      "module": "NN.Proofs.Tensor.Algebra",
+      "exit_code": 0,
+      "elapsed_seconds": 5.446
+    },
+    {
+      "module": "NN.Spec.Core.TensorReductionShape.Broadcasting",
+      "exit_code": 0,
+      "elapsed_seconds": 3.193
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.MixtureLayer",
+      "exit_code": 0,
+      "elapsed_seconds": 5.249
+    },
+    {
+      "module": "TLT_Proofs.Bridge.Lipschitz.ParameterPerturbationEnvelope",
+      "exit_code": 0,
+      "elapsed_seconds": 3.835
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.MixtureParamLayer",
+      "exit_code": 0,
+      "elapsed_seconds": 4.794
+    },
+    {
+      "module": "NN.Spec.Core.TensorReductionShape.Reductions",
+      "exit_code": 0,
+      "elapsed_seconds": 13.257
+    },
+    {
+      "module": "NN.Spec.Core.TensorReductionShape.LinearAlgebra",
+      "exit_code": 0,
+      "elapsed_seconds": 3.332
+    },
+    {
+      "module": "NN.Spec.Core.TensorReductionShape.ConcatSlice",
+      "exit_code": 0,
+      "elapsed_seconds": 3.58
+    },
+    {
+      "module": "NN.Spec.Core.TensorReductionShape",
+      "exit_code": 0,
+      "elapsed_seconds": 3.33
+    },
+    {
+      "module": "SLT.CoveringNumber",
+      "exit_code": 0,
+      "elapsed_seconds": 12.938
+    },
+    {
+      "module": "NN.Proofs.Tensor.Basic.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 3.942
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Chaining.MetricEntropy",
+      "exit_code": 0,
+      "elapsed_seconds": 4.344
+    },
+    {
+      "module": "NN.Proofs.Tensor.Basic.Folds",
+      "exit_code": 0,
+      "elapsed_seconds": 5.695
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Chaining.DudleyEntropyIntegralFiniteness",
+      "exit_code": 0,
+      "elapsed_seconds": 5.659
+    },
+    {
+      "module": "NN.Proofs.Tensor.Basic.LinearAlgebra",
+      "exit_code": 0,
+      "elapsed_seconds": 6.654
+    },
+    {
+      "module": "SLT.Chaining",
+      "exit_code": 0,
+      "elapsed_seconds": 6.511
+    },
+    {
+      "module": "NN.Proofs.Tensor.Basic.BoundsNorms",
+      "exit_code": 0,
+      "elapsed_seconds": 5.607
+    },
+    {
+      "module": "NN.Proofs.Tensor.Basic.Algebra",
+      "exit_code": 0,
+      "elapsed_seconds": 4.43
+    },
+    {
+      "module": "SLT.MetricEntropy",
+      "exit_code": 0,
+      "elapsed_seconds": 11.295
+    },
+    {
+      "module": "NN.Proofs.Tensor.Basic",
+      "exit_code": 0,
+      "elapsed_seconds": 3.852
+    },
+    {
+      "module": "SLT.SeparableSpaceSup",
+      "exit_code": 0,
+      "elapsed_seconds": 3.538
+    },
+    {
+      "module": "TLT_Proofs.Bridge.Spec.ScaledDotProductScoreRouter",
+      "exit_code": 0,
+      "elapsed_seconds": 5.807
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.LiteralAttentionTempered",
+      "exit_code": 0,
+      "elapsed_seconds": 5.336
+    },
+    {
+      "module": "TLT_Proofs.Strictness.AttentionNonBorelWitness",
+      "exit_code": 0,
+      "elapsed_seconds": 5.888
+    },
+    {
+      "module": "TLT_Proofs.Boundary.BaseUpMoECascade",
+      "exit_code": 0,
+      "elapsed_seconds": 5.437
+    },
+    {
+      "module": "TLT_Proofs.Boundary.CascadeBorelDichotomy",
+      "exit_code": 0,
+      "elapsed_seconds": 5.192
+    },
+    {
+      "module": "SLT.Dudley",
+      "exit_code": 0,
+      "elapsed_seconds": 25.594
+    },
+    {
+      "module": "TLT_Proofs.Boundary.CascadeNullMeasurable",
+      "exit_code": 0,
+      "elapsed_seconds": 5.393
+    },
+    {
+      "module": "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherDudleyBound",
+      "exit_code": 0,
+      "elapsed_seconds": 5.297
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.DecisionCascade",
+      "exit_code": 0,
+      "elapsed_seconds": 4.837
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Chaining.RademacherDudleyBound",
+      "exit_code": 0,
+      "elapsed_seconds": 5.236
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.ExpressivityLattice",
+      "exit_code": 0,
+      "elapsed_seconds": 5.045
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Discretization.SymmetrizationBaseInvariantBound",
+      "exit_code": 0,
+      "elapsed_seconds": 5.755
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.SymbolCapacity",
+      "exit_code": 0,
+      "elapsed_seconds": 4.885
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.Finiteness",
+      "exit_code": 0,
+      "elapsed_seconds": 3.53
+    },
+    {
+      "module": "TLT_Proofs.Capacity.Chaining.LipschitzCoveringDischarge",
+      "exit_code": 0,
+      "elapsed_seconds": 7.942
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.Relabel",
+      "exit_code": 0,
+      "elapsed_seconds": 3.929
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.MixtureCapacityDudley",
+      "exit_code": 0,
+      "elapsed_seconds": 4.788
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.BooleanComb",
+      "exit_code": 0,
+      "elapsed_seconds": 3.436
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.Growth",
+      "exit_code": 0,
+      "elapsed_seconds": 3.581
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.RootContractInhabitation",
+      "exit_code": 0,
+      "elapsed_seconds": 6.357
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.GrowthMul",
+      "exit_code": 0,
+      "elapsed_seconds": 3.785
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.Monotone",
+      "exit_code": 0,
+      "elapsed_seconds": 3.526
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.ShatterCount",
+      "exit_code": 0,
+      "elapsed_seconds": 4.098
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.VCFinite",
+      "exit_code": 0,
+      "elapsed_seconds": 3.991
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.Dudley",
+      "exit_code": 0,
+      "elapsed_seconds": 4.176
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.Pseudodimension",
+      "exit_code": 0,
+      "elapsed_seconds": 5.029
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.FiniteSauerShelah",
+      "exit_code": 0,
+      "elapsed_seconds": 16.696
+    },
+    {
+      "module": "TLT_Proofs.Routing.SymbolOpcountCapacity",
+      "exit_code": 0,
+      "elapsed_seconds": 5.197
+    },
+    {
+      "module": "FLT_Proofs.Complexity.IndependentVC.GrowthSauerShelah",
+      "exit_code": 0,
+      "elapsed_seconds": 4.236
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Littlestone",
+      "exit_code": 0,
+      "elapsed_seconds": 3.738
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.HardCertDischarge",
+      "exit_code": 0,
+      "elapsed_seconds": 5.036
+    },
+    {
+      "module": "FLT_Proofs.Complexity.Ordinal",
+      "exit_code": 0,
+      "elapsed_seconds": 3.433
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.SmoothCertDischarge",
+      "exit_code": 0,
+      "elapsed_seconds": 5.445
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.ArrangementVC",
+      "exit_code": 0,
+      "elapsed_seconds": 6.1
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.RouteFactoredLoss",
+      "exit_code": 0,
+      "elapsed_seconds": 5.375
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.RiskDecomposition",
+      "exit_code": 0,
+      "elapsed_seconds": 5.089
+    },
+    {
+      "module": "FLT_Proofs.Criterion.Gold",
+      "exit_code": 0,
+      "elapsed_seconds": 4.476
+    },
+    {
+      "module": "Cslib.Foundations.Lint.Basic",
+      "exit_code": 0,
+      "elapsed_seconds": 1.626
+    },
+    {
+      "module": "Cslib.Init",
+      "exit_code": 0,
+      "elapsed_seconds": 1.67
+    },
+    {
+      "module": "Cslib.MachineLearning.PACLearning.Defs",
+      "exit_code": 0,
+      "elapsed_seconds": 3.725
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.SymbolRouteGenGap",
+      "exit_code": 0,
+      "elapsed_seconds": 22.845
+    },
+    {
+      "module": "Cslib.MachineLearning.PACLearning.VersionSpace",
+      "exit_code": 0,
+      "elapsed_seconds": 4.14
+    },
+    {
+      "module": "Cslib.MachineLearning.PACLearning.VersionSpaceLattice",
+      "exit_code": 0,
+      "elapsed_seconds": 3.598
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.GapIdentification",
+      "exit_code": 0,
+      "elapsed_seconds": 6.848
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.CertificateAssembly",
+      "exit_code": 0,
+      "elapsed_seconds": 5.843
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.CertificateReal",
+      "exit_code": 0,
+      "elapsed_seconds": 6.693
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.MuxHierarchy",
+      "exit_code": 0,
+      "elapsed_seconds": 7.67
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Witness.Forest",
+      "exit_code": 0,
+      "elapsed_seconds": 5.797
+    },
+    {
+      "module": "TLT_Proofs.TemperedDesignLaw.CascadePolyFunctor",
+      "exit_code": 0,
+      "elapsed_seconds": 5.902
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Witness.Generator",
+      "exit_code": 0,
+      "elapsed_seconds": 7.607
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Witness.Closure",
+      "exit_code": 0,
+      "elapsed_seconds": 8.013
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.GateGap",
+      "exit_code": 0,
+      "elapsed_seconds": 6.047
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.Ladder",
+      "exit_code": 0,
+      "elapsed_seconds": 6.058
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.Compiler",
+      "exit_code": 0,
+      "elapsed_seconds": 5.791
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.GateGapSatellites",
+      "exit_code": 0,
+      "elapsed_seconds": 6.4
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.VersionSpace",
+      "exit_code": 0,
+      "elapsed_seconds": 7.716
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.CompilerOpt",
+      "exit_code": 0,
+      "elapsed_seconds": 6.255
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.Faithfulness",
+      "exit_code": 0,
+      "elapsed_seconds": 5.746
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.WidthLaw",
+      "exit_code": 0,
+      "elapsed_seconds": 5.596
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.WidthLawSatellites",
+      "exit_code": 0,
+      "elapsed_seconds": 5.635
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.ModelSelectionLaw",
+      "exit_code": 0,
+      "elapsed_seconds": 75.447
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.GibbsChart",
+      "exit_code": 0,
+      "elapsed_seconds": 5.791
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.GoldSettling",
+      "exit_code": 0,
+      "elapsed_seconds": 6.152
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.Omega",
+      "exit_code": 0,
+      "elapsed_seconds": 5.553
+    },
+    {
+      "module": "TLT_Proofs.ModelStore.Machine.Characterization",
+      "exit_code": 0,
+      "elapsed_seconds": 5.803
+    }
+  ],
+  "workers": 2,
+  "elapsed_seconds": 1896.236,
+  "original_source_files_unchanged": true,
+  "scope": "Selected original source closures under a scoped configuration; no full monorepo/native execution claim."
+}

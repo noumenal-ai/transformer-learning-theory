@@ -1,0 +1,17 @@
+{
+  "module": "AuditHeadDepth",
+  "source_sha256": "2e118abb56de7065561e4f4be050eec85aa3e36e826ea00c49a6522c6aa6ce28",
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/toolchain/lean-4.31.0-linux/bin/lean",
+    "-DwarningAsError=true",
+    "--root=/workspace/scratch/72b46a5b00a8/theorem_source_review/heads",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/AuditHeadDepth.olean",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/AuditHeadDepth.lean"
+  ],
+  "working_directory": "/workspace/scratch/72b46a5b00a8/theorem_source_review/build431",
+  "exit_code": 0,
+  "elapsed_seconds": 4.826,
+  "lean_version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "dependency_source": "Existing parent's build431; no updates or dependency compilation performed"
+}

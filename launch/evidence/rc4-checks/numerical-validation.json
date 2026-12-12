@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "checks": [
+    "source, diagnostic, result and checker hashes match their receipts",
+    "portable adaptation preserves four helper ASTs and the complete numerical block",
+    "all 2568 unique recorded conditions and exact effective-count fields are consistent",
+    "all 88 aggregate summaries agree with the underlying condition rows",
+    "43690 reported exhaustive small input/profile pairs have consistent counts and margins",
+    "36 reported adversarial failures occur only in four large float32 source-staged groups",
+    "local independent one-case rerun matches every supplied numerical field; only NumPy version and path-adapted checker hash differ",
+    "figure source hash and all nine plotted ideal/formed differences match the independent receipt"
+  ],
+  "source_revision": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+  "source_symmetric_sha256": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a",
+  "main_script_sha256": "110fa1e343c91d57bc8d526442817e6b3b7c11335ef2b26377cec602b6adfc80",
+  "main_results_sha256": "f127124ec5a52a2627474ca3a0f81e4fe541c14edda075d8de75ee4f85de1876",
+  "imported_main_sweep": {
+    "conditions": 2568,
+    "summary_groups": 88,
+    "small_input_profile_pairs": 43690,
+    "exhaustive_input_lengths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "adversarial_failures": 36,
+    "rerun_in_this_integration": false,
+    "numpy_version": "2.3.5"
+  },
+  "local_one_case_rerun": {
+    "formed_logits": 16385,
+    "numpy_version": "2.5.1",
+    "all_numeric_fields_match_supplied_independent_receipt": true
+  },
+  "failure_groups": [
+    {
+      "n_bits": 16384,
+      "lambda": 2.0,
+      "dtype": "float32",
+      "arithmetic": "source_staged",
+      "failures": 9
+    },
+    {
+      "n_bits": 16384,
+      "lambda": 16385.0,
+      "dtype": "float32",
+      "arithmetic": "source_staged",
+      "failures": 9
+    },
+    {
+      "n_bits": 65536,
+      "lambda": 2.0,
+      "dtype": "float32",
+      "arithmetic": "source_staged",
+      "failures": 9
+    },
+    {
+      "n_bits": 65536,
+      "lambda": 65537.0,
+      "dtype": "float32",
+      "arithmetic": "source_staged",
+      "failures": 9
+    }
+  ],
+  "selected_imported_rows": [
+    {
+      "absolute_effective_count_error": 3.0517578125e-05,
+      "absolute_rounded_reconstructed_count_error": 0.0,
+      "arithmetic": "source_staged",
+      "correct_attention_weight": 0.24997901916503906,
+      "count": 8192,
+      "dtype": "float32",
+      "effective_count_as_float64": 8191.999969482422,
+      "equal_max_logits": 4,
+      "exact_effective_count_denominator": 32768,
+      "exact_effective_count_numerator": 268435455,
+      "executed_adversarial_readout": -0.5000419616699219,
+      "lambda": 2.0,
+      "logit_argmax": 8191,
+      "max_abs_formed_logit": 134217728.0,
+      "n_bits": 16384,
+      "pattern": "prefix",
+      "positive_for_adversarial_labels": false,
+      "rounded_reconstructed_count": 8192.0,
+      "stored_mean": 0.499969482421875,
+      "worst_exact_readout_margin_for_returned_weights": -0.5000419532131481
+    },
+    {
+      "absolute_effective_count_error": 3.0517578125e-05,
+      "absolute_rounded_reconstructed_count_error": 0.0,
+      "arithmetic": "centered_control",
+      "correct_attention_weight": 0.78657066822052,
+      "count": 8192,
+      "dtype": "float32",
+      "effective_count_as_float64": 8191.999969482422,
+      "equal_max_logits": 1,
+      "exact_effective_count_denominator": 32768,
+      "exact_effective_count_numerator": 268435455,
+      "executed_adversarial_readout": 0.57314133644104,
+      "lambda": 2.0,
+      "logit_argmax": 8192,
+      "max_abs_formed_logit": 134217728.0,
+      "n_bits": 16384,
+      "pattern": "prefix",
+      "positive_for_adversarial_labels": true,
+      "rounded_reconstructed_count": 8192.0,
+      "stored_mean": 0.499969482421875,
+      "worst_exact_readout_margin_for_returned_weights": 0.5731413814581852
+    },
+    {
+      "absolute_effective_count_error": 3.0517578125e-05,
+      "absolute_rounded_reconstructed_count_error": 0.0,
+      "arithmetic": "source_staged",
+      "correct_attention_weight": 0.20000000298023224,
+      "count": 8192,
+      "dtype": "float32",
+      "effective_count_as_float64": 8191.999969482422,
+      "equal_max_logits": 5,
+      "exact_effective_count_denominator": 32768,
+      "exact_effective_count_numerator": 268435455,
+      "executed_adversarial_readout": -0.6000000238418579,
+      "lambda": 16385.0,
+      "logit_argmax": 8190,
+      "max_abs_formed_logit": 1099578736640.0,
+      "n_bits": 16384,
+      "pattern": "prefix",
+      "positive_for_adversarial_labels": false,
+      "rounded_reconstructed_count": 8192.0,
+      "stored_mean": 0.499969482421875,
+      "worst_exact_readout_margin_for_returned_weights": -0.6000000089406967
+    },
+    {
+      "absolute_effective_count_error": 3.0517578125e-05,
+      "absolute_rounded_reconstructed_count_error": 0.0,
+      "arithmetic": "centered_control",
+      "correct_attention_weight": 1.0,
+      "count": 8192,
+      "dtype": "float32",
+      "effective_count_as_float64": 8191.999969482422,
+      "equal_max_logits": 1,
+      "exact_effective_count_denominator": 32768,
+      "exact_effective_count_numerator": 268435455,
+      "executed_adversarial_readout": 1.0,
+      "lambda": 16385.0,
+      "logit_argmax": 8192,
+      "max_abs_formed_logit": 1099578736640.0,
+      "n_bits": 16384,
+      "pattern": "prefix",
+      "positive_for_adversarial_labels": true,
+      "rounded_reconstructed_count": 8192.0,
+      "stored_mean": 0.499969482421875,
+      "worst_exact_readout_margin_for_returned_weights": 1.0
+    }
+  ],
+  "scope": [
+    "Reduced source equations, not execution of the seven-coordinate matrices.",
+    "The lambda=2 failure is from the supplied main sweep, not the independently reconstructed case.",
+    "The centered control is a different floating-point program.",
+    "No population accuracy, trained-model, GPU-kernel or general finite-precision claim."
+  ]
+}

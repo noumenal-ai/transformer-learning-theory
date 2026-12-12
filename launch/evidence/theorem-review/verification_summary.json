@@ -1,0 +1,928 @@
+{
+  "status": "PASS for the explicitly selected verification scope",
+  "date": "2026-12-12",
+  "source_archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+  "source_file_count": 1330,
+  "source_private_commit_ancestry_independently_authenticated": false,
+  "compiled_original_modules_431": 222,
+  "compiled_original_modules_429": 12,
+  "all_original_copied_sources_unchanged": true,
+  "copied_source_counts": {
+    "431": 233,
+    "429": 12
+  },
+  "new_proof_files": 4,
+  "selected_axiom_audited_declarations": 56,
+  "all_selected_axioms_standard": true,
+  "audits": [
+    {
+      "family": "original head/depth",
+      "lean_version": "4.31.0",
+      "source": "heads/AuditHeadDepth.lean",
+      "source_sha256": "2e118abb56de7065561e4f4be050eec85aa3e36e826ea00c49a6522c6aa6ce28",
+      "receipt": "heads/AuditHeadDepth.check.json",
+      "receipt_sha256": "30fd44c1bf547aa560c826cafefc667ac288d818075ae637f4d70e74ffa822c1",
+      "log": "heads/AuditHeadDepth.check.log",
+      "log_sha256": "8e6f626182247eb4f04aac6a152de2add54c1ddddc73598f3de7227a43497195",
+      "audited_declarations": [
+        {
+          "declaration": "HeadDepth.exists_layers_of_prog",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.scoreRealizable_iff_prog",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.headPerLayer_one_symm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.realizable_symm_two",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.headPerLayer_symm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.headTotal_symm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.headPerLayer_parity",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.degSign_unbounded",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.not_realizable_parity_beta_zero",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepth.lookup_score",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        }
+      ],
+      "declaration_count": 10,
+      "exit_code": 0
+    },
+    {
+      "family": "original exchange/arithmetic",
+      "lean_version": "4.31.0",
+      "source": "exchange/AuditExchange.lean",
+      "source_sha256": "f6c1cc688def781b2d802f1c4cf6ed58e2188c989ffd30f1cc08baff739957fc",
+      "receipt": "exchange/exchange-check.json",
+      "receipt_sha256": "f420fdc862d6f900c7356a6d37b8f4cbe7d74cfabbeea07728c49f06e384ccdc",
+      "log": "exchange/exchange-check.log",
+      "log_sha256": "44a00d90478201eb7004c6dbc8acc09e15556082689c44f797864543acfe6855",
+      "audited_declarations": [
+        {
+          "declaration": "NeuralArtifacts.FiniteMonoid.exchange_height",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "NeuralArtifacts.Pooling.independent_height",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "NeuralArtifacts.CutExchange.feasible_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "NeuralArtifacts.CoupledWidth.feasible_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.QLA.state_eq_aggregate",
+          "axioms": [
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.QLA.exchange_height",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.chainFeasible_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.QLA.descents_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.search_depth_exact",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "NeuralArtifacts.GeneralWidth.boolean_independent_exact",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "NeuralArtifacts.GeneralWidth.boolean_coupled_exact",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.saturating_volume_exact",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.clamp_lawful_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.maxPool_capacity_optimal",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "ExchangeWitness.wrap_computable_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice.{u}",
+            "Quot.sound.{u}"
+          ],
+          "only_standard_foundational_axioms": true
+        }
+      ],
+      "declaration_count": 15,
+      "exit_code": 0
+    },
+    {
+      "family": "original ModelStore",
+      "lean_version": "4.31.0",
+      "source": "modelstore_integrity/AuditModelStore.lean",
+      "source_sha256": "1eef93653732f7929a3359222d71def09acf88c42ec97c2682afdae6c1d50448",
+      "receipt": "modelstore_integrity/modelstore-check.json",
+      "receipt_sha256": "faa32e6199cecd9d3770a2c0dc56fcefb3a190a237265e50bb8ca992285b883f",
+      "log": "modelstore_integrity/modelstore-check.log",
+      "log_sha256": "2f1c3cd9878e3828fe4d53bf9f292cbc8109dee66f627705782075d1f1699d6f",
+      "audited_declarations": [
+        {
+          "declaration": "TLT.TemperedDesignLaw.modelStore_characterized",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.fitSet_settles",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.dials_settle",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.abduce_settles",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.ReflectiveTower.pooledIndex_isLeast",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.mindChanges_le_length",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.mindChanges_killEnum",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.abduce_gold_identifies",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.settlingTime",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.limitAbduce_gold",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.limit_event_not_prefixDetermined",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior_killUnionExact",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        }
+      ],
+      "declaration_count": 12,
+      "exit_code": 0
+    },
+    {
+      "family": "historical custom bridges",
+      "lean_version": "4.29.0",
+      "source": "build429/HistoricalAudit.lean",
+      "source_sha256": "69f4a902c8f5880c679b59809bd548fc73e7539cdbf2aa92624c95f83a19ef37",
+      "receipt": "build_logs429/HistoricalAudit.json",
+      "receipt_sha256": "0a5933f988e6ae56bfba4e2f75a077c950a219657f63a045003ba4ec286133c2",
+      "log": "build_logs429/HistoricalAudit.log",
+      "log_sha256": "b0f93b3c0584dfade5017d0f19d0eff00609fde1b65fef4344e4fd3e0992b873",
+      "audited_declarations": [
+        {
+          "declaration": "TorchLean.Floats.IEEE754.IEEE32Exec.expField_ofBits_mkBits_of_lt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TorchLean.Floats.IEEE754.IEEE32Exec.isFinite_ofBits_mkBits_of_lt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TorchLean.Floats.IEEE754.IEEE32Exec.isFinite_roundDyadicToIEEE32_of_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TorchLean.Staged.SoftmaxCoord.softmaxVecSpec_eq_fp32",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "TorchLean.Staged.SoftmaxCoord.vecGet_softmaxVecSpec_ie",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        }
+      ],
+      "declaration_count": 5,
+      "exit_code": 0
+    },
+    {
+      "family": "new Gaussian margin",
+      "lean_version": "4.31.0",
+      "source": "heads/GaussianMargin.lean",
+      "source_sha256": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+      "receipt": "heads/GaussianMargin.check.json",
+      "receipt_sha256": "969f85f75c1735c850e312154f30487941c56f1b115ca88e61709b1ed38c60d2",
+      "log": "heads/GaussianMargin.check.log",
+      "log_sha256": "a779f2366ce69f94f858ae1a6f570ad759a823ed0383c11190ced59d591d5c8a",
+      "audited_declarations": [
+        {
+          "declaration": "HeadDepthRefinement.gaussian_tail_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepthRefinement.signed_margin_of_tail",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepthRefinement.gaussian_margin_two",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepthRefinement.rawLookupScore_margin_two",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        }
+      ],
+      "declaration_count": 4,
+      "exit_code": 0
+    },
+    {
+      "family": "new margin/model bridge",
+      "lean_version": "4.31.0",
+      "source": "heads/HeadDepthMarginBridge.lean",
+      "source_sha256": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+      "receipt": "heads/HeadDepthMarginBridge.check.json",
+      "receipt_sha256": "805b81f7b2d52ebed10d5616c09336e2777617136c0a17502e5632cd881fd408",
+      "log": "heads/HeadDepthMarginBridge.check.log",
+      "log_sha256": "b30d6fccf57243cdd0d79de250d6d4531bfec44c6d17893fff413769a879956f",
+      "audited_declarations": [
+        {
+          "declaration": "HeadDepthRefinement.lookup_program_eq_raw",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepthRefinement.lookup_program_margin_two",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepthRefinement.realizable_symm_two_uniform_margin",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        }
+      ],
+      "declaration_count": 3,
+      "exit_code": 0
+    },
+    {
+      "family": "new constant-width realization",
+      "lean_version": "4.31.0",
+      "source": "heads/ConstantWidthLookup.lean",
+      "source_sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+      "receipt": "heads/ConstantWidthLookup.check.json",
+      "receipt_sha256": "c63dc8aa678a7254ce822d5b0773a89aebe3d2341d699e22bbb90f7a987f2a01",
+      "log": "heads/ConstantWidthLookup.check.log",
+      "log_sha256": "512f8ed80f6aecc46b72b2d6f97404e9c6016f6c739c60b7dec5dd02ac295d32",
+      "audited_declarations": [
+        {
+          "declaration": "HeadDepthRefinement.ConstantWidth.witness_score_eq_raw",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepthRefinement.ConstantWidth.witness_margin_two",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "HeadDepthRefinement.ConstantWidth.symmetric_model_seven",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        }
+      ],
+      "declaration_count": 3,
+      "exit_code": 0
+    },
+    {
+      "family": "new mixed-capacity corollary",
+      "lean_version": "4.31.0",
+      "source": "exchange/MixedExchange.lean",
+      "source_sha256": "3248622931e877a567d868227bbff396947aee516914b62b4f8513db9691b98e",
+      "receipt": "exchange/mixed-check.json",
+      "receipt_sha256": "2519531f3096865c4518b81cef15f6537604ee973f329d1b46b05b8f5565fb2d",
+      "log": "exchange/mixed-check.log",
+      "log_sha256": "94ba43ccee61246d3136242163e5fe32f4821ff98d9ab2f6f2d6eddf240b8579",
+      "audited_declarations": [
+        {
+          "declaration": "Noumenal.MixedExchange.feasible_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "Noumenal.MixedExchange.capacity_attained",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "Noumenal.MixedExchange.observational_height_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        },
+        {
+          "declaration": "Noumenal.MixedExchange.descents_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "printed_axioms": [
+            "propext",
+            "choice",
+            "Quot.sound"
+          ],
+          "only_standard_foundational_axioms": true
+        }
+      ],
+      "declaration_count": 4,
+      "exit_code": 0
+    }
+  ],
+  "numerical_conditions": 2568,
+  "exhaustive_small_input_profile_pairs": 43690,
+  "independently_reconstructed_float32_logits": 16385,
+  "resource_scope": "Local CPU; no Azure or paid model calls; no training.",
+  "not_claimed": [
+    "full monorepo build",
+    "all source declarations axiom audited",
+    "native or GPU kernel certificate",
+    "full canonical network numerical execution",
+    "historical novelty",
+    "trained model generalization",
+    "RC3 archive revalidation"
+  ],
+  "original_build_elapsed_seconds": {
+    "431": 1896.236,
+    "429": 57.85
+  }
+}

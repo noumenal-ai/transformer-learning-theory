@@ -1,0 +1,63 @@
+{
+  "module": "ConstantWidthLookup",
+  "source_sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/toolchain/lean-4.31.0-linux/bin/lean",
+    "-DwarningAsError=true",
+    "--root=/workspace/scratch/72b46a5b00a8/theorem_source_review/heads",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/ConstantWidthLookup.olean",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/ConstantWidthLookup.lean"
+  ],
+  "working_directory": "/workspace/scratch/72b46a5b00a8/theorem_source_review/build431",
+  "exit_code": 0,
+  "elapsed_seconds": 5.234,
+  "lean_version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "dependency_source": "Existing parent's build431; no updates or dependency compilation performed",
+  "source_statement": "For every n, symmetric f with profile F, beta != 0 and HeadDepth.Mask n, exists A : HeadDepth.Model n (Fin 7) (Fin 2), with A.profile = [1,1], signed margin > 1/2 for every input, and Represents (A.score beta M) f.",
+  "declarations": [
+    {
+      "name": "HeadDepthRefinement.ConstantWidth.witness_score_eq_raw",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "HeadDepthRefinement.ConstantWidth.witness_margin_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "HeadDepthRefinement.ConstantWidth.symmetric_model_seven",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "dimensions": {
+    "residual": 7,
+    "head": 2,
+    "head_profile": [
+      1,
+      1
+    ],
+    "quadratic_coefficient": 2
+  },
+  "scope": {
+    "arithmetic": "exact real",
+    "target_storage": "n+1 signs in target-dependent positional embeddings",
+    "length_uniformity": "separate model parameters for each n",
+    "original_sources_modified": false,
+    "dependency_modules_rebuilt": false,
+    "floating_point_full_network_experiment": false,
+    "historical_novelty": "unresolved"
+  },
+  "check_log_sha256": "512f8ed80f6aecc46b72b2d6f97404e9c6016f6c739c60b7dec5dd02ac295d32"
+}

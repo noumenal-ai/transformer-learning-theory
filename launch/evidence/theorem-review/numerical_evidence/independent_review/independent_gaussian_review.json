@@ -1,0 +1,159 @@
+{
+  "all_formed_logits_matched_exact_rounding": true,
+  "case": {
+    "count": 8192,
+    "dtype": "float32",
+    "lambda": 16385,
+    "n_bits": 16384,
+    "pattern": "prefix"
+  },
+  "exact_effective_count": {
+    "decimal": 8191.999969482422,
+    "rational": "268435455/32768"
+  },
+  "exact_effective_count_error": {
+    "decimal": -3.0517578125e-05,
+    "rational": "-1/32768"
+  },
+  "exact_real_softmax_of_formed_logits_signed_score": "strictly less than -3/5",
+  "exact_real_softmax_of_formed_logits_target_weight": "strictly less than 1/5",
+  "exact_signed_readout_of_returned_weights": {
+    "decimal": -0.6000000089406967,
+    "rational": "-40265319/67108864"
+  },
+  "formed_linear_prefactor": {
+    "decimal": 536936448.0,
+    "rational": "536936448"
+  },
+  "formed_logits_checked": 16385,
+  "hashes": {
+    "audit_script_sha256": "e68ae5fadece372e0d8a534f3befe77914ce15f435b040057f7fc6747509b5b0",
+    "reviewed_results_sha256": "f127124ec5a52a2627474ca3a0f81e4fe541c14edda075d8de75ee4f85de1876",
+    "reviewed_script_sha256": "110fa1e343c91d57bc8d526442817e6b3b7c11335ef2b26377cec602b6adfc80",
+    "source_symmetric_sha256": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a"
+  },
+  "ideal_real_tail_bound_decimal_approximation": "2.431890470257507013150896874580523204145718215652115208076260432366465938899226E-7116",
+  "ideal_real_tail_log10_bound_decimal_approximation": "-7115.6140559891172148685335975538497803669267502116145772440148097115651690980732",
+  "ideal_real_tail_ratio_upper_bound": "2*exp(-16385)/(1-exp(-16385))",
+  "lambda_two_geometric_margin": 0.5231883119115298,
+  "limitations": [
+    "Exactly one n,k,lambda,pattern was rerun; no independent sweep.",
+    "Exact round32 checks parameter/logit stages, not NumPy reduction or exponential kernels.",
+    "Stable centered reference is a different arithmetic program.",
+    "Real softmax weights are never exactly zero; reference weights equal to 1 reflect float underflow.",
+    "Reported rounded count error is not the exact effective count error of the staged mean.",
+    "This is a counterexample to one numeric realization, not to the Lean real-arithmetic theorem."
+  ],
+  "maximizing_indices": [
+    8190,
+    8191,
+    8192,
+    8193,
+    8194
+  ],
+  "maximum_logit": {
+    "decimal": 1099578736640.0,
+    "rational": "1099578736640"
+  },
+  "mean": {
+    "decimal": 0.499969482421875,
+    "rational": "16383/32768"
+  },
+  "near_target_stages": [
+    {
+      "formed_logit": 1099578474496,
+      "ideal_real_logit": 1099578474480,
+      "index": 8188,
+      "linear_coefficient": 4396435636224,
+      "linear_times_mean": 2198083600384,
+      "quadratic_coefficient": -1098505191424
+    },
+    {
+      "formed_logit": 1099578474496,
+      "ideal_real_logit": 1099578589175,
+      "index": 8189,
+      "linear_coefficient": 4396972507136,
+      "linear_times_mean": 2198352035840,
+      "quadratic_coefficient": -1098773495808
+    },
+    {
+      "formed_logit": 1099578736640,
+      "ideal_real_logit": 1099578671100,
+      "index": 8190,
+      "linear_coefficient": 4397509640192,
+      "linear_times_mean": 2198620602368,
+      "quadratic_coefficient": -1099041931264
+    },
+    {
+      "formed_logit": 1099578736640,
+      "ideal_real_logit": 1099578720255,
+      "index": 8191,
+      "linear_coefficient": 4398046511104,
+      "linear_times_mean": 2198889037824,
+      "quadratic_coefficient": -1099310301184
+    },
+    {
+      "formed_logit": 1099578736640,
+      "ideal_real_logit": 1099578736640,
+      "index": 8192,
+      "linear_coefficient": 4398583382016,
+      "linear_times_mean": 2199157473280,
+      "quadratic_coefficient": -1099578736640
+    },
+    {
+      "formed_logit": 1099578736640,
+      "ideal_real_logit": 1099578720255,
+      "index": 8193,
+      "linear_coefficient": 4399120252928,
+      "linear_times_mean": 2199425908736,
+      "quadratic_coefficient": -1099847172096
+    },
+    {
+      "formed_logit": 1099578736640,
+      "ideal_real_logit": 1099578671100,
+      "index": 8194,
+      "linear_coefficient": 4399657123840,
+      "linear_times_mean": 2199694344192,
+      "quadratic_coefficient": -1100115607552
+    },
+    {
+      "formed_logit": 1099578605568,
+      "ideal_real_logit": 1099578589175,
+      "index": 8195,
+      "linear_coefficient": 4400193994752,
+      "linear_times_mean": 2199962779648,
+      "quadratic_coefficient": -1100384174080
+    },
+    {
+      "formed_logit": 1099578343424,
+      "ideal_real_logit": 1099578474480,
+      "index": 8196,
+      "linear_coefficient": 4400730865664,
+      "linear_times_mean": 2200231215104,
+      "quadratic_coefficient": -1100652871680
+    }
+  ],
+  "next_lower_logit_gap": {
+    "decimal": 131072.0,
+    "rational": "131072"
+  },
+  "numpy_executed_adversarial_readout": {
+    "decimal": -0.6000000238418579,
+    "rational": "-5033165/8388608"
+  },
+  "numpy_returned_target_weight": {
+    "decimal": 0.20000000298023224,
+    "rational": "13421773/67108864"
+  },
+  "numpy_version": "2.3.5",
+  "reported_rounded_count": 8192.0,
+  "reviewed_json_target_row_matches": true,
+  "scope": "Reduced source equations on CPU; no training or full neural/kernel certification.",
+  "stable_float64_reference_signed_score": 1.0,
+  "stable_float64_reference_target_weight": 1.0,
+  "status": "one-case independent arithmetic audit passed",
+  "uniform": {
+    "decimal": 6.103143095970154e-05,
+    "rational": "16383/268435456"
+  }
+}

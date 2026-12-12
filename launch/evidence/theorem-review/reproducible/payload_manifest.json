@@ -1,0 +1,12 @@
+{
+  "audits/lean429/HistoricalAudit.lean": "69f4a902c8f5880c679b59809bd548fc73e7539cdbf2aa92624c95f83a19ef37",
+  "audits/lean431/AuditExchange.lean": "f6c1cc688def781b2d802f1c4cf6ed58e2188c989ffd30f1cc08baff739957fc",
+  "audits/lean431/AuditHeadDepth.lean": "2e118abb56de7065561e4f4be050eec85aa3e36e826ea00c49a6522c6aa6ce28",
+  "audits/lean431/AuditModelStore.lean": "1eef93653732f7929a3359222d71def09acf88c42ec97c2682afdae6c1d50448",
+  "experiments/check_one_gaussian_failure_portable.py": "fce21692f177fef102e8d7f5d1a37b4eadcde012771dbd81e11658974f6060ee",
+  "experiments/gaussian_lookup_diagnostics.py": "110fa1e343c91d57bc8d526442817e6b3b7c11335ef2b26377cec602b6adfc80",
+  "proofs/lean431/ConstantWidthLookup.lean": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+  "proofs/lean431/GaussianMargin.lean": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+  "proofs/lean431/HeadDepthMarginBridge.lean": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+  "proofs/lean431/MixedExchange.lean": "3248622931e877a567d868227bbff396947aee516914b62b4f8513db9691b98e"
+}

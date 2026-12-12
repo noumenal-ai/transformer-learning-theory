@@ -1,0 +1,246 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-12T10:51:15.722Z",
+  "preview_url": "http://127.0.0.1:8002/transformer-learning-theory/",
+  "production_url": "https://noumenal-ai.github.io/transformer-learning-theory/",
+  "browser": "158.0.8127.108",
+  "viewport_checks": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "client": 1440,
+      "document": 1440,
+      "body": 1440
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "width": 320,
+      "height": 700,
+      "client": 320,
+      "document": 320,
+      "body": 320
+    }
+  ],
+  "checks": [
+    {
+      "name": "attention head/depth result leads with exact model and review scope",
+      "status": "passed",
+      "result": {
+        "section_order": [
+          "formal-result",
+          "numerical-boundary",
+          "routing-result",
+          "demonstration",
+          "research",
+          "evidence"
+        ],
+        "verification": "supplied Lean review plus local integrity and selected numerical rerun"
+      }
+    },
+    {
+      "name": "uniform margin and seven-coordinate resource contract remain explicit",
+      "status": "passed",
+      "result": {
+        "resource_rows": [
+          [
+            "Original canonical witness",
+            "4(n + 2)",
+            "4(n + 2)",
+            "n + 1"
+          ],
+          [
+            "Uniform-margin refinement",
+            "4(n + 2)",
+            "4(n + 2)",
+            "2"
+          ],
+          [
+            "Direct constant-width realization",
+            "7",
+            "2",
+            "2"
+          ]
+        ],
+        "minimum_dimension_claimed": false
+      }
+    },
+    {
+      "name": "numerical failure, figure, control and erratum keep separate scopes",
+      "status": "passed",
+      "result": {
+        "figure_dimensions": [
+          2640,
+          1770
+        ],
+        "erratum_status": 200
+      }
+    },
+    {
+      "name": "production metadata and reviewed editorial correction are retained",
+      "status": "passed",
+      "result": {
+        "canonical": "https://noumenal-ai.github.io/transformer-learning-theory/",
+        "image": "https://noumenal-ai.github.io/transformer-learning-theory/social-preview.png",
+        "dimensions": [
+          1200,
+          630
+        ]
+      }
+    },
+    {
+      "name": "all six constructive witness configurations match exact saved data",
+      "status": "passed",
+      "result": {
+        "configurations": 6,
+        "metrics": [
+          "observed route changes",
+          "source theorem bound",
+          "accessible chart label",
+          "sample count"
+        ]
+      }
+    },
+    {
+      "name": "constructive witness selectors work by keyboard",
+      "status": "passed"
+    },
+    {
+      "name": "all five scenarios and all four passes match the source trace",
+      "status": "passed",
+      "result": {
+        "scenarios": 5,
+        "passes_per_scenario": 4,
+        "metrics": [
+          "longest reach",
+          "answers returned",
+          "state slots",
+          "rule count",
+          "initial slots"
+        ]
+      }
+    },
+    {
+      "name": "configuration reset, incorrect prediction, and replay",
+      "status": "passed"
+    },
+    {
+      "name": "keyboard prediction, reveal, range and pass buttons",
+      "status": "passed"
+    },
+    {
+      "name": "no horizontal overflow at 1440x1000",
+      "status": "passed"
+    },
+    {
+      "name": "no horizontal overflow at 390x844",
+      "status": "passed"
+    },
+    {
+      "name": "no horizontal overflow at 320x700",
+      "status": "passed"
+    },
+    {
+      "name": "reduced-motion preference disables chart animation and smooth scrolling",
+      "status": "passed",
+      "result": {
+        "scroll": "auto",
+        "points": [
+          "none",
+          "none",
+          "none",
+          "none"
+        ],
+        "schematic": [
+          "none",
+          "none",
+          "none"
+        ]
+      }
+    },
+    {
+      "name": "all local landing-page links and social image resolve",
+      "status": "passed",
+      "result": [
+        "#main",
+        "#",
+        "#formal-result",
+        "#demonstration",
+        "#evidence",
+        "evidence/CAPABILITY_CONTEXT.md",
+        "evidence/ATTENTION_RESULT_ASSESSMENT.md",
+        "evidence/theorem-review/CHECK_SCOPE.md",
+        "evidence/theorem-review/reproducible/proofs/lean431/HeadDepthMarginBridge.lean",
+        "evidence/theorem-review/reproducible/proofs/lean431/ConstantWidthLookup.lean",
+        "evidence/theorem-review/reproducible/README.md",
+        "evidence/rc4-checks/NUMERICAL_CHECK.md",
+        "evidence/theorem-review/figures/caption.md",
+        "evidence/FORMAL_RESULT_ASSESSMENT.md",
+        "formal-subset.tar.gz",
+        "demo/depth_witness.py",
+        "demo/depth_witness_results.json",
+        "evidence/FORMAL_AUDIT.md",
+        "formal-subset/Audit.lean",
+        "docs/",
+        "demo/README.md",
+        "demo/ancestor_query_results.json",
+        "demo/ancestor_query_demo.py",
+        "evidence/DEMO_AUDIT.md",
+        "evidence/LIMITATIONS.md",
+        "evidence/MANUSCRIPT_ERRATUM_2026-12-12.md",
+        "presentation-and-query/",
+        "research/presentation-and-query.pdf",
+        "evidence/RC4_RELEASE.md",
+        "formal-subset/README.md",
+        "evidence/REPRODUCE.md",
+        "evidence/PAGE_CLAIMS.csv",
+        "evidence/PROVENANCE.json",
+        "evidence/RC3_RELEASE.md",
+        "CITATION.cff",
+        "LICENSE",
+        "evidence/CLAIM_LEDGER.csv"
+      ]
+    },
+    {
+      "name": "JavaScript-disabled fallback retains complete table and research access",
+      "status": "passed"
+    },
+    {
+      "name": "failed result fetch exposes fallback without an uncaught script error",
+      "status": "passed"
+    },
+    {
+      "name": "witness controls remain disabled until data arrives",
+      "status": "passed"
+    },
+    {
+      "name": "failed witness fetch retains static evidence and query replay",
+      "status": "passed"
+    },
+    {
+      "name": "relative paths work under the configured production subpath",
+      "status": "passed",
+      "result": {
+        "base_path": "/transformer-learning-theory/",
+        "relative_links_checked": 32
+      }
+    },
+    {
+      "name": "normal preview has no console or page errors",
+      "status": "passed"
+    },
+    {
+      "name": "launch-page rendering makes no external requests",
+      "status": "passed"
+    }
+  ],
+  "failures": [],
+  "console_errors": [],
+  "page_errors": [],
+  "external_requests": []
+}

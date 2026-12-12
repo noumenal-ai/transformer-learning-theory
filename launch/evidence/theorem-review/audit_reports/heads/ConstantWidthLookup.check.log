@@ -1,0 +1,9 @@
+HeadDepthRefinement.ConstantWidth.symmetric_model_seven {n : ℕ} {f : Cube n → Bool} {F : ℕ → Bool}
+  (hf : HeadDepth.IsSymm f F) {beta : ℝ} (hbeta : beta ≠ 0) (M : Mask n) :
+  ∃ A,
+    A.profile = [1, 1] ∧
+      (∀ (x : Cube n), 1 / 2 < (if f x = true then 1 else -1) * A.score beta M x) ∧
+        HeadDepth.Represents (A.score beta M) f
+'HeadDepthRefinement.ConstantWidth.witness_score_eq_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepthRefinement.ConstantWidth.witness_margin_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepthRefinement.ConstantWidth.symmetric_model_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

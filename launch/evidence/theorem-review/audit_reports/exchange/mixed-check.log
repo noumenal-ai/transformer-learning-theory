@@ -1,0 +1,24 @@
+'Noumenal.MixedExchange.feasible_iff' depends on axioms: [propext, choice, Quot.sound]
+'Noumenal.MixedExchange.capacity_attained' depends on axioms: [propext, choice, Quot.sound]
+'Noumenal.MixedExchange.observational_height_le' depends on axioms: [propext, choice, Quot.sound]
+'Noumenal.MixedExchange.descents_le' depends on axioms: [propext, choice, Quot.sound]
+theorem Noumenal.MixedExchange.feasible_iff : ∀ (n b W k : ℕ),
+  1 ≤ b → (Feasible n b W k ↔ k ≤ W ∧ n ≤ b ^ k - 1 + (W - k) * (b - 1)) :=
+fun n b W k hb =>
+  id
+    (Eq.mpr
+      (id
+        (congrArg (fun _a => k ≤ W ∧ _a ↔ k ≤ W ∧ n ≤ b ^ k - 1 + (W - k) * (b - 1))
+          (propext (CutExchange.feasible_iff n (Budget b W k) (budget_positive b W k hb)))))
+      (of_eq_true
+        (Eq.trans
+          (congrFun' (congrArg Iff (congrArg (And (k ≤ W)) (congrArg (LE.le n) (budget_sum b W k))))
+            (k ≤ W ∧ n ≤ b ^ k - 1 + (W - k) * (b - 1)))
+          (iff_self (k ≤ W ∧ n ≤ b ^ k - 1 + (W - k) * (b - 1))))))
+def Noumenal.MixedExchange.Feasible : ℕ → ℕ → ℕ → ℕ → Prop :=
+fun n b W k => k ≤ W ∧ CutExchange.Feasible n (Budget b W k)
+def Noumenal.MixedExchange.Budget : ℕ → (W k : ℕ) → Option (Fin (W - k)) → ℕ :=
+fun b W k x =>
+  match x with
+  | none => b ^ k
+  | some val => b

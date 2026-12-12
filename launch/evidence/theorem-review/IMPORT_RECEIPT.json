@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "checked_date": "2026-12-12",
+  "status": "PASS",
+  "review_archive": {
+    "file": "Noumenal_Theorem_Review_Package.zip",
+    "bytes": 612230,
+    "sha256": "6d0ec0bed072ea8455cd4568257dfbe413db93bec83964928e96fe3f87092174",
+    "byte_identical_copy_retained": true
+  },
+  "review_import": {
+    "original_member_files": 313,
+    "checksum_entries_verified": 312,
+    "all_imported_member_bytes_unchanged": true,
+    "source_checksum_file": "SHA256SUMS",
+    "source_checksum_file_sha256": "182fe2e470d5e28bc94c4fc7f478a800fd847c6e47b4111975702bd9f256b79c",
+    "original_document_style_preserved": true
+  },
+  "private_source_archive": {
+    "file": "Next_Theorem_Sources.zip",
+    "sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+    "all_archive_files": 1347,
+    "manifest_entries": 1345,
+    "checksum_entries": 1346,
+    "source_record_count": 1330,
+    "source_group_counts": {
+      "internal-54ab74c": 240,
+      "torchlean-lean4.29-896f651": 1090
+    },
+    "all_source_byte_and_git_blob_records_match": true,
+    "copied_to_public_evidence": false
+  },
+  "source_revisions": {
+    "internal": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+    "historical_torchlean": "896f651255b0465c25cf4446e081139b9f98f571",
+    "original_unpublished_author_worktree_identity_established": false
+  },
+  "provided_execution_records": {
+    "environment": "Separate Linux x86_64 review workspace, identified by recorded commands and toolchain receipts.",
+    "fresh_lean_execution_performed_by_this_import": false,
+    "original_builds": [
+      {
+        "version": "lean431",
+        "original_modules": 222,
+        "all_recorded_exit_codes_zero": true,
+        "all_logs_report_success": true,
+        "logs_with_preserved_warnings": [],
+        "elapsed_seconds": 1896.236
+      },
+      {
+        "version": "lean429",
+        "original_modules": 12,
+        "all_recorded_exit_codes_zero": true,
+        "all_logs_report_success": true,
+        "logs_with_preserved_warnings": [
+          "NN.Spec.Layers.SoftmaxVecCoordReadStaged"
+        ],
+        "elapsed_seconds": 57.85
+      }
+    ],
+    "audit_families": [
+      {
+        "family": "original head/depth",
+        "source": "reproducible/audits/lean431/AuditHeadDepth.lean",
+        "source_sha256": "2e118abb56de7065561e4f4be050eec85aa3e36e826ea00c49a6522c6aa6ce28",
+        "receipt": "audit_reports/heads/AuditHeadDepth.check.json",
+        "receipt_sha256": "30fd44c1bf547aa560c826cafefc667ac288d818075ae637f4d70e74ffa822c1",
+        "log": "audit_reports/heads/AuditHeadDepth.check.log",
+        "log_sha256": "8e6f626182247eb4f04aac6a152de2add54c1ddddc73598f3de7227a43497195",
+        "declarations": [
+          "HeadDepth.exists_layers_of_prog",
+          "HeadDepth.scoreRealizable_iff_prog",
+          "HeadDepth.headPerLayer_one_symm",
+          "HeadDepth.realizable_symm_two",
+          "HeadDepth.headPerLayer_symm",
+          "HeadDepth.headTotal_symm",
+          "HeadDepth.headPerLayer_parity",
+          "HeadDepth.degSign_unbounded",
+          "HeadDepth.not_realizable_parity_beta_zero",
+          "HeadDepth.lookup_score"
+        ],
+        "declaration_count": 10,
+        "exit_code": 0
+      },
+      {
+        "family": "original exchange/arithmetic",
+        "source": "reproducible/audits/lean431/AuditExchange.lean",
+        "source_sha256": "f6c1cc688def781b2d802f1c4cf6ed58e2188c989ffd30f1cc08baff739957fc",
+        "receipt": "audit_reports/exchange/exchange-check.json",
+        "receipt_sha256": "f420fdc862d6f900c7356a6d37b8f4cbe7d74cfabbeea07728c49f06e384ccdc",
+        "log": "audit_reports/exchange/exchange-check.log",
+        "log_sha256": "44a00d90478201eb7004c6dbc8acc09e15556082689c44f797864543acfe6855",
+        "declarations": [
+          "NeuralArtifacts.FiniteMonoid.exchange_height",
+          "NeuralArtifacts.Pooling.independent_height",
+          "NeuralArtifacts.CutExchange.feasible_iff",
+          "NeuralArtifacts.CoupledWidth.feasible_iff",
+          "ExchangeWitness.QLA.state_eq_aggregate",
+          "ExchangeWitness.QLA.exchange_height",
+          "ExchangeWitness.chainFeasible_iff",
+          "ExchangeWitness.QLA.descents_le",
+          "ExchangeWitness.search_depth_exact",
+          "NeuralArtifacts.GeneralWidth.boolean_independent_exact",
+          "NeuralArtifacts.GeneralWidth.boolean_coupled_exact",
+          "ExchangeWitness.saturating_volume_exact",
+          "ExchangeWitness.clamp_lawful_iff",
+          "ExchangeWitness.maxPool_capacity_optimal",
+          "ExchangeWitness.wrap_computable_iff"
+        ],
+        "declaration_count": 15,
+        "exit_code": 0
+      },
+      {
+        "family": "original ModelStore",
+        "source": "reproducible/audits/lean431/AuditModelStore.lean",
+        "source_sha256": "1eef93653732f7929a3359222d71def09acf88c42ec97c2682afdae6c1d50448",
+        "receipt": "audit_reports/modelstore_integrity/modelstore-check.json",
+        "receipt_sha256": "faa32e6199cecd9d3770a2c0dc56fcefb3a190a237265e50bb8ca992285b883f",
+        "log": "audit_reports/modelstore_integrity/modelstore-check.log",
+        "log_sha256": "2f1c3cd9878e3828fe4d53bf9f292cbc8109dee66f627705782075d1f1699d6f",
+        "declarations": [
+          "TLT.TemperedDesignLaw.modelStore_characterized",
+          "TLT.TemperedDesignLaw.fitSet_settles",
+          "TLT.TemperedDesignLaw.dials_settle",
+          "TLT.TemperedDesignLaw.abduce_settles",
+          "TLT.TemperedDesignLaw.ReflectiveTower.pooledIndex_isLeast",
+          "TLT.TemperedDesignLaw.mindChanges_le_length",
+          "TLT.TemperedDesignLaw.mindChanges_killEnum",
+          "TLT.TemperedDesignLaw.abduce_gold_identifies",
+          "TLT.TemperedDesignLaw.settlingTime",
+          "TLT.TemperedDesignLaw.limitAbduce_gold",
+          "TLT.TemperedDesignLaw.limit_event_not_prefixDetermined",
+          "TLT.TemperedDesignLaw.ReflectiveTower.pooledBehavior_killUnionExact"
+        ],
+        "declaration_count": 12,
+        "exit_code": 0
+      },
+      {
+        "family": "historical custom bridges",
+        "source": "reproducible/audits/lean429/HistoricalAudit.lean",
+        "source_sha256": "69f4a902c8f5880c679b59809bd548fc73e7539cdbf2aa92624c95f83a19ef37",
+        "receipt": "audit_reports/historical/HistoricalAudit.json",
+        "receipt_sha256": "0a5933f988e6ae56bfba4e2f75a077c950a219657f63a045003ba4ec286133c2",
+        "log": "audit_reports/historical/HistoricalAudit.log",
+        "log_sha256": "b0f93b3c0584dfade5017d0f19d0eff00609fde1b65fef4344e4fd3e0992b873",
+        "declarations": [
+          "TorchLean.Floats.IEEE754.IEEE32Exec.expField_ofBits_mkBits_of_lt",
+          "TorchLean.Floats.IEEE754.IEEE32Exec.isFinite_ofBits_mkBits_of_lt",
+          "TorchLean.Floats.IEEE754.IEEE32Exec.isFinite_roundDyadicToIEEE32_of_le",
+          "TorchLean.Staged.SoftmaxCoord.softmaxVecSpec_eq_fp32",
+          "TorchLean.Staged.SoftmaxCoord.vecGet_softmaxVecSpec_ie"
+        ],
+        "declaration_count": 5,
+        "exit_code": 0
+      },
+      {
+        "family": "new Gaussian margin",
+        "source": "reproducible/proofs/lean431/GaussianMargin.lean",
+        "source_sha256": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+        "receipt": "audit_reports/heads/GaussianMargin.check.json",
+        "receipt_sha256": "969f85f75c1735c850e312154f30487941c56f1b115ca88e61709b1ed38c60d2",
+        "log": "audit_reports/heads/GaussianMargin.check.log",
+        "log_sha256": "a779f2366ce69f94f858ae1a6f570ad759a823ed0383c11190ced59d591d5c8a",
+        "declarations": [
+          "HeadDepthRefinement.gaussian_tail_le",
+          "HeadDepthRefinement.signed_margin_of_tail",
+          "HeadDepthRefinement.gaussian_margin_two",
+          "HeadDepthRefinement.rawLookupScore_margin_two"
+        ],
+        "declaration_count": 4,
+        "exit_code": 0
+      },
+      {
+        "family": "new margin/model bridge",
+        "source": "reproducible/proofs/lean431/HeadDepthMarginBridge.lean",
+        "source_sha256": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+        "receipt": "audit_reports/heads/HeadDepthMarginBridge.check.json",
+        "receipt_sha256": "805b81f7b2d52ebed10d5616c09336e2777617136c0a17502e5632cd881fd408",
+        "log": "audit_reports/heads/HeadDepthMarginBridge.check.log",
+        "log_sha256": "b30d6fccf57243cdd0d79de250d6d4531bfec44c6d17893fff413769a879956f",
+        "declarations": [
+          "HeadDepthRefinement.lookup_program_eq_raw",
+          "HeadDepthRefinement.lookup_program_margin_two",
+          "HeadDepthRefinement.realizable_symm_two_uniform_margin"
+        ],
+        "declaration_count": 3,
+        "exit_code": 0
+      },
+      {
+        "family": "new constant-width realization",
+        "source": "reproducible/proofs/lean431/ConstantWidthLookup.lean",
+        "source_sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+        "receipt": "audit_reports/heads/ConstantWidthLookup.check.json",
+        "receipt_sha256": "c63dc8aa678a7254ce822d5b0773a89aebe3d2341d699e22bbb90f7a987f2a01",
+        "log": "audit_reports/heads/ConstantWidthLookup.check.log",
+        "log_sha256": "512f8ed80f6aecc46b72b2d6f97404e9c6016f6c739c60b7dec5dd02ac295d32",
+        "declarations": [
+          "HeadDepthRefinement.ConstantWidth.witness_score_eq_raw",
+          "HeadDepthRefinement.ConstantWidth.witness_margin_two",
+          "HeadDepthRefinement.ConstantWidth.symmetric_model_seven"
+        ],
+        "declaration_count": 3,
+        "exit_code": 0
+      },
+      {
+        "family": "new mixed-capacity corollary",
+        "source": "reproducible/proofs/lean431/MixedExchange.lean",
+        "source_sha256": "3248622931e877a567d868227bbff396947aee516914b62b4f8513db9691b98e",
+        "receipt": "audit_reports/exchange/mixed-check.json",
+        "receipt_sha256": "2519531f3096865c4518b81cef15f6537604ee973f329d1b46b05b8f5565fb2d",
+        "log": "audit_reports/exchange/mixed-check.log",
+        "log_sha256": "94ba43ccee61246d3136242163e5fe32f4821ff98d9ab2f6f2d6eddf240b8579",
+        "declarations": [
+          "Noumenal.MixedExchange.feasible_iff",
+          "Noumenal.MixedExchange.capacity_attained",
+          "Noumenal.MixedExchange.observational_height_le",
+          "Noumenal.MixedExchange.descents_le"
+        ],
+        "declaration_count": 4,
+        "exit_code": 0
+      }
+    ],
+    "selected_unique_axiom_declarations_verified": 56,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axiom_normalization": "Universe suffixes removed; printed choice resolved as Classical.choice in the source context.",
+    "not_a_full_monorepo_or_native_backend_build": true
+  },
+  "local_preparation": {
+    "source_counts": {
+      "lean431": 233,
+      "lean429": 12
+    },
+    "configurations_rehashed": 6,
+    "all_prepared_originals_match_archive": true,
+    "payload_files_rehashed": 10,
+    "fresh_lean_execution": false,
+    "fresh_experiment_execution": false,
+    "exit_code": 0,
+    "elapsed_seconds": 0.142,
+    "helper": "reproducible/reproduce.py",
+    "helper_sha256": "c1b0c8418ed3499dc828705285d401be21997fec5f174e147813687d87933c9b",
+    "plan_sha256": "2b9171cdcce49f67d6725e28f418ece326166057dcf0320d7cfb72fdea400a31",
+    "command_display": "python3 reproducible/reproduce.py prepare --sources <authorized-private-source-archive> --work <fresh-private-reproduction-work>",
+    "work_scope": "Original sources and scoped configurations prepared privately; no dependency fetch, installation, Lean compilation or experiment execution in this preparation step."
+  },
+  "new_proofs": [
+    {
+      "path": "reproducible/proofs/lean431/GaussianMargin.lean",
+      "bytes": 11912,
+      "sha256": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+      "byte_identical_to_supplied_proof": true,
+      "relationship": "New review-time downstream proof; original imported theorem source unchanged."
+    },
+    {
+      "path": "reproducible/proofs/lean431/HeadDepthMarginBridge.lean",
+      "bytes": 2589,
+      "sha256": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+      "byte_identical_to_supplied_proof": true,
+      "relationship": "New review-time downstream proof; original imported theorem source unchanged."
+    },
+    {
+      "path": "reproducible/proofs/lean431/ConstantWidthLookup.lean",
+      "bytes": 7783,
+      "sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+      "byte_identical_to_supplied_proof": true,
+      "relationship": "New review-time downstream proof; original imported theorem source unchanged."
+    },
+    {
+      "path": "reproducible/proofs/lean431/MixedExchange.lean",
+      "bytes": 5643,
+      "sha256": "3248622931e877a567d868227bbff396947aee516914b62b4f8513db9691b98e",
+      "byte_identical_to_supplied_proof": true,
+      "relationship": "New review-time downstream proof; original imported theorem source unchanged."
+    }
+  ],
+  "publication_boundary": {
+    "public_payload": "Supplied review records, four new proofs, four audit drivers, scoped configurations, source mappings and diagnostics.",
+    "excluded": "Original private source ZIP, extracted original source trees, toolchains, dependency caches and prepared work directory.",
+    "reproduction_dependency": "Full proof reproduction requires authorized access to the exact private source archive identified above. The public review bundle alone is not a complete source build.",
+    "signature_and_ownership": "Checks establish byte/blob consistency and reported execution scope, not independent authentication of the remote execution environment, private repository ownership or ancestry."
+  },
+  "not_claimed": [
+    "Fresh local re-execution of 222 or 12 original Lean modules.",
+    "Axiom audit of every declaration in either source snapshot.",
+    "A finite-precision or native/GPU certificate for the seven-coordinate matrix realization.",
+    "Historical mathematical priority, learned generalization or journal endorsement.",
+    "Regeneration or correction of the archival PDF."
+  ]
+}

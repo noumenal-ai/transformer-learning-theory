@@ -1,0 +1,1167 @@
+[
+  {
+    "path": "learning-theory/FLT_Proofs/Basic.lean",
+    "module": "FLT_Proofs.Basic",
+    "sha256": "568d62d830397bd91f12de4ad05cc1686e340fe605effcb0c0d19a8992c673b8"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Amalgamation.lean",
+    "module": "FLT_Proofs.Complexity.Amalgamation",
+    "sha256": "954d89c7aaafa4df63c8a09e52690216029f52f2269fdaf941a524c3c9bdb895"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/BorelAnalyticBridge.lean",
+    "module": "FLT_Proofs.Complexity.BorelAnalyticBridge",
+    "sha256": "f461ad49c6fec41c34651d335314ae31d851d1b1f390b25958364da60134b105"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Generalization.lean",
+    "module": "FLT_Proofs.Complexity.Generalization",
+    "sha256": "b9be50a10dd3fed23796389217899dea5d1e89759ec8878557e65edca5b3f753"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/BooleanComb.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.BooleanComb",
+    "sha256": "00a2e8979ca08922c877534da36522a7500ee182fb0b5c983df39091db27ec95"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/Dudley.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.Dudley",
+    "sha256": "d885e2660708662ebe28647a6ecf304849d09a97ccab13de05153e6d70ce1e9c"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/FiniteSauerShelah.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.FiniteSauerShelah",
+    "sha256": "644daf3bce5d4db17762857ad8c818abeeeed2030361f78ebb139a2436e47ce6"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/Finiteness.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.Finiteness",
+    "sha256": "b7231cd40312a925287901daf09271c2981dc730474a76ad345b2a6927241cf8"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/Growth.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.Growth",
+    "sha256": "30d337d72b6c6df572d138319367aef5b1974132ebfc0befac00bd77c4452793"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/GrowthMul.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.GrowthMul",
+    "sha256": "fb7cd1a2d49246768ba1507420eafd1924cfee0da5cb6b243d51b3d863c8637f"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/GrowthSauerShelah.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.GrowthSauerShelah",
+    "sha256": "0d4d70dd96fcfb9028bb6437c034c5f60157c93f380569053f811d02ebb18283"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/Monotone.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.Monotone",
+    "sha256": "8ff35515fbd605080851b07b8508b80c89e5dc59aac4a3cbf75872374cd3cf87"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/Pseudodimension.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.Pseudodimension",
+    "sha256": "78c6d38bd32c987b7ea0689017ba55da7b82610ce0fc5aee055d6abbf051678d"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/Relabel.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.Relabel",
+    "sha256": "5d5a49618b5887a5858d237f7d4e7cd724561e3ea8b6ca150b7478653fc6756f"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/ShatterCount.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.ShatterCount",
+    "sha256": "736bfa08924ddc63d5a2943e5e1bc36c39bb78aead081145c436b78dc24cf7b9"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/IndependentVC/VCFinite.lean",
+    "module": "FLT_Proofs.Complexity.IndependentVC.VCFinite",
+    "sha256": "74f3a82b4efcc2a77110271e14aef02b968351748fddddeff784bd877fc538be"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Interpolation.lean",
+    "module": "FLT_Proofs.Complexity.Interpolation",
+    "sha256": "ad5cfccd06fedad6f62fda80893bd01306fc7da41f4dcc5e00ae87636e3e4eca"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Littlestone.lean",
+    "module": "FLT_Proofs.Complexity.Littlestone",
+    "sha256": "24a6a20b1050bdedd7ceabb27c83f3a4417b70c1cce942a3cccccf047be2fefb"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Measurability.lean",
+    "module": "FLT_Proofs.Complexity.Measurability",
+    "sha256": "0874b5a20a8e0a13729a043125bbb3f4b3eb6d8500b2cfd76b9e9a30aa686d5c"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Ordinal.lean",
+    "module": "FLT_Proofs.Complexity.Ordinal",
+    "sha256": "fbec006c133421de7971138a95c080536ed89dc01b1f8308a9d2f4f2896afbb8"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Rademacher.lean",
+    "module": "FLT_Proofs.Complexity.Rademacher",
+    "sha256": "329cf11b644f9efe6aa1ed3c5285a4f0a93ff484f60cd8cf9fd3e88a6b498997"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Structures.lean",
+    "module": "FLT_Proofs.Complexity.Structures",
+    "sha256": "7e5d39c593b50bfb16dd570953ac68cd298a33d4e46cd95e82267f706e041bda"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/Symmetrization.lean",
+    "module": "FLT_Proofs.Complexity.Symmetrization",
+    "sha256": "88cfebd961872f1d0e873194a58239516fafd0334d19a42eadb15dca912e9708"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Complexity/VCDimension.lean",
+    "module": "FLT_Proofs.Complexity.VCDimension",
+    "sha256": "67d8e55208ebadabb39cb01145cd01ac60d3705e4d58652c1244729e6f52251a"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Computation.lean",
+    "module": "FLT_Proofs.Computation",
+    "sha256": "3e2fcf21cad14da8bfb126023a78b46a9032c59e92201807ad2cecc5dbe5bb86"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Criterion/Gold.lean",
+    "module": "FLT_Proofs.Criterion.Gold",
+    "sha256": "6f22736087b6a6f877957f645f404f69a2d18ce91e0828ea0e9b4525aab40feb"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Criterion/Online.lean",
+    "module": "FLT_Proofs.Criterion.Online",
+    "sha256": "4b7f973c1d42fc7b00b0d00a9cfa7d14f4e48576a306ecb138921f567e5db3e9"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Criterion/PAC.lean",
+    "module": "FLT_Proofs.Criterion.PAC",
+    "sha256": "f0c329f62970a13ebbed46f2cb7e243508edaa6c7c90c12ce02ded97a8432207"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Data.lean",
+    "module": "FLT_Proofs.Data",
+    "sha256": "6f563cc77f812f789e4f6de0e0806292492816e9fd95d1f43cbcb815d73f0783"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Learner/Active.lean",
+    "module": "FLT_Proofs.Learner.Active",
+    "sha256": "10143253fbccfed7f81ea68a5ed9f84034c6ca3c847c850a2295805e8b5b969e"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Learner/Core.lean",
+    "module": "FLT_Proofs.Learner.Core",
+    "sha256": "c332e1a36853c70bed629021ce313f8e515351aa09df456c8580f1c9467c1331"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/PureMath/AnalyticMeasurability.lean",
+    "module": "FLT_Proofs.PureMath.AnalyticMeasurability",
+    "sha256": "a26e93ca1164071579a8c02ac35cfba7eab69d264e4efb9849dbc2a358d4015f"
+  },
+  {
+    "path": "learning-theory/FLT_Proofs/Theorem/BorelAnalyticSeparation.lean",
+    "module": "FLT_Proofs.Theorem.BorelAnalyticSeparation",
+    "sha256": "2c6d4b3322961dadbacbbab1221c0320aadb293588f00a598be59f1d9bc863f2"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Boundary/BaseUpMoECascade.lean",
+    "module": "TLT_Proofs.Boundary.BaseUpMoECascade",
+    "sha256": "ad716849779561511bec87a2c15576598fb6aef509cc8fc69a47cac95edf5382"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Boundary/CascadeBorelDichotomy.lean",
+    "module": "TLT_Proofs.Boundary.CascadeBorelDichotomy",
+    "sha256": "a01cfe019094479e84426ccb37a319933d37adfce559e3ac8baa56f282b3f57f"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Boundary/CascadeNullMeasurable.lean",
+    "module": "TLT_Proofs.Boundary.CascadeNullMeasurable",
+    "sha256": "475d5a29a6ae1eeda5b4f2a68cbfc1b25ae6f25d56960028f8ad6b79a89a393b"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Bridge/Fp32/ExpConeError.lean",
+    "module": "TLT_Proofs.Bridge.Fp32.ExpConeError",
+    "sha256": "8f09cbed987f199e69f0dd95058fbc31e18ea2e2129f67e5c685d08adbab1b5b"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Bridge/Fp32/ExpExecutedValue.lean",
+    "module": "TLT_Proofs.Bridge.Fp32.ExpExecutedValue",
+    "sha256": "9eb89e2dba7962dcbcb3646223512d0ae5d046d4bab96951515748b1869fe379"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Bridge/Fp32/ExpPolynomialError.lean",
+    "module": "TLT_Proofs.Bridge.Fp32.ExpPolynomialError",
+    "sha256": "4e687338e89a67ecc866855a45eb7057622d697ac1794d28e48dc662859b36b6"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Bridge/Fp32/RelativeUlpAndSummation.lean",
+    "module": "TLT_Proofs.Bridge.Fp32.RelativeUlpAndSummation",
+    "sha256": "8db0a00eabb40ef77f40e5563a299c711fada3d2cbe82837537d06a759242293"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean",
+    "module": "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+    "sha256": "68edc7cf3493165c753bd6de248333c2dc8e9b8570e934b78541e77952020d90"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Bridge/Lipschitz/ParameterPerturbationEnvelope.lean",
+    "module": "TLT_Proofs.Bridge.Lipschitz.ParameterPerturbationEnvelope",
+    "sha256": "50126fad4ea3b396b8dd5e801683207f0079c2acb6dc1f5f98857f9e1ee59ce4"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+    "module": "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+    "sha256": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Bridge/Spec/ScaledDotProductScoreRouter.lean",
+    "module": "TLT_Proofs.Bridge.Spec.ScaledDotProductScoreRouter",
+    "sha256": "fb56d9096c093b3d7c0a50e6dd91199dbd3ac17516901d87fb62bec3ed2cb7dc"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Chaining/DudleyEntropyIntegralFiniteness.lean",
+    "module": "TLT_Proofs.Capacity.Chaining.DudleyEntropyIntegralFiniteness",
+    "sha256": "9fd68554738676cd091812958e083ef3132ae2b735619e30f8ab59c2f454ef13"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Chaining/LipschitzCoveringDischarge.lean",
+    "module": "TLT_Proofs.Capacity.Chaining.LipschitzCoveringDischarge",
+    "sha256": "1b9047000ea9fc62599c23080b231b20ce4336e25461fb1e9950fd28cf31cc64"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Chaining/MetricEntropy.lean",
+    "module": "TLT_Proofs.Capacity.Chaining.MetricEntropy",
+    "sha256": "5aa777d4e0b9c92ea3175779a5452d1d216f109bb7b930382489f4c56ff18983"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Chaining/RademacherDudleyBound.lean",
+    "module": "TLT_Proofs.Capacity.Chaining.RademacherDudleyBound",
+    "sha256": "c33591c0eeb283629f44b5859c490227abce965a0890fd0241f82bad0ee4eb1d"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Chaining/RademacherSymmetrization.lean",
+    "module": "TLT_Proofs.Capacity.Chaining.RademacherSymmetrization",
+    "sha256": "8babd9737c1c2b6e2577008eb83ba2ef8396596cfa275efea716df6cd34d36bf"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Discretization/DenseBaseChangeCapacity.lean",
+    "module": "TLT_Proofs.Capacity.Discretization.DenseBaseChangeCapacity",
+    "sha256": "1ddf450b4e8f34546e7491527c3349ec1ca258c8ad5316e2c46454752653ee48"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Discretization/DyadicNumericalBase.lean",
+    "module": "TLT_Proofs.Capacity.Discretization.DyadicNumericalBase",
+    "sha256": "d5853b536ad9e47e6e8fca720b38d6aef490a19d278fbc5ee4d86a5af881411f"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Discretization/Float32IsDyadic.lean",
+    "module": "TLT_Proofs.Capacity.Discretization.Float32IsDyadic",
+    "sha256": "9fabaf4bbb348fc993cac5aab84dacc7b548edec4452b69a3f2054c824cd957e"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/Discretization/SymmetrizationBaseInvariantBound.lean",
+    "module": "TLT_Proofs.Capacity.Discretization.SymmetrizationBaseInvariantBound",
+    "sha256": "87ed4cdff6629df53226eaf7de335773cb84ab1b27a9cfe7e85a83f43e3d4ab7"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/SubGaussianRademacher/EmpiricalRademacherDudleyBound.lean",
+    "module": "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherDudleyBound",
+    "sha256": "9a3cf90f7447b50a408bc4a3d7f99ba82f2c425f0c0f24322e3722e839e0122c"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/SubGaussianRademacher/EmpiricalRademacherIsSubGaussian.lean",
+    "module": "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherIsSubGaussian",
+    "sha256": "f3d0b30db6dac0bf3f2783b53384c7150766b81e516029a137b84b670a7a88f1"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Capacity/SubGaussianRademacher/EmpiricalRademacherProcess.lean",
+    "module": "TLT_Proofs.Capacity.SubGaussianRademacher.EmpiricalRademacherProcess",
+    "sha256": "52c1e8e8f3b6a46b23a6554580d6381a7a3782b7b5f948e8b65ee9365ce7110b"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/Characterization.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.Characterization",
+    "sha256": "66bc8caf890806cbc5a224672efaa61ad6cb1d7287976d8ed7caf6f9f62b7689"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/Compiler.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.Compiler",
+    "sha256": "51695e36cfcb90eefee2bd4dbb55ba10bcde2cd0b2a9b389cfc2c7383ba98c7d"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/CompilerOpt.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.CompilerOpt",
+    "sha256": "e15e2db8b925203b9784a2924c48cf0430fbd5bf36118b7617fcbc74fba398e9"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/Faithfulness.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.Faithfulness",
+    "sha256": "9d7902d14acd42d261b2a7a2ba051a1320a6c0a88d7d571b00e1d9feb6e9a498"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/GateGap.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.GateGap",
+    "sha256": "0c2df1ae1e7a28c230858191d12a431e947df56322082d426d958d840502c653"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/GateGapSatellites.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.GateGapSatellites",
+    "sha256": "07ae665308f1b5be82c87cd0ad3fe7eb86f5bc2a9cfa10280bbc812d42ecb7f1"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/GibbsChart.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.GibbsChart",
+    "sha256": "a5fcb6e35c0c4283e905a8a81ba87913a0c7a37481f5e3781002f6fb53928074"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/GoldSettling.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.GoldSettling",
+    "sha256": "e703de6e122e030cdb043c4ecb0abd589067631c85817bbf52eb1d4b22e311a7"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/Ladder.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.Ladder",
+    "sha256": "f96bef02fad8cd4a6e14c81dfc77b1926c000b5f94c85d5d23b70df7165c82a0"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/ModelSelectionLaw.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.ModelSelectionLaw",
+    "sha256": "e03f1f5220a1bcdbbd38ea88ca108c880a47d37cae6450203d5191dbc94eb818"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/Omega.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.Omega",
+    "sha256": "73fbf109972b7883e4a48ebfdae3ef98e61ab5eeb8ffe08e855a98a313984583"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/VersionSpace.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.VersionSpace",
+    "sha256": "3eb24a31af1971e3f90b46da50be97fa65b3a10528aae087630f7283c423bdf3"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/WidthLaw.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.WidthLaw",
+    "sha256": "d6a988396e839b62b84de6816c02d4e8ea84855ce96d5b2222ffcf7e46eb45e9"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Machine/WidthLawSatellites.lean",
+    "module": "TLT_Proofs.ModelStore.Machine.WidthLawSatellites",
+    "sha256": "6266320f3f543edce771f4084563f5b456fc72448a91b98bc5e11922bd20effb"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Witness/Closure.lean",
+    "module": "TLT_Proofs.ModelStore.Witness.Closure",
+    "sha256": "d6b90cfa8c626313cb50aebdc93491f1ff5f5916e3d3bec764b43e06bd622d31"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Witness/Forest.lean",
+    "module": "TLT_Proofs.ModelStore.Witness.Forest",
+    "sha256": "ef9700700582e80b80a107ccabf151e7ef36a8dcb202615a957394db5b33f47d"
+  },
+  {
+    "path": "transformers/TLT_Proofs/ModelStore/Witness/Generator.lean",
+    "module": "TLT_Proofs.ModelStore.Witness.Generator",
+    "sha256": "328a8e70c4c51b176153d55cd821b663efe9ca6e8cecdfc0169e83cab3f8ec22"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Routing/MeasurableScoreRouting.lean",
+    "module": "TLT_Proofs.Routing.MeasurableScoreRouting",
+    "sha256": "9f0f8584a1ca23fb1c1b9131603c87a87d55fdf404a295829047b5dd4e816d2d"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Routing/SymbolOpcountCapacity.lean",
+    "module": "TLT_Proofs.Routing.SymbolOpcountCapacity",
+    "sha256": "e242de5551d5edcf7c24fca198cb11d56ac6c33b51c2ea94f68f1bfaa4730622"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Strictness/AttentionNonBorelWitness.lean",
+    "module": "TLT_Proofs.Strictness.AttentionNonBorelWitness",
+    "sha256": "b2ada5b2e7a36ce8576ee29eb9f128abcee623869e03265d3b970367971aad53"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Tame/FiniteCellRouter.lean",
+    "module": "TLT_Proofs.Tame.FiniteCellRouter",
+    "sha256": "61dd4c461acbdaf91e6cca677e3162cb6c60d70086de97aa491fbfb36792c6dc"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Tame/SigmaCompactParam.lean",
+    "module": "TLT_Proofs.Tame.SigmaCompactParam",
+    "sha256": "215fcd7cb52e04b595bd591723417e489833817f22cf2dfdc1598db114d87019"
+  },
+  {
+    "path": "transformers/TLT_Proofs/Tame/SingletonBadEventBorel.lean",
+    "module": "TLT_Proofs.Tame.SingletonBadEventBorel",
+    "sha256": "f1dac319aa076eed53119ab1c0ff034ad34b2e0dd3346069f84fdf246efee867"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/ArrangementVC.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.ArrangementVC",
+    "sha256": "d6f526a09b304c292f0128315117e9f4e38935e5e5b82e0f55145982f96c8ad3"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/CascadePolyFunctor.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.CascadePolyFunctor",
+    "sha256": "80584f9fbac2206410a1e7d717954e19fdfb5f76a7c857ae4528a156055abd3a"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/CertificateAssembly.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.CertificateAssembly",
+    "sha256": "4c586007bc6e03ff0538721acf49ebfdf968c30cfc5ac2724c6870a3c1d87dd0"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/CertificateReal.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.CertificateReal",
+    "sha256": "e54bb0503a14c14780a6c2c5627d742f3106f79668369ff04515cc77ace7736e"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/Conjectures.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.Conjectures",
+    "sha256": "21cf623008bcd0ef2aa361a161ffc602adf2b58f325ef4770fa3e979b16758cd"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/DecisionCascade.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.DecisionCascade",
+    "sha256": "d28776a0d1b9b06c8f40a551ca3a1f30074e0297d2162c956bd7f8c6d94accd5"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/ExpressivityLattice.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.ExpressivityLattice",
+    "sha256": "1d8b56f4e7e6618ae40df8d78c64b4afc7951fdda24560216cc0f63b01e09576"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/GapIdentification.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.GapIdentification",
+    "sha256": "2572cad0483f2f3c34de9ca0505f1e526e36d93528e877f05b6eec10b2eaf080"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/HardCertDischarge.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.HardCertDischarge",
+    "sha256": "15bdfea4261d7260b5989e6a4ec9afe911b6cb1386556eafe29907e9680f561b"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/HardeningEnvelope.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.HardeningEnvelope",
+    "sha256": "43a6058ce6bb376288e8ab8302157bfd0b3a9ffbeae2f207df0cfda1bcf7e56e"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/LeakageLaw.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.LeakageLaw",
+    "sha256": "ee0a6f5abe44c08a757fab562a13687c2c15acdaeb1cc50781bd999c2282f49f"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/LiteralAttentionTempered.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.LiteralAttentionTempered",
+    "sha256": "739c9380febd6c00931c91047cbc5590a8e84bc51228d1a8196971b9bd064331"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/MixtureCapacityDudley.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.MixtureCapacityDudley",
+    "sha256": "d8f91c4fc7a23a2778eb99464154dcef222b4babe4ed8b6010cbcce07ea9681a"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/MixtureLayer.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.MixtureLayer",
+    "sha256": "321e026ace403dad6fee725c39864f902b787d3b45d05731ae9cddfacd8b7862"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/MixtureLipschitz.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.MixtureLipschitz",
+    "sha256": "345fba2892f142d2d5f118e3b606e54ec05dde107bbfddf3e105d192382d82d9"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/MixtureOutput.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.MixtureOutput",
+    "sha256": "d3736388096bb506a39da3cd99f5c14d2d668c3e698909b50a5962589c4a0564"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/MixtureParamLayer.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.MixtureParamLayer",
+    "sha256": "40825465cf7ad19b5691fa8f9b82041be21399a0ae8658a861a0cd561ecc9ad9"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/MuxHierarchy.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.MuxHierarchy",
+    "sha256": "ba5f3415cc6a2b821a73fcf069af8ee5a888c93f5f88826147efb41ba122bde2"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/RiskDecomposition.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.RiskDecomposition",
+    "sha256": "86c987438cd7cdbfe52c8c4ed73ae899cda797a4a0fbec0f59bf2f9ae665a65f"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/RootContractInhabitation.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.RootContractInhabitation",
+    "sha256": "a8924fac90c31b0654896c7b5b51885e1f136829c1e7c99dc76013a526f06c83"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/RouteFactoredLoss.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.RouteFactoredLoss",
+    "sha256": "008edd8ad5c8785f923ece0f3a79c2642d62fe4005decf87632f5970ef5dbfbd"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/SmoothCertDischarge.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.SmoothCertDischarge",
+    "sha256": "a60b0f8066bfce0aac879b838572bc50d18cbf88e33f355de34a43f0ed406e26"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/Stability.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.Stability",
+    "sha256": "d95b0579ba57fa639c1e4ddf4a8e86826e0b6823db248c15131a16234159d6a5"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/SymbolCapacity.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.SymbolCapacity",
+    "sha256": "8e2fada3996e61d3d62a1e49bf524ef78abe551526bdccedf6a5385cd2eb8e7b"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/SymbolChannel.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.SymbolChannel",
+    "sha256": "15c045c434b616b0313302c0d64f7e8b2a27b2898edc36311565d4dbea2cdbbd"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/SymbolRouteGenGap.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.SymbolRouteGenGap",
+    "sha256": "ff52ba312e713023bad8dd1c0a0693d46e8a3830bb4ff1612ff0f1ab8133d3a9"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/TemperedDesignLawRoot_v2_3_nonvacuous.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.TemperedDesignLawRoot_v2_3_nonvacuous",
+    "sha256": "85162fcf95a5a0416040a506add99f6e75db2aeba2b861574d8b6126760392ca"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/TemperedFloatCone.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.TemperedFloatCone",
+    "sha256": "3fb505b632fdacf81ed0605475988fc24e5675da16afa7a8fd06d3eac0c366ad"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/TwoCertificateCrossover.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.TwoCertificateCrossover",
+    "sha256": "b44a2cb65f1c297c35128cc0c23a31898e3dfab55d598d4d0e39af61a9ca3ac0"
+  },
+  {
+    "path": "transformers/TLT_Proofs/TemperedDesignLaw/TwoLedger.lean",
+    "module": "TLT_Proofs.TemperedDesignLaw.TwoLedger",
+    "sha256": "d5071190d80fbae4eeea98ca4353a2c54475123a3a124b7e1a04f8bf03533591"
+  },
+  {
+    "path": "measurements/ZPM/MeasureTheory/AnalyticMeasurability/NullMeasurable.lean",
+    "module": "ZPM.MeasureTheory.AnalyticMeasurability.NullMeasurable",
+    "sha256": "3600e795b7451031aa5b6513f22e8d0512890dae8d313313fd8010f683f7c478"
+  },
+  {
+    "path": "measurements/ZPM/MeasureTheory/ChoquetCapacity/AnalyticCompactCap.lean",
+    "module": "ZPM.MeasureTheory.ChoquetCapacity.AnalyticCompactCap",
+    "sha256": "881f8cab03f19854bbf4d8ba9cf6725016e5e8f9da136b98f0c3a6154187b50e"
+  },
+  {
+    "path": "measurements/ZPM/MeasureTheory/ChoquetCapacity/Capacitability.lean",
+    "module": "ZPM.MeasureTheory.ChoquetCapacity.Capacitability",
+    "sha256": "50f6003348c870b99414ce3eb200a8ba6558f4e77ce4c839921d7bc21117f334"
+  },
+  {
+    "path": "measurements/ZPM/MeasureTheory/ChoquetCapacity/CylinderMachinery.lean",
+    "module": "ZPM.MeasureTheory.ChoquetCapacity.CylinderMachinery",
+    "sha256": "6bede409a90126b955c02fab6146656def0ae5c976c5c3881126d5ab9e76d414"
+  },
+  {
+    "path": "measurements/ZPM/MeasureTheory/ChoquetCapacity/Def.lean",
+    "module": "ZPM.MeasureTheory.ChoquetCapacity.Def",
+    "sha256": "11191f777c3bf4b8cb204038e73d93976515065b5d301a0f2e4f3944f90109dc"
+  },
+  {
+    "path": "measurements/ZPM/Probability/Exchangeability/Basic.lean",
+    "module": "ZPM.Probability.Exchangeability.Basic",
+    "sha256": "67a5b25c748d8bbd29f8c4c0915de3cc302b13426dd68f953ff4f136af47ca89"
+  },
+  {
+    "path": "measurements/ZPM/Probability/Exchangeability/DoubleSample.lean",
+    "module": "ZPM.Probability.Exchangeability.DoubleSample",
+    "sha256": "7dc0290dbf8bd410eb250d0d260938071ead6cdf6380953873e60044f91b0225"
+  },
+  {
+    "path": "measurements/ZPM/Probability/Exchangeability/SplitMeasure.lean",
+    "module": "ZPM.Probability.Exchangeability.SplitMeasure",
+    "sha256": "78d98e0a2080be4f325c7501a279a58444372800c2980f72a0bd0042713b82c3"
+  },
+  {
+    "path": "measurements/ZPM/Probability/Exchangeability/ValidSplit.lean",
+    "module": "ZPM.Probability.Exchangeability.ValidSplit",
+    "sha256": "56e92afaa7d7c870123ef2bac853fa8387fd0a632ad5174d393ada31415b4b3d"
+  },
+  {
+    "path": "statistics/SLT/Chaining.lean",
+    "module": "SLT.Chaining",
+    "sha256": "43a43ce36e62d3a96fdbbc18b76ff818b0a54eef709ecca0420a9bfcbe6289d0"
+  },
+  {
+    "path": "statistics/SLT/CoveringNumber.lean",
+    "module": "SLT.CoveringNumber",
+    "sha256": "0aba3dd36dbe361dbcf32afd7d68dba52cbc5e75a4b81d09f654c5d6ea28a6b9"
+  },
+  {
+    "path": "statistics/SLT/Dudley.lean",
+    "module": "SLT.Dudley",
+    "sha256": "f94fe6377d5f642282780e85c33b5af6dac97bd799fbec6bdc9efe5f5b984118"
+  },
+  {
+    "path": "statistics/SLT/MeasureInfrastructure.lean",
+    "module": "SLT.MeasureInfrastructure",
+    "sha256": "7e95c4b4c7cd48b8201a556fdb4d2285be35d34f7baf44094f5b471385e7ef91"
+  },
+  {
+    "path": "statistics/SLT/MetricEntropy.lean",
+    "module": "SLT.MetricEntropy",
+    "sha256": "71323ab0c75e711cfe378587e7d6738258b0f86cf4df3dfa81cb9a5b8ceebb0d"
+  },
+  {
+    "path": "statistics/SLT/SeparableSpaceSup.lean",
+    "module": "SLT.SeparableSpaceSup",
+    "sha256": "5da74501f18bbdd0d2cd9df728b613fd4b6c9f5d8ad7410e755273eb05f3140f"
+  },
+  {
+    "path": "statistics/SLT/SubGaussian.lean",
+    "module": "SLT.SubGaussian",
+    "sha256": "014ea18363c2d8fe4d4ba6690ad59fd4fc906dee6e54e2d6caa76c42c3f3ef3c"
+  },
+  {
+    "path": "cslib/Cslib/Foundations/Lint/Basic.lean",
+    "module": "Cslib.Foundations.Lint.Basic",
+    "sha256": "bf91c4decf90b9790541e486c76621bca2bbd72ee139740e118fdfc9ef2fda7a"
+  },
+  {
+    "path": "cslib/Cslib/Init.lean",
+    "module": "Cslib.Init",
+    "sha256": "ab3bdd2c37038fac413d05a67b4892737f538915f35992a2782e116c71bed7bc"
+  },
+  {
+    "path": "cslib/Cslib/MachineLearning/PACLearning/Defs.lean",
+    "module": "Cslib.MachineLearning.PACLearning.Defs",
+    "sha256": "3228b6da41101cf09ab603211e71c5761f30e0cb547a5d11fd5c849caac078b2"
+  },
+  {
+    "path": "cslib/Cslib/MachineLearning/PACLearning/VersionSpace.lean",
+    "module": "Cslib.MachineLearning.PACLearning.VersionSpace",
+    "sha256": "1903eed949c28e47f74ce2aff77e21cc29e4d0a18e99afb500b054ccf933e738"
+  },
+  {
+    "path": "cslib/Cslib/MachineLearning/PACLearning/VersionSpaceLattice.lean",
+    "module": "Cslib.MachineLearning.PACLearning.VersionSpaceLattice",
+    "sha256": "998b3e9ccd4aa473d79496e2708c5afa5cecbb5bbfcef9bcc859d1ab31189a47"
+  },
+  {
+    "path": "neural-networks/NN/Floats/FP32/Core.lean",
+    "module": "NN.Floats.FP32.Core",
+    "sha256": "c5e9d51fb320fe0809f3fdbf4f532e9244f7ef226a306c12001c5fbfd4b6f324"
+  },
+  {
+    "path": "neural-networks/NN/Floats/FP32/Error.lean",
+    "module": "NN.Floats.FP32.Error",
+    "sha256": "56d1b69e3a4786f54bedc2fb67ac7e23d045e7804c00b3fde092dc08b6091f1c"
+  },
+  {
+    "path": "neural-networks/NN/Floats/FP32/Notation.lean",
+    "module": "NN.Floats.FP32.Notation",
+    "sha256": "c8d42fd81e5c84a0159e0d4ba19a063aff943b7e2387ee9be929277daadddd74"
+  },
+  {
+    "path": "neural-networks/NN/Floats/FP32/RuntimeApprox.lean",
+    "module": "NN.Floats.FP32.RuntimeApprox",
+    "sha256": "3f1d4e489859ba5befb45ab045eb8174fac9b14650eff13db14cd88b04825ccf"
+  },
+  {
+    "path": "neural-networks/NN/Floats/FP32.lean",
+    "module": "NN.Floats.FP32",
+    "sha256": "2b21fae15475c29717962fb299338dfbc0397017c788bf02c3c572e7ee3c5893"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeERealTotal.lean",
+    "module": "NN.Floats.IEEEExec.BridgeERealTotal",
+    "sha256": "e19a7a885950f887f2fa5c41692970d423c222f31fd8cc1056f2babe8f932d91"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32/Compare.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32.Compare",
+    "sha256": "0b69a95e83dcf52f2919d0d513a56327000c1b8f39a62671294372881a0735dd"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32/Core.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32.Core",
+    "sha256": "41e808522032eef9b5da41e5718c32105fe831720a3524d9a9913d23c0a6e530"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32/DyadicRounding.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32.DyadicRounding",
+    "sha256": "983fa1d2ca6a9cc8985ed56a251406e1e9a14c8b5bcb2af107f7d6557376c96e"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32/NearestEven.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32.NearestEven",
+    "sha256": "837ee70fb1993f00279e5c75e64f168c050d0ed9f1322836ebd34ed33544aba6"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32/Ops.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32.Ops",
+    "sha256": "9e1f33bfb60ff38e18eca98fcfafa8b9583b575bdd24e961875ecb20181b1fde"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32/RatBounds.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32.RatBounds",
+    "sha256": "87e122c9868f1dc420a59272587dbd94108021d85a83cf56f59557db7beccd9c"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32/RoundDyadic.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32.RoundDyadic",
+    "sha256": "0c43ec337550f93496c3e84b4f6c1d15677ed87d94cee215ba586ba692be0412"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32/RoundRat.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32.RoundRat",
+    "sha256": "4571bd00779dac4e5b2be5d75a7316984efba79f08b8c44cbcc656ddac065590"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32",
+    "sha256": "2621ef21d83c8f8fad961c67ca7c508cc49764b12cbbf3027b960a6a6fe11353"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/BridgeFP32Total.lean",
+    "module": "NN.Floats.IEEEExec.BridgeFP32Total",
+    "sha256": "9b87186655f333982296151bc2ded9f43da1e8eb371e263590888751ed436db8"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/DirectedRoundingSoundness/Positive.lean",
+    "module": "NN.Floats.IEEEExec.DirectedRoundingSoundness.Positive",
+    "sha256": "87712ea65c2199746ec25c70c785a3c5c69c255ab50fdbc405997e4ab9b68100"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/DirectedRoundingSoundness/SignedOps.lean",
+    "module": "NN.Floats.IEEEExec.DirectedRoundingSoundness.SignedOps",
+    "sha256": "a53fb3c90cb272e50fc0f101e0adea22bf154a9bcebde8d007ce28d9a1fd6902"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/DirectedRoundingSoundness.lean",
+    "module": "NN.Floats.IEEEExec.DirectedRoundingSoundness",
+    "sha256": "78c9dc0bb3d320afec1dc81f2723860f7e53a5521d42e045762fe61422e3817b"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/ERealSemantics.lean",
+    "module": "NN.Floats.IEEEExec.ERealSemantics",
+    "sha256": "cbb749742a70cde017979d70dad27d633514754b3089612dd3a2815b103dbd89"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/ErrorBounds.lean",
+    "module": "NN.Floats.IEEEExec.ErrorBounds",
+    "sha256": "56639a41bc346a39946444bb1214f58c5d7c67da0622b25ef1e46c1c18455354"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Exec32/Arithmetic.lean",
+    "module": "NN.Floats.IEEEExec.Exec32.Arithmetic",
+    "sha256": "7eee3e69a0a3a08a95a2328d281d7c2325b4f9e4a48ba0ffe60b82e1b1f9080b"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Exec32/Compare.lean",
+    "module": "NN.Floats.IEEEExec.Exec32.Compare",
+    "sha256": "c1e2106077bc5c3d83fcb3c2166e43322a621475e39496d51c812e0e757d9473"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Exec32/Core.lean",
+    "module": "NN.Floats.IEEEExec.Exec32.Core",
+    "sha256": "010fe409ab28402a7e73ca7e96a924606229610befe70f5907bc6b72b67a626c"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Exec32/Directed.lean",
+    "module": "NN.Floats.IEEEExec.Exec32.Directed",
+    "sha256": "2c777e5bbf61f259c5a0bdb83165f4b711c4340880f850ddf6d47e6cf7b64bfe"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Exec32/Dyadic.lean",
+    "module": "NN.Floats.IEEEExec.Exec32.Dyadic",
+    "sha256": "cec4afbbc54c1a5d2d6633fff70124efc2d5aff1052ccf47df11750dce656121"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Exec32/Instances.lean",
+    "module": "NN.Floats.IEEEExec.Exec32.Instances",
+    "sha256": "e0faf39e5619b4bcf323b36f8fa09b145306a7668191ecbaedd3ae37c5d1aec5"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Exec32/Transcendentals.lean",
+    "module": "NN.Floats.IEEEExec.Exec32.Transcendentals",
+    "sha256": "26c1bb56bb8258ac749941934a61c8b5c30352b1f5267cf38c8bef8b682f5ce2"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Exec32.lean",
+    "module": "NN.Floats.IEEEExec.Exec32",
+    "sha256": "be1033d2c16530a0679925108165467d61205ba667a19d0ab1b563b9db521e6e"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/MkBitsToDyadic.lean",
+    "module": "NN.Floats.IEEEExec.MkBitsToDyadic",
+    "sha256": "5e9942e9a532696eab7874d098ab80abf7ad9bb4d64bcf79f3f9ba7b3f705ba6"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/MkBitsToReal.lean",
+    "module": "NN.Floats.IEEEExec.MkBitsToReal",
+    "sha256": "0eb65af7586b4954658056d3a2ebde1af3c32759baf80f6561d5ba59f88f9613"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/NatLemmas.lean",
+    "module": "NN.Floats.IEEEExec.NatLemmas",
+    "sha256": "f187c808d4cb9b5da5eeb3387300e922a1cc6afb2f762c83e1522a5b1733a5d7"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/Negation.lean",
+    "module": "NN.Floats.IEEEExec.Negation",
+    "sha256": "7d7e02928e5e608e965a5a547ed3ee3da19662186f91705d669238dba069afae"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/RatScaling.lean",
+    "module": "NN.Floats.IEEEExec.RatScaling",
+    "sha256": "445acb5af43ebaaf472dd9c6ecac258b9a9fa30e3b452cf22b39b10f16eb00b9"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/RealSemantics.lean",
+    "module": "NN.Floats.IEEEExec.RealSemantics",
+    "sha256": "30ae3308aa9892f708ec4e50a546d9b42d2fb8f4746620be8409f86a6d931efa"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/RoundShiftRightEven.lean",
+    "module": "NN.Floats.IEEEExec.RoundShiftRightEven",
+    "sha256": "8657654990a4c4518fb7a54907e59a82da848f83414aa84cb6de564f779817a6"
+  },
+  {
+    "path": "neural-networks/NN/Floats/IEEEExec/SpecialRules.lean",
+    "module": "NN.Floats.IEEEExec.SpecialRules",
+    "sha256": "2850236b3f5e2c9bc40bc25056a9b3a4dbdd5d038bd6edd842ea2d4cb8711547"
+  },
+  {
+    "path": "neural-networks/NN/Floats/NeuralFloat/Core.lean",
+    "module": "NN.Floats.NeuralFloat.Core",
+    "sha256": "299499afa026f58cd77b7d7d180bb9ceb5c0721f1d7be303f1943ab7dcd63881"
+  },
+  {
+    "path": "neural-networks/NN/Floats/NeuralFloat/Formats.lean",
+    "module": "NN.Floats.NeuralFloat.Formats",
+    "sha256": "49967fc2ec8caae739e72c0eb4bf37b7f7c224b5b6fc8258ef661da8662b8171"
+  },
+  {
+    "path": "neural-networks/NN/Floats/NeuralFloat/Metadata.lean",
+    "module": "NN.Floats.NeuralFloat.Metadata",
+    "sha256": "3fc5d681eba50be44d2be5a760615f7e882680e3d0f46685a513854bf799d33f"
+  },
+  {
+    "path": "neural-networks/NN/Floats/NeuralFloat/NF.lean",
+    "module": "NN.Floats.NeuralFloat.NF",
+    "sha256": "d70e861add2e34a37d62f79e120c0d879bf9f076b4b7118cabdc592a3a275750"
+  },
+  {
+    "path": "neural-networks/NN/Floats/NeuralFloat/Rounding.lean",
+    "module": "NN.Floats.NeuralFloat.Rounding",
+    "sha256": "313c07ed686152738aab39526d573091c883437670219a581200cb1bbc969a31"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/RuntimeApprox/Core/Tolerance.lean",
+    "module": "NN.Proofs.RuntimeApprox.Core.Tolerance",
+    "sha256": "a54a657da9f3b0e85613d3bf1fcfae984b7dd8ecc77d2d0dee36672f4b3abcb7"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/Tensor/Algebra.lean",
+    "module": "NN.Proofs.Tensor.Algebra",
+    "sha256": "a2dc941bc0b3c027642c88f7cee5dcf0605c78b3bb9b05ff06eda21719516165"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/Tensor/Basic/Algebra.lean",
+    "module": "NN.Proofs.Tensor.Basic.Algebra",
+    "sha256": "96b4272aaff305041ecfef3ada8033c44d8ff991ad8430c7e523a55769884fe0"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/Tensor/Basic/BoundsNorms.lean",
+    "module": "NN.Proofs.Tensor.Basic.BoundsNorms",
+    "sha256": "cab2694633f47399699fd5bfb3d516f3fbf9d51bcd4715e6b90f8ef05683e583"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/Tensor/Basic/Core.lean",
+    "module": "NN.Proofs.Tensor.Basic.Core",
+    "sha256": "7b926c1ece5608d6c9fef2a6f469f76f0874dfa3bf03e3b010c4104665c7456b"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/Tensor/Basic/Folds.lean",
+    "module": "NN.Proofs.Tensor.Basic.Folds",
+    "sha256": "e86c0001f37c0b902feca308214fc61b283b6e3bd9176df28bdb896aa9c07085"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/Tensor/Basic/LinearAlgebra.lean",
+    "module": "NN.Proofs.Tensor.Basic.LinearAlgebra",
+    "sha256": "fcd49f5642c8a833c3c29e1122f1146309c2e5bda04a912334550758044e58b5"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/Tensor/Basic.lean",
+    "module": "NN.Proofs.Tensor.Basic",
+    "sha256": "d3b846ec9099f7cc5084fbbf44e271cd29e938719082b47d409e1e502f2e95d0"
+  },
+  {
+    "path": "neural-networks/NN/Proofs/Utils/List.lean",
+    "module": "NN.Proofs.Utils.List",
+    "sha256": "31e1d874621803e77a037fc931b36b786bf4f00943eadd767db3e869a2b9e6bb"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/Context.lean",
+    "module": "NN.Spec.Core.Context",
+    "sha256": "479d3f4767a7154ab43dc5d5643c77da3add74521a5d0e2335f79e3982178ace"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/Shape.lean",
+    "module": "NN.Spec.Core.Shape",
+    "sha256": "0ca9cbdcf5951d107ba9077b0f0062b63215680319b088356ae21b2010fff37f"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/Tensor/API.lean",
+    "module": "NN.Spec.Core.Tensor.API",
+    "sha256": "c5928936660569442a755925d7f78ed88c2d8ff8be06d494a1d3a159805a7d85"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/Tensor/Constructors.lean",
+    "module": "NN.Spec.Core.Tensor.Constructors",
+    "sha256": "72fac7829bc64a4c7133b4072a5531cee3e65443c09e17667289ad1bf0b9b10d"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/Tensor/Core.lean",
+    "module": "NN.Spec.Core.Tensor.Core",
+    "sha256": "ea89406428db7d07a79e182fafa5d92651f165c84f396716c8ad2de41c3c6f75"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/Tensor/Linalg.lean",
+    "module": "NN.Spec.Core.Tensor.Linalg",
+    "sha256": "8b3a86040bb907604afb0d62eaec4703133169d297c36abc5355d6760e0e5439"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/Tensor/Vec.lean",
+    "module": "NN.Spec.Core.Tensor.Vec",
+    "sha256": "0c1e1c71a467151c11ada33854bd50879742aec73999e0ec76c1be7289a8cff7"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/Tensor.lean",
+    "module": "NN.Spec.Core.Tensor",
+    "sha256": "fece361c5eb4aeed802dbc2d94f0eef700c536303ca08e9a8c77fc54f5473f2a"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/TensorOps.lean",
+    "module": "NN.Spec.Core.TensorOps",
+    "sha256": "7f3ac67ac0c699fb7d7ff1aab4023163d84b336345b203d1a428dd9f1d2e3e2d"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/TensorReductionShape/Broadcasting.lean",
+    "module": "NN.Spec.Core.TensorReductionShape.Broadcasting",
+    "sha256": "eae7d4e8e7512ce814a6cacf47b7f865522219cd3813839d6e84ddc6890b886d"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/TensorReductionShape/ConcatSlice.lean",
+    "module": "NN.Spec.Core.TensorReductionShape.ConcatSlice",
+    "sha256": "49a86ab80ad32d89e2d0a1ae48b32afc827bfdfdeaeefa4c2c7c96d998e935fe"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/TensorReductionShape/LinearAlgebra.lean",
+    "module": "NN.Spec.Core.TensorReductionShape.LinearAlgebra",
+    "sha256": "188d38b0dcd15846465d8ec49f5bafd5c8a09ea7101974439f3b346bd099acf7"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/TensorReductionShape/Reductions.lean",
+    "module": "NN.Spec.Core.TensorReductionShape.Reductions",
+    "sha256": "e13a1d475f3b5b11a46bcdf84ada266debe20c5747b782e6c374383289c69c4a"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/TensorReductionShape/ShapeChange.lean",
+    "module": "NN.Spec.Core.TensorReductionShape.ShapeChange",
+    "sha256": "e02f1e629525443ba98fa2200163921b7f89bee83fdfdb280dc63050e43bb193"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Core/TensorReductionShape.lean",
+    "module": "NN.Spec.Core.TensorReductionShape",
+    "sha256": "9f927c0b8e2b3aee8ec043abf87a2e90bedc23cc3a3a6b4a1494685239c86d02"
+  },
+  {
+    "path": "neural-networks/NN/Spec/Floats/RoundFinitenessStaged.lean",
+    "module": "NN.Spec.Floats.RoundFinitenessStaged",
+    "sha256": "f619f6c228d833e4f97c82c4f6196d0c9eaabef4d34897eae3e12aae57a0aeaf"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Attention.lean",
+    "module": "NeuralArtifacts.Attention",
+    "sha256": "47576a1d26969fde2e02dd3d954bab615210c9452c2699b4b0d077d5f13d3696"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Congruence.lean",
+    "module": "NeuralArtifacts.Congruence",
+    "sha256": "bf6f2b1dd413c51f527d4f1d6f5d3b283943c73979203da05edf650dd56de208"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/CoupledWidth.lean",
+    "module": "NeuralArtifacts.CoupledWidth",
+    "sha256": "12eb360fa64d1e21f8791b1483c54a9f3438238c6a71ef809c3efb9f7ea4eb74"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/CutExchange.lean",
+    "module": "NeuralArtifacts.CutExchange",
+    "sha256": "f4c68b3e1aef012edbaf5cdee0e9b240da356525309c3c631492bc56f3106e22"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Extraction.lean",
+    "module": "NeuralArtifacts.Extraction",
+    "sha256": "e7ff3b5756378680ff631d9fe79915bf4d85f1e5e845b2add6520387ba0b413a"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/FiniteMonoid.lean",
+    "module": "NeuralArtifacts.FiniteMonoid",
+    "sha256": "75e05fdea9f09001d5093b88e69693372d527814f049e09826d7d0fec96db63d"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/FiniteOrder.lean",
+    "module": "NeuralArtifacts.FiniteOrder",
+    "sha256": "a2359e1658b22270217824c0c94af27ec6e3eb38367309c17ca31b4d80dc92cb"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/GeneralWidth.lean",
+    "module": "NeuralArtifacts.GeneralWidth",
+    "sha256": "4ec9d7c784b037287a3def889b89e0d22bb3784f79286bbb612eeddc607d41fe"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Hardening.lean",
+    "module": "NeuralArtifacts.Hardening",
+    "sha256": "5fda74ef4e9cbd3b49d793e1891e0b3c99109bcf6947d0d737d4cdba295a5870"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Inference.lean",
+    "module": "NeuralArtifacts.Inference",
+    "sha256": "0cd1fbbb57d691e4cfca0b2c496bd182b502dba3889bd4897cda57a9422f0d88"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Information.lean",
+    "module": "NeuralArtifacts.Information",
+    "sha256": "effd765c0e93783f3a1e087c6fdafbc72f328fa59fe4e104b0df75982fb927b0"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/MindChange.lean",
+    "module": "NeuralArtifacts.MindChange",
+    "sha256": "12ce885b6f93f0a8874fb838a8ae9014c273fabdf2563ac98586f97cf10eab7f"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Observation.lean",
+    "module": "NeuralArtifacts.Observation",
+    "sha256": "14ec0eac57f926a043c26ffd6fa4cc584749628ef52c1bfe5b3a5a261e110088"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/OperationalMeet.lean",
+    "module": "NeuralArtifacts.OperationalMeet",
+    "sha256": "7a4e1db1def9e7ff5f66a08abbd584a4a20ebe76d5d3f7b25c669b12ea5ad56f"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Policy.lean",
+    "module": "NeuralArtifacts.Policy",
+    "sha256": "821e037498666ab3c736b7ca806e1ba55b2b9efa987f241496f67e0f2ae80e7b"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Pooling.lean",
+    "module": "NeuralArtifacts.Pooling",
+    "sha256": "a684f597ab843522cbffab0e65904192552890b4a94562e69107a420ed0a53a9"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Prelude.lean",
+    "module": "NeuralArtifacts.Prelude",
+    "sha256": "8481a4a4d7f3f9587f134dc06f804b9a14e90fa12e10a79e827fa302448a7819"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Queries.lean",
+    "module": "NeuralArtifacts.Queries",
+    "sha256": "142423f276e87cd99a8db7fe22b846f66d0ca38a490b12bcfa68f0c1e2baf131"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/ReLU.lean",
+    "module": "NeuralArtifacts.ReLU",
+    "sha256": "23e2d96cf58de341e8d94b9c008489b723022a3edb9b42f3547cbd7aaa518c6d"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/Realizations.lean",
+    "module": "NeuralArtifacts.Realizations",
+    "sha256": "d65365cc1625a0c1f2d62e0291297609fce0246a623e878df843f3634c4fad93"
+  },
+  {
+    "path": "neural-artifacts/NeuralArtifacts/ResidualChain.lean",
+    "module": "NeuralArtifacts.ResidualChain",
+    "sha256": "a5bf770a0d5837862c2e1b76fb6d8f57ebec8c0c376deb1e618a86ec21610323"
+  },
+  {
+    "path": "transformer-program/head-depth/HeadDepth/DepthAxis.lean",
+    "module": "HeadDepth.DepthAxis",
+    "sha256": "ad02977d814f55dd0a0f8cd1606c6d0d17028cb043ef42b2afd27a535a5cdfec"
+  },
+  {
+    "path": "transformer-program/head-depth/HeadDepth/Grammar.lean",
+    "module": "HeadDepth.Grammar",
+    "sha256": "3afde92a19d15fc0892d0060e8674b357ea119a1e632a9d4c14a654632611b66"
+  },
+  {
+    "path": "transformer-program/head-depth/HeadDepth/LinearFractional.lean",
+    "module": "HeadDepth.LinearFractional",
+    "sha256": "c942b8d243e43b8956919b3832b91f7d1812d354788b27fc026251525d2bdd2e"
+  },
+  {
+    "path": "transformer-program/head-depth/HeadDepth/Model.lean",
+    "module": "HeadDepth.Model",
+    "sha256": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0"
+  },
+  {
+    "path": "transformer-program/head-depth/HeadDepth/Symmetric.lean",
+    "module": "HeadDepth.Symmetric",
+    "sha256": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a"
+  },
+  {
+    "path": "transformer-program/head-depth/HeadDepth/ThresholdDegree.lean",
+    "module": "HeadDepth.ThresholdDegree",
+    "sha256": "acfa9d7374978a7401c2c9fc0bb98b5ae6010d51c36e03be37d883bcfee292d0"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/Arithmetic.lean",
+    "module": "ExchangeWitness.Arithmetic",
+    "sha256": "f3f29bb40344e009ed284fa7cee056bcca35b8f07cfda0ae0aa85b35fe924f03"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/Capacity.lean",
+    "module": "ExchangeWitness.Capacity",
+    "sha256": "30c57f408efe61080a1b25e4298ddd02548bda8b267fb83a7aafbc1e9662ee3d"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/Chains.lean",
+    "module": "ExchangeWitness.Chains",
+    "sha256": "1e3b072af1c3e2c732a170f4532ecfc74e5959d0cd6b1d2e3feb019c7a24745d"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/Clamped.lean",
+    "module": "ExchangeWitness.Clamped",
+    "sha256": "6ef31c0950bb50ce0c0d98a00a86ae156c287ecda8b0ed32301e2d7a8424f40a"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/LinearAttention.lean",
+    "module": "ExchangeWitness.LinearAttention",
+    "sha256": "bcb2122e07af1d2138e28d4444f82177f7b8bfb53a8816ccd8221728c90e0636"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/MaxPooling.lean",
+    "module": "ExchangeWitness.MaxPooling",
+    "sha256": "a5076c123628d1d04e7656a039b6abcc1522514898f2631d3600015df1ffeb56"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/Position.lean",
+    "module": "ExchangeWitness.Position",
+    "sha256": "75df45a6125c185913bff4c4915c3c3902a7a7324665dc0ae60dcaeedc57eb1b"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/Volume.lean",
+    "module": "ExchangeWitness.Volume",
+    "sha256": "33f3c9220df26cda93c11d5222a15a51e325b21648f490a17632726d3b09aeef"
+  },
+  {
+    "path": "transformer-program/exchange-witness/ExchangeWitness/Wraparound.lean",
+    "module": "ExchangeWitness.Wraparound",
+    "sha256": "0bd695a50ae31ac6a07fc8bb2e199e2ec834d4f5380e58042ed41e6593125b4c"
+  }
+]

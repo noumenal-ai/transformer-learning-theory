@@ -1,0 +1,260 @@
+NeuralArtifacts.FiniteMonoid.exchange_height.{u_1, u_2, u_3} {J : Type u_1} [Fintype.{u_1} J] {M : J → Type u_2}
+  [(j : J) → CommMonoid.{u_2} (M j)] [(j : J) → Fintype.{u_2} (M j)] {R : Type u_3} [SemilatticeInf.{u_3} R]
+  [OrderTop.{u_3} R] [Fintype.{u_3} R] (S : Submonoid.{max u_1 u_2} ((j : J) → M j))
+  (f : NeuralArtifacts.FiniteMonoid.ToMeet.{max u_1 u_2, u_3} (↥S) R)
+  (hf :
+    Function.Surjective.{max (u_1 + 1) (u_2 + 1), u_3 + 1}
+      (NeuralArtifacts.FiniteMonoid.ToMeet.toFun.{max u_1 u_2, u_3} f)) :
+  LE.le.{0} (HSub.hSub.{0, 0, 0} (NeuralArtifacts.FiniteOrder.height.{u_3} R) 1)
+    (∑ j,
+      HSub.hSub.{0, 0, 0} (NeuralArtifacts.FiniteOrder.height.{u_2} ↥(NeuralArtifacts.FiniteMonoid.Idem.{u_2} (M j))) 1)
+'NeuralArtifacts.FiniteMonoid.exchange_height' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+NeuralArtifacts.Pooling.independent_height.{u, v, z, u_1, u_2} {P : Type u} {Y : Type v} {R : Type z}
+  [SemilatticeInf.{z} R] [OrderTop.{z} R] {J : Type u_1} [Fintype.{u_1} J] {Channels : J → Type u_2}
+  [(j : J) → CommMonoid.{u_2} (Channels j)] [(j : J) → Fintype.{u_2} (Channels j)] [Fintype.{z} R]
+  (e : P → (j : J) → Channels j) (out : ((j : J) → Channels j) → Y) (g : P → R) (rho : R → Y)
+  (hg : NeuralArtifacts.Inference.Generated.{z, u} g)
+  (hc :
+    ∀ (s : List.{u} P),
+      Eq.{v + 1} (out (NeuralArtifacts.Pooling.aggregate.{u, max u_1 u_2} e s))
+        (rho (NeuralArtifacts.Inference.eval.{z, u} g s))) :
+  LE.le.{0}
+    (HSub.hSub.{0, 0, 0} (NeuralArtifacts.FiniteOrder.height.{z} (NeuralArtifacts.Inference.State.{z, v} rho)) 1)
+    (∑ j,
+      HSub.hSub.{0, 0, 0}
+        (NeuralArtifacts.FiniteOrder.height.{u_2} ↥(NeuralArtifacts.FiniteMonoid.Idem.{u_2} (Channels j))) 1)
+'NeuralArtifacts.Pooling.independent_height' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+NeuralArtifacts.CutExchange.feasible_iff.{u_1} {J : Type u_1} [Fintype.{u_1} J] (n : ℕ) (budget : J → ℕ)
+  (hpos : ∀ (j : J), LE.le.{0} 1 (budget j)) :
+  NeuralArtifacts.CutExchange.Feasible.{u_1} n budget ↔ LE.le.{0} n (∑ j, HSub.hSub.{0, 0, 0} (budget j) 1)
+'NeuralArtifacts.CutExchange.feasible_iff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+NeuralArtifacts.CoupledWidth.feasible_iff (n b W : ℕ) :
+  NeuralArtifacts.CoupledWidth.Feasible n b W ↔ LE.le.{0} (HAdd.hAdd.{0, 0, 0} n 1) (HPow.hPow.{0, 0, 0} b W)
+'NeuralArtifacts.CoupledWidth.feasible_iff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+ExchangeWitness.QLA.state_eq_aggregate.{uP, uF, uV, uK, uU, uA, uY} {P : Type uP} {F : Type uF} {V : Type uV}
+  {K : Type uK} {U : Type uU} {A : Prod.{uF, uV} F V → Type uA}
+  {ar : (c : Prod.{uF, uV} F V) → ExchangeWitness.Arith.{uA} (A c)} {Y : Type uY}
+  [∀ (c : Prod.{uF, uV} F V), ExchangeWitness.Arith.Lawful.{uA} (ar c)]
+  (L : ExchangeWitness.QLA.{uP, uF, uV, uK, uU, uA, uY} P F V K U ar Y) (s : List.{uP} P) :
+  Eq.{max (max (uA + 1) (uF + 1)) (uV + 1)} (ExchangeWitness.QLA.state.{uP, uF, uV, uK, uU, uA, uY} L s)
+    (NeuralArtifacts.Pooling.aggregate.{uP, max (max uA uF) uV}
+      (ExchangeWitness.QLA.write.{uP, uF, uV, uK, uU, uA, uY} L) s)
+'ExchangeWitness.QLA.state_eq_aggregate' depends on axioms: [Quot.sound.{u}]
+ExchangeWitness.QLA.exchange_height.{uP, uF, uV, uK, uU, uA, uY, u_1} {P : Type uP} {F : Type uF} {V : Type uV}
+  {K : Type uK} {U : Type uU} {A : Prod.{uF, uV} F V → Type uA}
+  {ar : (c : Prod.{uF, uV} F V) → ExchangeWitness.Arith.{uA} (A c)} {Y : Type uY} {R : Type u_1}
+  [SemilatticeInf.{u_1} R] [OrderTop.{u_1} R] [∀ (c : Prod.{uF, uV} F V), ExchangeWitness.Arith.Lawful.{uA} (ar c)]
+  [Fintype.{uF} F] [Fintype.{uV} V] [(c : Prod.{uF, uV} F V) → Fintype.{uA} (A c)] [Fintype.{u_1} R]
+  (L : ExchangeWitness.QLA.{uP, uF, uV, uK, uU, uA, uY} P F V K U ar Y) (g : P → R) (rho : R → Y)
+  (hg : NeuralArtifacts.Inference.Generated.{u_1, uP} g)
+  (hc : ExchangeWitness.QLA.Correct.{uP, uF, uV, uK, uU, uA, uY, u_1} L g rho) :
+  LE.le.{0}
+    (HSub.hSub.{0, 0, 0} (NeuralArtifacts.FiniteOrder.height.{u_1} (NeuralArtifacts.Inference.State.{u_1, uY} rho)) 1)
+    (∑ c,
+      HSub.hSub.{0, 0, 0}
+        (NeuralArtifacts.FiniteOrder.height.{uA}
+          ↥(NeuralArtifacts.FiniteMonoid.Idem.{uA} (ExchangeWitness.Cell.{uA} (ar c))))
+        1)
+'ExchangeWitness.QLA.exchange_height' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+ExchangeWitness.chainFeasible_iff.{u} {A : Type u} (ar : ExchangeWitness.Arith.{u} A)
+  [ExchangeWitness.Arith.Lawful.{u} ar] [Fintype.{u} A] (d n : ℕ) :
+  ExchangeWitness.ChainFeasible.{u} ar d n ↔
+    LE.le.{0} n
+      (HMul.hMul.{0, 0, 0} d
+        (HSub.hSub.{0, 0, 0}
+          (NeuralArtifacts.FiniteOrder.height.{u}
+            ↥(NeuralArtifacts.FiniteMonoid.Idem.{u} (ExchangeWitness.Cell.{u} ar)))
+          1))
+'ExchangeWitness.chainFeasible_iff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+ExchangeWitness.QLA.descents_le.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} {P : Type u_1} {F : Type u_2} {V : Type u_3}
+  {K : Type u_4} {U : Type u_5} {Y : Type u_6} [Fintype.{u_2} F] [Fintype.{u_3} V] {A : Prod.{u_2, u_3} F V → Type u_7}
+  {ar : (c : Prod.{u_2, u_3} F V) → ExchangeWitness.Arith.{u_7} (A c)}
+  [∀ (c : Prod.{u_2, u_3} F V), ExchangeWitness.Arith.Lawful.{u_7} (ar c)]
+  [(c : Prod.{u_2, u_3} F V) → Fintype.{u_7} (A c)] {R : Type u_8} [SemilatticeInf.{u_8} R] [OrderTop.{u_8} R]
+  [Fintype.{u_8} R] (L : ExchangeWitness.QLA.{u_1, u_2, u_3, u_4, u_5, u_7, u_6} P F V K U ar Y) (g : P → R)
+  (rho : R → Y) (hg : NeuralArtifacts.Inference.Generated.{u_8, u_1} g)
+  (hc : ExchangeWitness.QLA.Correct.{u_1, u_2, u_3, u_4, u_5, u_7, u_6, u_8} L g rho) (s : List.{u_1} P) :
+  LE.le.{0} (NeuralArtifacts.Policy.descents.{u_8, u_1, u_6} rho g s)
+    (∑ c,
+      HSub.hSub.{0, 0, 0}
+        (NeuralArtifacts.FiniteOrder.height.{u_7}
+          ↥(NeuralArtifacts.FiniteMonoid.Idem.{u_7} (ExchangeWitness.Cell.{u_7} (ar c))))
+        1)
+'ExchangeWitness.QLA.descents_le' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+ExchangeWitness.search_depth_exact.{u, u_1, u_2, u_3, u_4, u_5, u_6, u_7} {A : Type u}
+  (ar : ExchangeWitness.Arith.{u} A) [ExchangeWitness.Arith.Lawful.{u} ar] [Fintype.{u} A] (d : ℕ) :
+  (∀ {P : Type u_1} {F : Type u_2} {V : Type u_3} {K : Type u_4} {U : Type u_5} {Y : Type u_6} [inst : Fintype.{u_2} F]
+      [inst_1 : Fintype.{u_3} V] {R : Type u_7} [inst_2 : SemilatticeInf.{u_7} R] [inst_3 : OrderTop.{u_7} R]
+      [Fintype.{u_7} R] (L : ExchangeWitness.QLA.{u_1, u_2, u_3, u_4, u_5, u, u_6} P F V K U (fun x => ar) Y)
+      (g : P → R) (rho : R → Y),
+      NeuralArtifacts.Inference.Generated.{u_7, u_1} g →
+        ExchangeWitness.QLA.Correct.{u_1, u_2, u_3, u_4, u_5, u, u_6, u_7} L g rho →
+          Eq.{1} (Fintype.card.{max u_3 u_2} (Prod.{u_2, u_3} F V)) d →
+            ∀ (s : List.{u_1} P),
+              LE.le.{0} (NeuralArtifacts.Policy.descents.{u_7, u_1, u_6} rho g s)
+                (ExchangeWitness.chainCapacity.{u} ar d)) ∧
+    ExchangeWitness.ChainFeasible.{u} ar d (ExchangeWitness.chainCapacity.{u} ar d) ∧
+      Eq.{1}
+        (NeuralArtifacts.Policy.descents.{0, 0, 0} id.{1} id.{1}
+          (NeuralArtifacts.Policy.chainHistory (ExchangeWitness.chainCapacity.{u} ar d)))
+        (ExchangeWitness.chainCapacity.{u} ar d)
+'ExchangeWitness.search_depth_exact' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+NeuralArtifacts.GeneralWidth.boolean_independent_exact (k W : ℕ) :
+  NeuralArtifacts.GeneralWidth.IndFeasible.{0} (Finset.{0} (Fin k)) W 2 ↔ LE.le.{0} k W
+'NeuralArtifacts.GeneralWidth.boolean_independent_exact' depends on axioms: [propext,
+ Classical.choice.{u},
+ Quot.sound.{u}]
+NeuralArtifacts.GeneralWidth.boolean_coupled_exact (k W : ℕ) :
+  NeuralArtifacts.GeneralWidth.FeasibleGeneral.{0} (Finset.{0} (Fin k)) 2 W ↔ LE.le.{0} k W
+'NeuralArtifacts.GeneralWidth.boolean_coupled_exact' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+ExchangeWitness.saturating_volume_exact.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} {N : ℕ} (hN : LE.le.{0} 1 N) (d : ℕ) :
+  (∀ {P : Type u_1} {F : Type u_2} {V : Type u_3} {K : Type u_4} {U : Type u_5} {Y : Type u_6} [inst : Fintype.{u_2} F]
+      [inst_1 : Fintype.{u_3} V] {R : Type u_7} [inst_2 : SemilatticeInf.{u_7} R] [inst_3 : OrderTop.{u_7} R]
+      [inst_4 : Fintype.{u_7} R]
+      (L : ExchangeWitness.QLA.{u_1, u_2, u_3, u_4, u_5, 0, u_6} P F V K U (fun x => ExchangeWitness.saturating N) Y)
+      (g : P → R) (rho : R → Y),
+      NeuralArtifacts.Inference.Generated.{u_7, u_1} g →
+        ExchangeWitness.QLA.Correct.{u_1, u_2, u_3, u_4, u_5, 0, u_6, u_7} L g rho →
+          Eq.{1} (Fintype.card.{max u_3 u_2} (Prod.{u_2, u_3} F V)) d →
+            LE.le.{0} (Fintype.card.{u_7} (NeuralArtifacts.Inference.State.{u_7, u_6} rho)) (HPow.hPow.{0, 0, 0} 2 d)) ∧
+    ∃ L,
+      ExchangeWitness.QLA.Correct.{0, 0, 0, 0, 0, 0, 0, 0} L id.{1} id.{1} ∧
+        Eq.{1} (Fintype.card.{0} (NeuralArtifacts.Inference.State.{0, 0} id.{1})) (HPow.hPow.{0, 0, 0} 2 d)
+'ExchangeWitness.saturating_volume_exact' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+ExchangeWitness.clamp_lawful_iff (L H : ℕ) :
+  ExchangeWitness.Arith.Lawful.{0} (ExchangeWitness.clamp L H) ↔ Eq.{1} L 0 ∨ Eq.{1} H 0
+'ExchangeWitness.clamp_lawful_iff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+ExchangeWitness.maxPool_capacity_optimal.{u} {A : Type u} [LinearOrder.{u} A] [OrderBot.{u} A] [Fintype.{u} A] :
+  (∀ (ar : ExchangeWitness.Arith.{u} A) [inst : ExchangeWitness.Arith.Lawful.{u} ar],
+      LE.le.{0}
+        (NeuralArtifacts.FiniteOrder.height.{u} ↥(NeuralArtifacts.FiniteMonoid.Idem.{u} (ExchangeWitness.Cell.{u} ar)))
+        (Fintype.card.{u} A)) ∧
+    Eq.{1}
+      (NeuralArtifacts.FiniteOrder.height.{u}
+        ↥(NeuralArtifacts.FiniteMonoid.Idem.{u} (ExchangeWitness.Cell.{u} (ExchangeWitness.maxPool.{u} A))))
+      (Fintype.card.{u} A)
+'ExchangeWitness.maxPool_capacity_optimal' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+ExchangeWitness.wrap_computable_iff.{u, u_1, u_2, u_3} {G : Type u} [AddCommGroup.{u} G] [Fintype.{u} G] {P : Type u_1}
+  {Y : Type u_2} {R : Type u_3} [SemilatticeInf.{u_3} R] [OrderTop.{u_3} R] [Fintype.{u_3} R] (g : P → R) (rho : R → Y)
+  (hg : NeuralArtifacts.Inference.Generated.{u_3, u_1} g) :
+  (∃ F V x x K U L, ExchangeWitness.QLA.Correct.{u_1, 0, 0, u, 0, u, u_2, u_3} L g rho) ↔
+    ∀ (r r' : R), Eq.{u_2 + 1} (rho r) (rho r')
+'ExchangeWitness.wrap_computable_iff' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]
+structure ExchangeWitness.Arith.{u} (A : Type u) : Type u
+number of parameters: 1
+fields:
+  ExchangeWitness.Arith.add.{u} : A → A → A
+  ExchangeWitness.Arith.zero.{u} : A
+constructor:
+  ExchangeWitness.Arith.mk.{u} {A : Type u} (add : A → A → A) (zero : A) : ExchangeWitness.Arith.{u} A
+class ExchangeWitness.Arith.Lawful.{u} {A : Type u} (ar : ExchangeWitness.Arith.{u} A) : Prop
+number of parameters: 2
+fields:
+  ExchangeWitness.Arith.Lawful.add_assoc.{u} : ∀ (a b c : A),
+      Eq.{u + 1} (ExchangeWitness.Arith.add.{u} ar (ExchangeWitness.Arith.add.{u} ar a b) c)
+        (ExchangeWitness.Arith.add.{u} ar a (ExchangeWitness.Arith.add.{u} ar b c))
+  ExchangeWitness.Arith.Lawful.add_comm.{u} : ∀ (a b : A),
+      Eq.{u + 1} (ExchangeWitness.Arith.add.{u} ar a b) (ExchangeWitness.Arith.add.{u} ar b a)
+  ExchangeWitness.Arith.Lawful.zero_add.{u} : ∀ (a : A),
+      Eq.{u + 1} (ExchangeWitness.Arith.add.{u} ar (ExchangeWitness.Arith.zero.{u} ar) a) a
+constructor:
+  ExchangeWitness.Arith.Lawful.mk.{u} {A : Type u} {ar : ExchangeWitness.Arith.{u} A}
+    (add_assoc :
+      ∀ (a b c : A),
+        Eq.{u + 1} (ExchangeWitness.Arith.add.{u} ar (ExchangeWitness.Arith.add.{u} ar a b) c)
+          (ExchangeWitness.Arith.add.{u} ar a (ExchangeWitness.Arith.add.{u} ar b c)))
+    (add_comm : ∀ (a b : A), Eq.{u + 1} (ExchangeWitness.Arith.add.{u} ar a b) (ExchangeWitness.Arith.add.{u} ar b a))
+    (zero_add : ∀ (a : A), Eq.{u + 1} (ExchangeWitness.Arith.add.{u} ar (ExchangeWitness.Arith.zero.{u} ar) a) a) :
+    ExchangeWitness.Arith.Lawful.{u} ar
+structure ExchangeWitness.QLA.{uP, uF, uV, uK, uU, uA, uY} (P : Type uP) (F : Type uF) (V : Type uV) (K : Type uK)
+  (U : Type uU) {A : Prod.{uF, uV} F V → Type uA} (ar : (c : Prod.{uF, uV} F V) → ExchangeWitness.Arith.{uA} (A c))
+  (Y : Type uY) : Type (max (max (max (max (max (max uA uF) uK) uP) uU) uV) uY)
+number of parameters: 8
+fields:
+  ExchangeWitness.QLA.key.{uP, uF, uV, uK, uU, uA, uY} : P → F → K
+  ExchangeWitness.QLA.value.{uP, uF, uV, uK, uU, uA, uY} : P → V → U
+  ExchangeWitness.QLA.prod.{uP, uF, uV, uK, uU, uA, uY} : (c : Prod.{uF, uV} F V) → K → U → A c
+  ExchangeWitness.QLA.readout.{uP, uF, uV, uK, uU, uA,
+    uY} : ((c : Prod.{uF, uV} F V) → ExchangeWitness.Cell.{uA} (ar c)) → Y
+constructor:
+  ExchangeWitness.QLA.mk.{uP, uF, uV, uK, uU, uA, uY} {P : Type uP} {F : Type uF} {V : Type uV} {K : Type uK}
+    {U : Type uU} {A : Prod.{uF, uV} F V → Type uA} {ar : (c : Prod.{uF, uV} F V) → ExchangeWitness.Arith.{uA} (A c)}
+    {Y : Type uY} (key : P → F → K) (value : P → V → U) (prod : (c : Prod.{uF, uV} F V) → K → U → A c)
+    (readout : ((c : Prod.{uF, uV} F V) → ExchangeWitness.Cell.{uA} (ar c)) → Y) :
+    ExchangeWitness.QLA.{uP, uF, uV, uK, uU, uA, uY} P F V K U ar Y
+def ExchangeWitness.QLA.Correct.{uP, uF, uV, uK, uU, uA, uY, u_1} : {P : Type uP} →
+  {F : Type uF} →
+    {V : Type uV} →
+      {K : Type uK} →
+        {U : Type uU} →
+          {A : Prod.{uF, uV} F V → Type uA} →
+            {ar : (c : Prod.{uF, uV} F V) → ExchangeWitness.Arith.{uA} (A c)} →
+              {Y : Type uY} →
+                {R : Type u_1} →
+                  [inst : SemilatticeInf.{u_1} R] →
+                    [OrderTop.{u_1} R] →
+                      ExchangeWitness.QLA.{uP, uF, uV, uK, uU, uA, uY} P F V K U ar Y → (P → R) → (R → Y) → Prop :=
+fun {P} {F} {V} {K} {U} {A} {ar} {Y} {R} [SemilatticeInf.{u_1} R] [OrderTop.{u_1} R] L g rho =>
+  ∀ (s : List.{uP} P),
+    Eq.{uY + 1} (ExchangeWitness.QLA.output.{uP, uF, uV, uK, uU, uA, uY} L s)
+      (rho (NeuralArtifacts.Inference.eval.{u_1, uP} g s))
+def ExchangeWitness.ChainFeasible.{u} : {A : Type u} → ExchangeWitness.Arith.{u} A → ℕ → ℕ → Prop :=
+fun {A} ar d n =>
+  ∃ F V x x_1 K U,
+    Eq.{1} (Fintype.card.{0} (Prod.{0, 0} F V)) d ∧
+      ∃ L, ExchangeWitness.QLA.Correct.{0, 0, 0, u, 0, u, 0, 0} L id.{1} id.{1}
+def ExchangeWitness.QLA.ofWrites.{u, u_1, u_2, u_3} : {P : Type u_1} →
+  {F : Type u_2} →
+    {A : Type u} →
+      {ar : ExchangeWitness.Arith.{u} A} →
+        {Y : Type u_3} →
+          (P → F → ExchangeWitness.Cell.{u} ar) →
+            ((Prod.{u_2, 0} F Unit → ExchangeWitness.Cell.{u} ar) → Y) →
+              ExchangeWitness.QLA.{u_1, u_2, 0, u, 0, u, u_3} P F Unit A Unit (fun x => ar) Y :=
+fun {P} {F} {A} {ar} {Y} e readout =>
+  ExchangeWitness.QLA.mk.{u_1, u_2, 0, u, 0, u, u_3} (fun p i => ExchangeWitness.Cell.val.{u} (e p i)) (fun x x_1 => ())
+    (fun x k x_1 => k) readout
+def ExchangeWitness.QLA.softmax.{uP, uV, uA, uY} : {P : Type uP} →
+  {V : Type uV} →
+    {A : Prod.{0, uV} Unit (Option.{uV} V) → Type uA} →
+      {ar : (c : Prod.{0, uV} Unit (Option.{uV} V)) → ExchangeWitness.Arith.{uA} (A c)} →
+        {Y : Type uY} →
+          (P → ℝ) →
+            (P → V → ℝ) →
+              ((c : Prod.{0, uV} Unit (Option.{uV} V)) → ℝ → A c) →
+                (((c : Prod.{0, uV} Unit (Option.{uV} V)) → ExchangeWitness.Cell.{uA} (ar c)) → Y) →
+                  ExchangeWitness.QLA.{uP, 0, uV, 0, 0, uA, uY} P Unit (Option.{uV} V) ℝ ℝ ar Y :=
+fun {P} {V} {A} {ar} {Y} score val quant readout =>
+  ExchangeWitness.QLA.mk.{uP, 0, uV, 0, 0, uA, uY} (fun p x => Real.exp (score p))
+    (fun p v =>
+      match v with
+      | none.{uV} => 1
+      | some.{uV} w => val p w)
+    (fun c k u => quant c (HMul.hMul.{0, 0, 0} k u)) readout
+def NeuralArtifacts.CutExchange.Feasible.{u_1} : {J : Type u_1} → [Fintype.{u_1} J] → ℕ → (J → ℕ) → Prop :=
+fun {J} [Fintype.{u_1} J] n budget =>
+  ∃ M cm ft e out,
+    (∀ (j : J), LE.le.{0} (Fintype.card.{0} (M j)) (budget j)) ∧
+      ∀ (s : List.{0} (Fin (HAdd.hAdd.{0, 0, 0} n 1))),
+        Eq.{1} (out (NeuralArtifacts.Pooling.aggregate.{0, u_1} e s)) (NeuralArtifacts.Inference.eval.{0, 0} id.{1} s)
+def NeuralArtifacts.CoupledWidth.Feasible : ℕ → ℕ → ℕ → Prop :=
+fun n b W =>
+  ∃ cm e out,
+    ∀ (s : List.{0} (Fin (HAdd.hAdd.{0, 0, 0} n 1))),
+      Eq.{1} (out (NeuralArtifacts.Pooling.aggregate.{0, 0} e s)) (NeuralArtifacts.Inference.eval.{0, 0} id.{1} s)
+def NeuralArtifacts.Inference.Generated.{u, v} : {R : Type u} →
+  [inst : SemilatticeInf.{u} R] → [OrderTop.{u} R] → {P : Type v} → (P → R) → Prop :=
+fun {R} [SemilatticeInf.{u} R] [OrderTop.{u} R] {P} g =>
+  ∀ (r : R), ∃ s, Eq.{u + 1} (NeuralArtifacts.Inference.eval.{u, v} g s) r
+def NeuralArtifacts.Inference.Eqv.{u, w} : {R : Type u} →
+  [SemilatticeInf.{u} R] → {Y : Type w} → (R → Y) → R → R → Prop :=
+fun {R} [SemilatticeInf.{u} R] {Y} rho r s => ∀ (h : R), Eq.{w + 1} (rho (r ⊓ h)) (rho (s ⊓ h))
+def NeuralArtifacts.Inference.State.{u, w} : {R : Type u} → [SemilatticeInf.{u} R] → {Y : Type w} → (R → Y) → Type u :=
+fun {R} [SemilatticeInf.{u} R] {Y} rho => Quotient.{u + 1} (NeuralArtifacts.Inference.setoid.{u, w} rho)
+def NeuralArtifacts.Policy.descents.{u, v, w} : {R : Type u} →
+  [inst : SemilatticeInf.{u} R] → [OrderTop.{u} R] → {P : Type v} → {Y : Type w} → (R → Y) → (P → R) → List.{v} P → ℕ :=
+fun {R} [SemilatticeInf.{u} R] [OrderTop.{u} R] {P} {Y} rho g s =>
+  NeuralArtifacts.MindChange.descentCount.{u} (NeuralArtifacts.Policy.semState.{u, v, w} rho g s) (List.length.{v} s)
+def NeuralArtifacts.FiniteOrder.height.{u} : (A : Type u) → [PartialOrder.{u} A] → [Fintype.{u} A] → ℕ :=
+fun A [PartialOrder.{u} A] [Fintype.{u} A] =>
+  Finset.sup.{0, u} (NeuralArtifacts.FiniteOrder.chains.{u} A) Finset.card.{u}

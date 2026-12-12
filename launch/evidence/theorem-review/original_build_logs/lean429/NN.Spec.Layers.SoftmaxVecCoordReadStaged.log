@@ -1,0 +1,50 @@
+⚠ [1984/1984] Built NN.Spec.Layers.SoftmaxVecCoordReadStaged (1.8s)
+warning: NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean:144:78: This simp argument is unused:
+  hj
+
+Hint: Omit it from the simp argument list.
+  simp [scalarElim, scalarVal, Spec.Tensor.mapSpec, Spec.Tensor.map2Spec,̵ ̵h̵j̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean:157:21: This simp argument is unused:
+  Activation.softmaxVecSpec
+
+Hint: Omit it from the simp argument list.
+  simp only [̵A̵c̵t̵i̵v̵a̵t̵i̵o̵n̵.̵s̵o̵f̵t̵m̵a̵x̵V̵e̵c̵S̵p̵e̵c̵,̵ ̵s̵o̵f̵t̵m̵a̵x̵V̵e̵c̵F̵p̵3̵2̵,̵[̲s̲o̲f̲t̲m̲a̲x̲V̲e̲c̲F̲p̲3̲2̲,̲ Spec.Tensor.divSpec, Spec.Tensor.expSpec, Spec.Tensor.subSpec,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Spec.Tensor.mapSpec, Spec.Tensor.map2Spec, Spec.replicate, softmaxTerm_eq,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲softmaxShiftedIE, softmaxDenomIE, softmaxRowMaxIE, scalarVal, scalarElim,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲scalarElim_scalar, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean:157:48: This simp argument is unused:
+  softmaxVecFp32
+
+Hint: Omit it from the simp argument list.
+  simp only [Activation.softmaxVecSpec, s̵o̵f̵t̵m̵a̵x̵V̵e̵c̵F̵p̵3̵2̵,̵ ̵Spec.Tensor.divSpec, Spec.Tensor.expSpec,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲Spec.Tensor.subSpec, Spec.Tensor.mapSpec, Spec.Tensor.map2Spec, Spec.replicate,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲softmaxTerm_eq, softmaxShiftedIE, softmaxDenomIE, softmaxRowMaxIE, scalarVal,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲scalarElim, scalarElim_scalar, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean:157:64: This simp argument is unused:
+  Spec.Tensor.divSpec
+
+Hint: Omit it from the simp argument list.
+  simp only [Activation.softmaxVecSpec, softmaxVecFp32, S̵p̵e̵c̵.̵T̵e̵n̵s̵o̵r̵.̵d̵i̵v̵S̵p̵e̵c̵,̵Spec.Tensor.expSpec,
+              Spec.Tensor.subSpec, Spec.Tensor.mapSpec, Spec.Tensor.map2Spec, Spec.replicate,
+              softmaxTerm_eq, softmaxShiftedIE, softmaxDenomIE, softmaxRowMaxIE, scalarVal,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲scalarElim, scalarElim_scalar, hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NN/Spec/Layers/SoftmaxVecCoordReadStaged.lean:160:52: This simp argument is unused:
+  scalarElim_scalar
+
+Hint: Omit it from the simp argument list.
+  simp only [Activation.softmaxVecSpec, softmaxVecFp32, Spec.Tensor.divSpec,
+              Spec.Tensor.expSpec, Spec.Tensor.subSpec, Spec.Tensor.mapSpec, Spec.Tensor.map2Spec,
+              Spec.replicate, softmaxTerm_eq, softmaxShiftedIE, softmaxDenomIE,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵softmaxRowMaxIE,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲scalarVal, scalarElim, s̵c̵a̵l̵a̵r̵E̵l̵i̵m̵_̵s̵c̵a̵l̵a̵r̵,̵ ̵hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Build completed successfully (1984 jobs).

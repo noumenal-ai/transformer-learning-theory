@@ -1,0 +1,17 @@
+{
+  "module": "GaussianMargin",
+  "source_sha256": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/toolchain/lean-4.31.0-linux/bin/lean",
+    "-DwarningAsError=true",
+    "--root=/workspace/scratch/72b46a5b00a8/theorem_source_review/heads",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/GaussianMargin.olean",
+    "/workspace/scratch/72b46a5b00a8/theorem_source_review/heads/GaussianMargin.lean"
+  ],
+  "working_directory": "/workspace/scratch/72b46a5b00a8/theorem_source_review/build431",
+  "exit_code": 0,
+  "elapsed_seconds": 4.462,
+  "lean_version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "dependency_source": "Existing parent's build431; no updates or dependency compilation performed"
+}

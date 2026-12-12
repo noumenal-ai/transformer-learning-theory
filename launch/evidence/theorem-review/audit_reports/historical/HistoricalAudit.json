@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 3.111,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/rc2_review/audit/toolchain/lean-4.29.0-linux/bin/lake",
+    "env",
+    "lean",
+    "-j2",
+    "HistoricalAudit.lean"
+  ]
+}

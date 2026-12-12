@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "date": "2026-12-12",
+  "page_claim_groups": 41,
+  "sentence_ledger_rows": 152,
+  "new_sentence_or_display_rows": 59,
+  "new_groups_with_complete_text_coverage": 19,
+  "unique_evidence_hashes_checked": 20,
+  "review_members_byte_identical": 313,
+  "scope": "Text coverage, evidence-path/hash integrity and imported byte identity; theorem semantics separately reviewed against supplied declarations and logs."
+}
