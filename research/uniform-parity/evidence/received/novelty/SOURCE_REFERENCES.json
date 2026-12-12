@@ -1,0 +1,22 @@
+{
+  "assessment_date": "2026-12-12",
+  "timezone": "Asia/Calcutta",
+  "note": "Parent must open each source before citing web refs in its final answer. Ref IDs are tool references, not public URLs. Descriptive novelty judgments are our assessment.",
+  "sources": [
+    {"id":"viswanathan2026","url":"https://arxiv.org/html/2610.25341v1","ref":"turn409656873view2","location":"Symmetric-function exact head theorem; formalization; linear-fractional model","version_scope":"v1 inspected; /abs endpoint inaccessible during current-version check"},
+    {"id":"hsuxu2026","url":"https://arxiv.org/html/2608.04243v1","ref":"turn409656873view3","location":"Theorem 3; symmetric threshold degree/head/readout degree tradeoff","metadata_ref":"turn599404215view1","version_scope":"Only v1 listed by /abs on date checked"},
+    {"id":"rajaraman2026","url":"https://arxiv.org/html/2609.04046v1","ref":"turn514769393view2","location":"Exact parity head hierarchy; concluding explicit exponential separation question","open_question_ref":"turn659553278view5","metadata_ref":"turn765140095view4","version_scope":"Only v1 listed by /abs on date checked"},
+    {"id":"chiangcholak2022","url":"https://aclanthology.org/2022.acl-long.527.pdf","ref":"turn659553278view0","location":"Proposition 1; Appendix A; dimension nine; ReLU feedforward; two heads in second layer"},
+    {"id":"kozachinskiysteifer2025","url":"https://kozmath.github.io/papers/tran_parity.pdf","ref":"turn409656873view1","arxiv":"https://arxiv.org/abs/2501.02535","location":"Three-layer uniform parity construction and count-position mechanism; ReLU model"},
+    {"id":"kozachinskiysteiferwalega2026","url":"https://arxiv.org/html/2602.05896v3","ref":"turn865953679view0","metadata_url":"https://arxiv.org/abs/2602.05896","metadata_ref":"turn765140095view0","location":"Theorem 3; constant-head lower bound; four-layer polynomial-position upper","version_scope":"v3 5 September 2026; v2 expanded lower bound to O(1) heads; earlier comparison used v1"},
+    {"id":"hu2026","url":"https://arxiv.org/html/2504.15956v2","ref":"turn514769393view1","metadata_ref":"turn765140095view2","location":"Theorem 3.3; Lemma 3.2; E.46/E.48; native padded Appendix G","proceedings":"https://proceedings.mlr.press/v306/hu26af.html","proceedings_ref":"turn561092445search0"},
+    {"id":"hampestroblangluinfrank2026","url":"https://arxiv.org/html/2503.22076v2","ref":"turn848759918view1","metadata_ref":"turn848759918view0","location":"Sections 2.3 and 3-5; hard-attention constructions; softmax temperature experiments","version_scope":"v2 26 October 2026; updated title and coauthor"},
+    {"id":"xie2026","url":"https://arxiv.org/html/2612.12433v1","ref":"turn561894277view1","metadata_url":"https://arxiv.org/abs/2612.12433","metadata_ref":"turn561894277view0","location":"Theorem 3; Proposition 2; Appendix E.4 and E.5","proof_ref":"turn219937345view0","version_scope":"Submitted 8 December 2026; closest new comparison. E.5 attention-only includes final one-ReLU readout; E.4 length-independent PE includes MLP."},
+    {"id":"hahn2020","url":"https://aclanthology.org/2020.tacl-1.11.pdf","ref":"turn830849504view0","location":"Lemma 5 and Section 6; bounded-state softmax sensitivity setting","correction_url":"https://www.mhahn.info/files/transformers-proof.pdf","correction_ref":"turn830849504view1"}
+  ],
+  "unresolved_candidate": {
+    "url":"https://arxiv.org/abs/2609.25588",
+    "title":"Transformer Heads Looking for Order",
+    "status":"Suggested by teammate; abs and HTML endpoints inaccessible in this review. Not used for a substantive claim."
+  }
+}

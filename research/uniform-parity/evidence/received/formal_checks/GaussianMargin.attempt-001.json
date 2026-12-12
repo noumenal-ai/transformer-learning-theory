@@ -1,0 +1,24 @@
+{
+  "module": "GaussianMargin",
+  "source": "GaussianMargin.lean",
+  "source_sha256_before": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+  "source_sha256_after": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/GaussianMargin.olean",
+    "GaussianMargin.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 6.748,
+  "log": "GaussianMargin.attempt-001.log",
+  "strict_warnings": true,
+  "success": true,
+  "olean_sha256": "ba4e88a89c5148484b8ecee5103558c5d8400031324a459c54c491db724cde16"
+}

@@ -1,0 +1,40 @@
+--- executed-reproduce.py
++++ proof/reproduce.py
+@@ -34,8 +34,10 @@
+         if actual != item["sha256"]:
+             raise ValueError("Changed source: " + item["path"])
+         checks.append({"path": item["path"], "sha256": actual, "matches": True})
+-    known = {str(module_path(m)) for m in MANIFEST["comparison_modules"]}
++    known = {item["path"] for item in MANIFEST["files"]}
+     for key in ("minimal_uniform_modules", "comparison_modules"):
++        if key not in MANIFEST:
++            continue
+         selected = set(MANIFEST[key])
+         for name in selected:
+             imports = re.findall(r"^import\s+([A-Za-z0-9_.]+)\s*$",
+@@ -57,11 +59,14 @@
+                         help="New output directory for complete logs and receipts; must not exist.")
+     parser.add_argument("--verify-only", action="store_true")
+     args = parser.parse_args()
++    if args.comparison and "comparison_modules" not in MANIFEST:
++        parser.error("This standalone export contains only the minimal uniform target.")
+     sources = verify_sources()
+     if args.verify_only:
+         print(json.dumps({"status": "PASS", "source_count": len(sources),
+                           "source_manifest_sha256": sha(HERE / "SOURCE_MANIFEST.json"),
+-                          "minimal_uniform_modules": 6, "comparison_modules": 13}))
++                          "minimal_uniform_modules": len(MANIFEST["minimal_uniform_modules"]),
++                          "comparison_modules": len(MANIFEST.get("comparison_modules", []))}))
+         return
+     binary_dir = args.lean_bin
+     if binary_dir is None:
+@@ -77,7 +82,8 @@
+     if "version 4.31.0," not in version:
+         raise ValueError("Wrong Lean version: " + version)
+     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+-    checks = (args.checks_dir or HERE.parent / "checks/formal" / stamp).resolve()
++    default_checks = HERE / MANIFEST.get("checks_directory", "../checks/formal") / stamp
++    checks = (args.checks_dir or default_checks).resolve()
+     checks.mkdir(parents=True, exist_ok=False)
+     objects = HERE / ".lake" / ("fresh-" + checks.name) / "lib/lean"
+     objects.mkdir(parents=True, exist_ok=False)

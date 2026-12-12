@@ -1,0 +1,20 @@
+{
+  "status": "portable staging passed; all 13 staged source hashes equal freshly compiled sources",
+  "compiled_again": false,
+  "reason": "No new Lean source was introduced by staging. Actual successful compilation receipts are in formal_checks.",
+  "source_hashes": {
+    "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f",
+    "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall": "68edc7cf3493165c753bd6de248333c2dc8e9b8570e934b78541e77952020d90",
+    "HeadDepth.Model": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0",
+    "HeadDepth.Grammar": "3afde92a19d15fc0892d0060e8674b357ea119a1e632a9d4c14a654632611b66",
+    "HeadDepth.LinearFractional": "c942b8d243e43b8956919b3832b91f7d1812d354788b27fc026251525d2bdd2e",
+    "HeadDepth.ThresholdDegree": "acfa9d7374978a7401c2c9fc0bb98b5ae6010d51c36e03be37d883bcfee292d0",
+    "HeadDepth.Symmetric": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a",
+    "HeadDepth.DepthAxis": "ad02977d814f55dd0a0f8cd1606c6d0d17028cb043ef42b2afd27a535a5cdfec",
+    "GaussianMargin": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+    "HeadDepthMarginBridge": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+    "ConstantWidthLookup": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+    "UniformScalar": "a865b353bc38846fc402a556d22ed07fd635f2253a3c676c6a3f1b94f29cc02e",
+    "UniformModel": "a1bb487bd7f280b53eca7c20d23da95ca38acf2636c7256397f7f471b1e8bab3"
+  }
+}

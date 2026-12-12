@@ -1,0 +1,23 @@
+{
+  "module": "HeadDepth.DepthAxis",
+  "source": "HeadDepth/DepthAxis.lean",
+  "source_sha256_before": "ad02977d814f55dd0a0f8cd1606c6d0d17028cb043ef42b2afd27a535a5cdfec",
+  "source_sha256_after": "ad02977d814f55dd0a0f8cd1606c6d0d17028cb043ef42b2afd27a535a5cdfec",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/HeadDepth/DepthAxis.olean",
+    "HeadDepth/DepthAxis.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 3.81,
+  "log": "HeadDepth.DepthAxis.attempt-001.log",
+  "strict_warnings": false,
+  "success": true,
+  "olean_sha256": "9e61e3f4d0cd147a8ca39eaef4d6a607d8e2c42fbb4b9e31795889c756c1d61f"
+}

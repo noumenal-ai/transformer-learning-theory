@@ -1,0 +1,23 @@
+{
+  "module": "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+  "source": "TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+  "source_sha256_before": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f",
+  "source_sha256_after": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.olean",
+    "TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 5.067,
+  "log": "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian.attempt-001.log",
+  "strict_warnings": false,
+  "success": true,
+  "olean_sha256": "f4bd582a21b3964c22497823bd3366565e7c08c9d4940dbdc3d4608fe04be822"
+}

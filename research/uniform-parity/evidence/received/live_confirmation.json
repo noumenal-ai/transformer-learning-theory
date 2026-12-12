@@ -1,0 +1,21 @@
+[
+  {
+    "url": "https://noumenal-ai.github.io/transformer-learning-theory/release-manifest.json",
+    "status": 200,
+    "source_commit": "3c51b56924c066da1188bb25447e2a9c73b42a62",
+    "sha": null,
+    "file_count": 5692,
+    "production": {
+      "public_base_url": "https://noumenal-ai.github.io/transformer-learning-theory/",
+      "release_date": "2026-12-12"
+    }
+  },
+  {
+    "url": "https://api.github.com/repos/noumenal-ai/transformer-learning-theory/commits/main",
+    "status": 200,
+    "source_commit": null,
+    "sha": "3c51b56924c066da1188bb25447e2a9c73b42a62",
+    "file_count": 300,
+    "production": null
+  }
+]

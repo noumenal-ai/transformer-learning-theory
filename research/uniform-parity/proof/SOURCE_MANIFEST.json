@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "lean_toolchain": "leanprover/lean4:v4.31.0",
+  "mathlib_revision": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "source_count": 13,
+  "minimal_uniform_modules": [
+    "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+    "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+    "HeadDepth.Model",
+    "GaussianMargin",
+    "UniformScalar",
+    "UniformModel"
+  ],
+  "comparison_modules": [
+    "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+    "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+    "HeadDepth.Model",
+    "GaussianMargin",
+    "UniformScalar",
+    "UniformModel",
+    "HeadDepth.Grammar",
+    "HeadDepth.LinearFractional",
+    "HeadDepth.ThresholdDegree",
+    "HeadDepth.Symmetric",
+    "HeadDepth.DepthAxis",
+    "HeadDepthMarginBridge",
+    "ConstantWidthLookup"
+  ],
+  "files": [
+    {
+      "path": "HeadDepth/DepthAxis.lean",
+      "sha256": "ad02977d814f55dd0a0f8cd1606c6d0d17028cb043ef42b2afd27a535a5cdfec",
+      "bytes": 10408,
+      "kind": "unchanged original",
+      "source": {
+        "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+        "archive_member": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/DepthAxis.lean",
+        "commit": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+        "repository_path": "transformer-program/head-depth/HeadDepth/DepthAxis.lean",
+        "git_blob": "4d9e02efc9fe8fa857788419f343bf8bc6440a40"
+      },
+      "imports": [
+        "HeadDepth.Symmetric"
+      ]
+    },
+    {
+      "path": "HeadDepth/Grammar.lean",
+      "sha256": "3afde92a19d15fc0892d0060e8674b357ea119a1e632a9d4c14a654632611b66",
+      "bytes": 24022,
+      "kind": "unchanged original",
+      "source": {
+        "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+        "archive_member": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/Grammar.lean",
+        "commit": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+        "repository_path": "transformer-program/head-depth/HeadDepth/Grammar.lean",
+        "git_blob": "bad988b0ec6094202ad77c0d0f7beea26ec871b0"
+      },
+      "imports": [
+        "HeadDepth.Model"
+      ]
+    },
+    {
+      "path": "HeadDepth/LinearFractional.lean",
+      "sha256": "c942b8d243e43b8956919b3832b91f7d1812d354788b27fc026251525d2bdd2e",
+      "bytes": 22608,
+      "kind": "unchanged original",
+      "source": {
+        "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+        "archive_member": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/LinearFractional.lean",
+        "commit": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+        "repository_path": "transformer-program/head-depth/HeadDepth/LinearFractional.lean",
+        "git_blob": "21ac2167535d02feb9ec067f1fa54817278c538e"
+      },
+      "imports": [
+        "HeadDepth.Grammar",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic"
+      ]
+    },
+    {
+      "path": "HeadDepth/Model.lean",
+      "sha256": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0",
+      "bytes": 25440,
+      "kind": "unchanged original",
+      "source": {
+        "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+        "archive_member": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/Model.lean",
+        "commit": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+        "repository_path": "transformer-program/head-depth/HeadDepth/Model.lean",
+        "git_blob": "acff1381e3deac147751eb07b9bb3966eafc2da6"
+      },
+      "imports": [
+        "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.ENat.Lattice"
+      ]
+    },
+    {
+      "path": "HeadDepth/Symmetric.lean",
+      "sha256": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a",
+      "bytes": 31565,
+      "kind": "unchanged original",
+      "source": {
+        "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+        "archive_member": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/Symmetric.lean",
+        "commit": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+        "repository_path": "transformer-program/head-depth/HeadDepth/Symmetric.lean",
+        "git_blob": "16da03c406ebed851b16b9b9dca7ad0c6a2c0181"
+      },
+      "imports": [
+        "HeadDepth.ThresholdDegree",
+        "Mathlib.LinearAlgebra.Lagrange"
+      ]
+    },
+    {
+      "path": "HeadDepth/ThresholdDegree.lean",
+      "sha256": "acfa9d7374978a7401c2c9fc0bb98b5ae6010d51c36e03be37d883bcfee292d0",
+      "bytes": 18261,
+      "kind": "unchanged original",
+      "source": {
+        "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+        "archive_member": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/ThresholdDegree.lean",
+        "commit": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+        "repository_path": "transformer-program/head-depth/HeadDepth/ThresholdDegree.lean",
+        "git_blob": "5239283051606dada84b3b96073030852b2778de"
+      },
+      "imports": [
+        "HeadDepth.LinearFractional",
+        "Mathlib.Algebra.MvPolynomial.Degrees",
+        "Mathlib.RingTheory.Polynomial.Pochhammer",
+        "Mathlib.Algebra.Polynomial.Roots",
+        "Mathlib.Topology.Algebra.Polynomial",
+        "Mathlib.Topology.Order.IntermediateValue"
+      ]
+    },
+    {
+      "path": "TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean",
+      "sha256": "68edc7cf3493165c753bd6de248333c2dc8e9b8570e934b78541e77952020d90",
+      "bytes": 15205,
+      "kind": "unchanged original",
+      "source": {
+        "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+        "archive_member": "Theorem-source-package/internal-54ab74c/transformers/TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean",
+        "commit": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+        "repository_path": "transformers/TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean",
+        "git_blob": "1750b25a1d1c30d11397814de13988ea440f9a3b"
+      },
+      "imports": [
+        "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian"
+      ]
+    },
+    {
+      "path": "TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+      "sha256": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f",
+      "bytes": 7400,
+      "kind": "unchanged original",
+      "source": {
+        "archive_sha256": "065717835712b38fc2d9b359386bf681509ecfb69f3f314e90e23d348664f538",
+        "archive_member": "Theorem-source-package/internal-54ab74c/transformers/TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+        "commit": "54ab74cfc5c3b905f36efe60740b3f5531fe7d42",
+        "repository_path": "transformers/TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+        "git_blob": "93b4c1ce26ec5191fbc695b8246200f7e25100e6"
+      },
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.Analysis.Calculus.FDeriv.Pi",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Inv",
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.Algebra.BigOperators.Field"
+      ]
+    },
+    {
+      "path": "GaussianMargin.lean",
+      "sha256": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+      "bytes": 11912,
+      "kind": "unchanged RC4 refinement",
+      "source": {
+        "release_commit": "3c51b56924c066da1188bb25447e2a9c73b42a62",
+        "archive_sha256": "d227d96c21326c42bcd2f4041f0e0cc683e7591d8a76d923fed2f82339881b2f",
+        "archive_member": "evidence/theorem-review/reproducible/proofs/lean431/GaussianMargin.lean"
+      },
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Algebra.Ring.GeomSum",
+        "Mathlib.Tactic"
+      ]
+    },
+    {
+      "path": "HeadDepthMarginBridge.lean",
+      "sha256": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+      "bytes": 2589,
+      "kind": "unchanged RC4 refinement",
+      "source": {
+        "release_commit": "3c51b56924c066da1188bb25447e2a9c73b42a62",
+        "archive_sha256": "d227d96c21326c42bcd2f4041f0e0cc683e7591d8a76d923fed2f82339881b2f",
+        "archive_member": "evidence/theorem-review/reproducible/proofs/lean431/HeadDepthMarginBridge.lean"
+      },
+      "imports": [
+        "HeadDepth.Symmetric",
+        "GaussianMargin"
+      ]
+    },
+    {
+      "path": "ConstantWidthLookup.lean",
+      "sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+      "bytes": 7783,
+      "kind": "unchanged RC4 refinement",
+      "source": {
+        "release_commit": "3c51b56924c066da1188bb25447e2a9c73b42a62",
+        "archive_sha256": "d227d96c21326c42bcd2f4041f0e0cc683e7591d8a76d923fed2f82339881b2f",
+        "archive_member": "evidence/theorem-review/reproducible/proofs/lean431/ConstantWidthLookup.lean"
+      },
+      "imports": [
+        "HeadDepthMarginBridge",
+        "Mathlib.LinearAlgebra.Matrix.Notation"
+      ]
+    },
+    {
+      "path": "UniformScalar.lean",
+      "sha256": "a865b353bc38846fc402a556d22ed07fd635f2253a3c676c6a3f1b94f29cc02e",
+      "bytes": 8790,
+      "kind": "unchanged new research source",
+      "source": {
+        "packet_path": "uniform_formal/UniformScalar.lean",
+        "packet_manifest_sha256": "b391d2468513dacbda588fe15e5f824b1bbfc7e13b59a5cf7dcff017067806f0"
+      },
+      "imports": [
+        "GaussianMargin"
+      ]
+    },
+    {
+      "path": "UniformModel.lean",
+      "sha256": "a1bb487bd7f280b53eca7c20d23da95ca38acf2636c7256397f7f471b1e8bab3",
+      "bytes": 9764,
+      "kind": "unchanged new research source",
+      "source": {
+        "packet_path": "uniform_formal/UniformModel.lean",
+        "packet_manifest_sha256": "b391d2468513dacbda588fe15e5f824b1bbfc7e13b59a5cf7dcff017067806f0"
+      },
+      "imports": [
+        "UniformScalar",
+        "HeadDepth.Model",
+        "Mathlib.LinearAlgebra.Matrix.Notation"
+      ]
+    }
+  ]
+}

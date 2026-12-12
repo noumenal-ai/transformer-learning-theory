@@ -1,0 +1,9 @@
+UniformScalar.lean:38:4: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+UniformScalar.lean:67:4: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'UniformAttention.uniformLogit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.uniformTableScore_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.uniformScalarScore_margin' depends on axioms: [propext, Classical.choice, Quot.sound]

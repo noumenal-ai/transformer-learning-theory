@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "source_count": 13,
+  "original_sources": 8,
+  "rc4_refinements": 3,
+  "new_uniform_sources": 2,
+  "minimal_uniform_upper_project_module_count": 6,
+  "optional_comparison_project_module_count": 13,
+  "canonical_run": "local-comparison-final-20261212",
+  "canonical_result_sha256": "fb0d573075e0466dd93c4066c19a374986e3ec5fb1cbfbeda98509d59f959658",
+  "source_manifest_sha256": "38a701ab83608751cec57a091aeda5ff891cbf07b687b7b26ecfed3c653ad863",
+  "source_byte_identity_verified": true,
+  "all_source_files_unchanged_during_fresh_check": true,
+  "reported_declaration_count": 17,
+  "axioms": {
+    "UniformAttention.uniformLogit_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.uniformTableScore_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.uniformScalarScore_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.MatrixModel.witness_layers_uniform": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.MatrixModel.witness_profile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.MatrixModel.reciprocal_query": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.MatrixModel.witness_score": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.MatrixModel.witness_margin": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.MatrixModel.witness_represents": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "UniformAttention.MatrixModel.witness_mask_independent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HeadDepth.degSign_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HeadDepth.degSign_le_headPerLayer_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HeadDepth.headPerLayer_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HeadDepth.headPerLayer_parity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HeadDepthRefinement.ConstantWidth.witness_score_eq_raw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HeadDepthRefinement.ConstantWidth.witness_margin_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HeadDepthRefinement.ConstantWidth.symmetric_model_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "successful_logs": [
+    {
+      "label": "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f"
+    },
+    {
+      "label": "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "68edc7cf3493165c753bd6de248333c2dc8e9b8570e934b78541e77952020d90"
+    },
+    {
+      "label": "HeadDepth.Model",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0"
+    },
+    {
+      "label": "GaussianMargin",
+      "log_sha256": "a779f2366ce69f94f858ae1a6f570ad759a823ed0383c11190ced59d591d5c8a",
+      "source_sha256": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c"
+    },
+    {
+      "label": "UniformScalar",
+      "log_sha256": "eecef9ad77fdb612090924bf9f22b03264cd858fa6000e0b157e1987074bec05",
+      "source_sha256": "a865b353bc38846fc402a556d22ed07fd635f2253a3c676c6a3f1b94f29cc02e"
+    },
+    {
+      "label": "UniformModel",
+      "log_sha256": "ef1ce3d2940492677d29e69b517863b64fdc1e349d45ac47e2774a682d1b6a3d",
+      "source_sha256": "a1bb487bd7f280b53eca7c20d23da95ca38acf2636c7256397f7f471b1e8bab3"
+    },
+    {
+      "label": "HeadDepth.Grammar",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "3afde92a19d15fc0892d0060e8674b357ea119a1e632a9d4c14a654632611b66"
+    },
+    {
+      "label": "HeadDepth.LinearFractional",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "c942b8d243e43b8956919b3832b91f7d1812d354788b27fc026251525d2bdd2e"
+    },
+    {
+      "label": "HeadDepth.ThresholdDegree",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "acfa9d7374978a7401c2c9fc0bb98b5ae6010d51c36e03be37d883bcfee292d0"
+    },
+    {
+      "label": "HeadDepth.Symmetric",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a"
+    },
+    {
+      "label": "HeadDepth.DepthAxis",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "ad02977d814f55dd0a0f8cd1606c6d0d17028cb043ef42b2afd27a535a5cdfec"
+    },
+    {
+      "label": "HeadDepthMarginBridge",
+      "log_sha256": "b30d6fccf57243cdd0d79de250d6d4531bfec44c6d17893fff413769a879956f",
+      "source_sha256": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa"
+    },
+    {
+      "label": "ConstantWidthLookup",
+      "log_sha256": "512f8ed80f6aecc46b72b2d6f97404e9c6016f6c739c60b7dec5dd02ac295d32",
+      "source_sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1"
+    },
+    {
+      "label": "AuditUniform",
+      "log_sha256": "ae7ead4a7e72665c402a0474cb6a9a708647088e7473da955cfaee5dcde8125c",
+      "source_sha256": "b510fa568771d6504308005c504ce7b47388156009d9512cf6d097978b4154e2"
+    },
+    {
+      "label": "AuditComparison",
+      "log_sha256": "3a0ac88ed8be82347bbca3983ea553cda3fe4617125ddfe98463bdc03586d8a8",
+      "source_sha256": "5d7b9e3d0a750f905d3d27302062328032e19f1029355ccb437d943fcb603ed0"
+    }
+  ],
+  "original_archive_not_copied": true,
+  "private_source_runtime_dependency": false,
+  "scope": "Fresh selected source compilation and reports using exact pinned public dependency cache; no full historical library rebuild, no finite-precision theorem, no historical-priority assertion.",
+  "minimal_run": {
+    "path": "local-minimal-final-20261213",
+    "status": "PASS",
+    "result_sha256": "edc5bada708d64862d2637ede9df28d239718353539f5532b2b1d3d7ff36e59f",
+    "fresh_project_modules": 6,
+    "reporting_modules": 1,
+    "seconds": 27.758,
+    "same_uniform_signatures_definitions_axioms_as_comparison": true
+  },
+  "public_network_bootstrap": "Attempted; network/cache stalls preserved. Successful theorem checks used exact-pinned public dependency cache.",
+  "runner_sha256_at_successful_checks": "bc9d069fa22eec29cc1448a6edebb091d97d3c122b9444de85749f94bff09280",
+  "current_runner_sha256": "763ab1640710794c1ad3b701d48434c8528f86a695cabd3e2de09166435e12bd",
+  "runner_packaging_update": "Manifest-driven verification now supports a standalone six-module export; compile commands and theorem sources are unchanged. See MINIMAL_EXPORT_CHECK.json.",
+  "historical_runner_source": "executed-reproduce.py",
+  "runner_packaging_diff": "reproducer-packaging.diff",
+  "historical_runner_byte_identity_verified": true,
+  "standalone_export_fresh_check": {
+    "receipt": "minimal-export-fresh/RESULT.json",
+    "sha256": "ae37a239643c4012cf9931d6b292e3628e6a14ccff18a95cbf2abc23bd0339b0",
+    "status": "PASS",
+    "modules": 6,
+    "runner_sha256": "763ab1640710794c1ad3b701d48434c8528f86a695cabd3e2de09166435e12bd"
+  }
+}

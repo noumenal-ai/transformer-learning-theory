@@ -1,0 +1,4 @@
+'UniformAttention.MatrixModel.reciprocal_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_represents' depends on axioms: [propext, Classical.choice, Quot.sound]

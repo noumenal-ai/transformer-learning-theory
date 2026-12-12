@@ -1,0 +1,24 @@
+{
+  "module": "HeadDepthMarginBridge",
+  "source": "HeadDepthMarginBridge.lean",
+  "source_sha256_before": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+  "source_sha256_after": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/HeadDepthMarginBridge.olean",
+    "HeadDepthMarginBridge.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 3.385,
+  "log": "HeadDepthMarginBridge.attempt-001.log",
+  "strict_warnings": true,
+  "success": true,
+  "olean_sha256": "bc60cb20f81147b5d00833477ee8e0c91ad76f8387144afd8e173e03fc1a2f2d"
+}

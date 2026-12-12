@@ -1,0 +1,40 @@
+UniformModel.lean:64:44: error: This simp argument is unused:
+  token
+
+Hint: Omit it from the simp argument list.
+  simp [embedding, t̵o̵k̵e̵n̵,̵ ̵queryToken, position]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UniformModel.lean:80:22: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+UniformModel.lean:120:30: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  (∑ i ∈ ?s, ?f i) * ?a
+in the target expression
+  ∑ x, 1 + ∑ x_1, bitR (x x_1) * (Real.exp L - 1) + Real.exp L = (↑(weight x) + 1) * Real.exp L + ↑(n - weight x)
+
+n : ℕ
+x : Cube n
+L : ℝ
+⊢ ∑ x, 1 + ∑ x_1, bitR (x x_1) * (Real.exp L - 1) + Real.exp L = (↑(weight x) + 1) * Real.exp L + ↑(n - weight x)
+UniformModel.lean:135:54: error: This simp argument is unused:
+  Nat.cast_add
+
+Hint: Omit it from the simp argument list.
+  simp only [selectedBit_last, mul_one, Fin.val_last, Nat.cast_a̵d̵d̵,̵ ̵N̵a̵t̵.̵c̵a̵s̵t̵_̵one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UniformModel.lean:135:68: error: This simp argument is unused:
+  Nat.cast_one
+
+Hint: Omit it from the simp argument list.
+  simp only [selectedBit_last, mul_one, Fin.val_last, Nat.cast_add,̵ ̵N̵a̵t̵.̵c̵a̵s̵t̵_̵o̵n̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+UniformModel.lean:158:22: error: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'UniformAttention.MatrixModel.reciprocal_query' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_score' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_margin' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_represents' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

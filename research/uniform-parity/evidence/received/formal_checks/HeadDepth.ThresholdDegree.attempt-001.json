@@ -1,0 +1,23 @@
+{
+  "module": "HeadDepth.ThresholdDegree",
+  "source": "HeadDepth/ThresholdDegree.lean",
+  "source_sha256_before": "acfa9d7374978a7401c2c9fc0bb98b5ae6010d51c36e03be37d883bcfee292d0",
+  "source_sha256_after": "acfa9d7374978a7401c2c9fc0bb98b5ae6010d51c36e03be37d883bcfee292d0",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/HeadDepth/ThresholdDegree.olean",
+    "HeadDepth/ThresholdDegree.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 5.481,
+  "log": "HeadDepth.ThresholdDegree.attempt-001.log",
+  "strict_warnings": false,
+  "success": true,
+  "olean_sha256": "2179b874b53f3569829fdf6fd218946d15ab0065a69bf05e610c72677613fa5b"
+}

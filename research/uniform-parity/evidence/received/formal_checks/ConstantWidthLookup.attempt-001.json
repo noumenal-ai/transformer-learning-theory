@@ -1,0 +1,24 @@
+{
+  "module": "ConstantWidthLookup",
+  "source": "ConstantWidthLookup.lean",
+  "source_sha256_before": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+  "source_sha256_after": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/ConstantWidthLookup.olean",
+    "ConstantWidthLookup.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 5.667,
+  "log": "ConstantWidthLookup.attempt-001.log",
+  "strict_warnings": true,
+  "success": true,
+  "olean_sha256": "e0316133122940f3c4a9fa453f86b87301387b9b5fdeeb1bc167a54bba3f10b3"
+}

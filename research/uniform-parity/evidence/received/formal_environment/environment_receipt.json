@@ -1,0 +1,49 @@
+{
+  "lean_archive_sha256": "07a633cc8d9151cbc08825ea4cdda50d4b02a2c9cb852c0131b13046f49cad7f",
+  "mathlib_revision": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "lean_version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "source_files": [
+    {
+      "path": "HeadDepth/DepthAxis.lean",
+      "archive_path": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/DepthAxis.lean",
+      "sha256": "ad02977d814f55dd0a0f8cd1606c6d0d17028cb043ef42b2afd27a535a5cdfec"
+    },
+    {
+      "path": "HeadDepth/Grammar.lean",
+      "archive_path": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/Grammar.lean",
+      "sha256": "3afde92a19d15fc0892d0060e8674b357ea119a1e632a9d4c14a654632611b66"
+    },
+    {
+      "path": "HeadDepth/LinearFractional.lean",
+      "archive_path": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/LinearFractional.lean",
+      "sha256": "c942b8d243e43b8956919b3832b91f7d1812d354788b27fc026251525d2bdd2e"
+    },
+    {
+      "path": "HeadDepth/Model.lean",
+      "archive_path": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/Model.lean",
+      "sha256": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0"
+    },
+    {
+      "path": "HeadDepth/Symmetric.lean",
+      "archive_path": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/Symmetric.lean",
+      "sha256": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a"
+    },
+    {
+      "path": "HeadDepth/ThresholdDegree.lean",
+      "archive_path": "Theorem-source-package/internal-54ab74c/transformer-program/head-depth/HeadDepth/ThresholdDegree.lean",
+      "sha256": "acfa9d7374978a7401c2c9fc0bb98b5ae6010d51c36e03be37d883bcfee292d0"
+    },
+    {
+      "path": "TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean",
+      "archive_path": "Theorem-source-package/internal-54ab74c/transformers/TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean",
+      "sha256": "68edc7cf3493165c753bd6de248333c2dc8e9b8570e934b78541e77952020d90"
+    },
+    {
+      "path": "TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+      "archive_path": "Theorem-source-package/internal-54ab74c/transformers/TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+      "sha256": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f"
+    }
+  ],
+  "elapsed_seconds": 288.619,
+  "scope": "Pinned public toolchain/dependencies and eight unchanged original source modules; no private repository push or publication."
+}

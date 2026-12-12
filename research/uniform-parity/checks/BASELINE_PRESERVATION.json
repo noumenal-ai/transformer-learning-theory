@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "existing_checkouts": {
+    "noumenal-reasoning-launch": {
+      "commit": "8175d0847101725c2a301799c8e00895e40ac75b",
+      "status": ""
+    },
+    "noumenal-reasoning-integration": {
+      "commit": "3c51b56924c066da1188bb25447e2a9c73b42a62",
+      "status": ""
+    }
+  },
+  "frozen_rc4_archive": {
+    "sha256": "d227d96c21326c42bcd2f4041f0e0cc683e7591d8a76d923fed2f82339881b2f",
+    "bytes": 40036446
+  },
+  "scope": "Local preservation check, not a replay of hosted publication verification."
+}

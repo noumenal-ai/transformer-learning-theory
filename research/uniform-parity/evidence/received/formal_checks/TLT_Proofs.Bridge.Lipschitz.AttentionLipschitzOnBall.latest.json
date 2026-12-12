@@ -1,0 +1,23 @@
+{
+  "module": "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+  "source": "TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean",
+  "source_sha256_before": "68edc7cf3493165c753bd6de248333c2dc8e9b8570e934b78541e77952020d90",
+  "source_sha256_after": "68edc7cf3493165c753bd6de248333c2dc8e9b8570e934b78541e77952020d90",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.olean",
+    "TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 4.191,
+  "log": "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall.attempt-001.log",
+  "strict_warnings": false,
+  "success": true,
+  "olean_sha256": "7ee49d0426639416ce9aa72a41eaf495ffa62361ae5045166f9acf422e576eee"
+}

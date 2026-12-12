@@ -1,0 +1,23 @@
+{
+  "module": "HeadDepth.Symmetric",
+  "source": "HeadDepth/Symmetric.lean",
+  "source_sha256_before": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a",
+  "source_sha256_after": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/HeadDepth/Symmetric.olean",
+    "HeadDepth/Symmetric.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 6.805,
+  "log": "HeadDepth.Symmetric.attempt-001.log",
+  "strict_warnings": false,
+  "success": true,
+  "olean_sha256": "e00badec11a3d94fd7caabb3b83774cd884793413f37cefc218b5a136525e87a"
+}

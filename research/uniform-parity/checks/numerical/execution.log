@@ -1,0 +1,6 @@
+{"id": "old_rc4-float32", "score": 0.3330352306365967, "signed_margin": -0.3330352306365967, "maximum_indices": [4095, 4096, 4097], "elapsed_seconds": 0.32199}
+{"id": "old_rc4-float64", "score": -0.5741968756372875, "signed_margin": 0.5741968756372875, "maximum_indices": [4096], "elapsed_seconds": 0.424425}
+{"id": "uniform-float32", "score": 0.9993293285369873, "signed_margin": -0.9993293285369873, "maximum_indices": [4095], "elapsed_seconds": 0.078801}
+{"id": "uniform-float64", "score": -0.9999876876326789, "signed_margin": 0.9999876876326789, "maximum_indices": [4096], "elapsed_seconds": 0.106898}
+{"id": "small_fixture-float64", "score": -0.9999366560501148, "signed_margin": 0.9999366560501148, "maximum_indices": [4], "elapsed_seconds": 0.000141}
+{"status": "completed", "elapsed_seconds": 1.061838, "peak_rss_mib": 77.796875, "conditional_top_logits_matched": 8193}

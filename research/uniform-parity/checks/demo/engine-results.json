@@ -1,0 +1,166 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-12T17:19:02.381Z",
+  "node": "v24.18.0",
+  "scope": "Independent browser JavaScript binary64 program. Finite selected checks, not exact-real proof or NumPy kernel certification.",
+  "data_sha256": "74016cc7bc3080ad6b10e5d3cd26f531c5bf4a3200506536bd8a45e0aaa1dad4",
+  "checks": [
+    {
+      "name": "full n8 NumPy fixture",
+      "passed": true,
+      "score": -0.9999366560501148,
+      "score_error": 0,
+      "maximum_logit_error": 0,
+      "maximum_weight_error": 7.174648137343064e-43
+    },
+    {
+      "name": "causal n8 NumPy fixture",
+      "passed": true,
+      "score": -0.9999366560501148,
+      "score_error": 0,
+      "maximum_logit_error": 0,
+      "maximum_weight_error": 7.174648137343064e-43
+    },
+    {
+      "name": "All n0..8 inputs with both masks",
+      "passed": true,
+      "forward_count": 1022
+    },
+    {
+      "name": "Invalid inputs and incompatible model contracts are rejected",
+      "passed": true
+    },
+    {
+      "name": "Matrix/evidence input is unchanged by every forward",
+      "passed": true
+    }
+  ],
+  "finite_exhaustive": [
+    {
+      "n": 0,
+      "mask": "full",
+      "input_count": 1,
+      "minimum_signed_margin": 1,
+      "failures": 0
+    },
+    {
+      "n": 0,
+      "mask": "causal",
+      "input_count": 1,
+      "minimum_signed_margin": 1,
+      "failures": 0
+    },
+    {
+      "n": 1,
+      "mask": "full",
+      "input_count": 2,
+      "minimum_signed_margin": 0.9993292997390671,
+      "failures": 0
+    },
+    {
+      "n": 1,
+      "mask": "causal",
+      "input_count": 2,
+      "minimum_signed_margin": 0.9993292997390671,
+      "failures": 0
+    },
+    {
+      "n": 2,
+      "mask": "full",
+      "input_count": 4,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 2,
+      "mask": "causal",
+      "input_count": 4,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 3,
+      "mask": "full",
+      "input_count": 8,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 3,
+      "mask": "causal",
+      "input_count": 8,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 4,
+      "mask": "full",
+      "input_count": 16,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 4,
+      "mask": "causal",
+      "input_count": 16,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 5,
+      "mask": "full",
+      "input_count": 32,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 5,
+      "mask": "causal",
+      "input_count": 32,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 6,
+      "mask": "full",
+      "input_count": 64,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 6,
+      "mask": "causal",
+      "input_count": 64,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 7,
+      "mask": "full",
+      "input_count": 128,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 7,
+      "mask": "causal",
+      "input_count": 128,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 8,
+      "mask": "full",
+      "input_count": 256,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    },
+    {
+      "n": 8,
+      "mask": "causal",
+      "input_count": 256,
+      "minimum_signed_margin": 0.9993290748196725,
+      "failures": 0
+    }
+  ]
+}

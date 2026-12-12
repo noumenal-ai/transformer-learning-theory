@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "operation": "standalone minimal export and one fresh six-module check after helper update",
+  "export_files": 26,
+  "exact_theorem_sources": 6,
+  "reporting_sources": 1,
+  "builder_sha256": "1552d025ae0a70d37d61e76d4d54d78318b299802385cb496c765c532ad468d8",
+  "current_runner_sha256": "763ab1640710794c1ad3b701d48434c8528f86a695cabd3e2de09166435e12bd",
+  "export_receipt_sha256": "836bfc2a9f9c025942feb3c397fa3d26a71a9ab5608d82751c18314aa2a9835b",
+  "export_manifest_sha256": "7863e5d55ed91fef4b7a18be8dea13588637375324ff55f8378412d22cb9b052",
+  "all_export_file_hashes_match": true,
+  "all_standalone_documentation_links_resolve": true,
+  "comparison_target_explicitly_rejected": true,
+  "lake_configuration_compile": {
+    "exit_code": 0,
+    "threads": 2,
+    "command": [
+      "lean",
+      "-j2",
+      "--plugin=<Lean toolchain>/lib/lean/libLake_shared.dylib",
+      "-o",
+      "<temporary ignored config object>",
+      "lakefile.lean"
+    ],
+    "log": "minimal-export-config.log",
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "initial_config_probe": "A direct Lean invocation omitted the Lake elaborator plugin and failed; the correctly initialized Lake-plugin check passed. No configuration source change was needed.",
+  "theorem_compilation": "Six unchanged theorem modules and AuditUniform compiled freshly from the standalone export after the runner update; no repeated thirteen-module check.",
+  "fresh_standalone_check": {
+    "result": "minimal-export-fresh/RESULT.json",
+    "result_sha256": "ae37a239643c4012cf9931d6b292e3628e6a14ccff18a95cbf2abc23bd0339b0",
+    "status": "PASS",
+    "project_modules": 6,
+    "audit_modules": 1,
+    "seconds": 26.289,
+    "source_inventory_count": 6,
+    "runner_sha256": "763ab1640710794c1ad3b701d48434c8528f86a695cabd3e2de09166435e12bd",
+    "same_uniform_signature_definition_axiom_output": true
+  }
+}
