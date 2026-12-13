@@ -1,16 +1,23 @@
-# Uniform attention parity: local research supplement
+# Uniform attention parity: research supplement
 
-This unpublished supplement integrates the supplied proof and numerical package for review.
-It lives on `research/uniform-supplement`, based on published RC4 source `3c51b56924c066da1188bb25447e2a9c73b42a62`.
-The published repository, article, release archive and Pages deployment remain unchanged.
+This supplement presents the fixed-layer exact-real parity construction, its selected Lean proof export and the recorded numerical precision boundary.
+It preserves the reviewed research snapshot `17bf29d` and the published RC4 evidence.
+Publication-facing copy and routes are separate from the frozen source snapshot offered below.
+
+- [Public supplement](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/).
+- [Interactive demonstration](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/demo/).
+- [Minimal proof ZIP](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/downloads/Noumenal_Uniform_Parity_Minimal_Proof.zip): the exact reviewed six-module export, with its successful standalone check and source hashes.
+- [Complete research ZIP](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/downloads/Noumenal_Uniform_Research_Supplement.zip): the reviewed source snapshot `17bf29d`, including historical local-review labels and receipts; this is not a snapshot of the current deployment.
+- [Literal matrix theorem source](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/proof/UniformModel.lean) and [bounded numerical reproduction code](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/experiments/reproduce_decisive.py).
 
 Start with the [contribution paragraph](docs/CONTRIBUTION.md), [exact statement and evidence status](docs/STATEMENT_AND_SCOPE.md), and [matched prior-work table](docs/PRIOR_WORK_COMPARISON.md).
 The selected judgment is a defensible new simultaneous resource statement within the focused comparison, with historical priority unresolved.
-The [proposed post and 60-second script](docs/POST_AND_VIDEO_SCRIPT.md) explain the capability theorem and its measured precision boundary together.
+The [publication post and 60-second script](docs/POST_AND_VIDEO_SCRIPT.md) explain the capability theorem and its measured precision boundary together.
 
 ## Open the demonstration
 
-From this directory:
+[Open the public demonstration](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/demo/).
+To run it locally from this directory:
 
 ```sh
 python3 -m http.server 8003 --bind 127.0.0.1
@@ -57,9 +64,9 @@ Historical failed and successful attempts remain distinguishable; only final suc
 The [proof source manifest](proof/SOURCE_MANIFEST.json) binds the exact original, RC4 refinement and new theorem bytes to their source revisions and archives.
 Public dependency caches, private source archives and compiled theorem objects are excluded from the review package.
 
-## Next decision
+## Open scientific questions
 
 The three scientific questions are equivalent prior work, weaker positional assumptions and a finite-precision guarantee.
 They are stated precisely in [the scope document](docs/STATEMENT_AND_SCOPE.md).
-Reviewing the paragraph and demonstration is the next routine integration step.
-Publication is a separate later action on the reviewed supplement, with no journal-review dependency and no new release candidate created here.
+The public proof and demonstration keep these questions distinct from the completed selected checks.
+Journal review is not a condition of access to this supplement.

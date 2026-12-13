@@ -88,10 +88,13 @@ class LaunchPipelineTest(unittest.TestCase):
         self.run_git('commit', '-qm', 'feat: launch fixture')
         self.root_patch = patch.object(build, 'ROOT', self.root)
         self.base_patch = patch.object(build, 'PUBLISHED_REV', self.base)
+        self.deployment_patch = patch.object(build, 'DEPLOYMENT_BASE', self.base)
         self.root_patch.start()
         self.base_patch.start()
+        self.deployment_patch.start()
         self.addCleanup(self.root_patch.stop)
         self.addCleanup(self.base_patch.stop)
+        self.addCleanup(self.deployment_patch.stop)
         self.output = Path(self.temp.name) / 'site'
 
     def run_git(self, *args):
@@ -167,7 +170,7 @@ class LaunchPipelineTest(unittest.TestCase):
         contents = {'index.html': b'review fixture'}
         contents.update(extra or {})
         manifest = {'schema_version': 1, 'source_commit': commit or self.run_git('rev-parse', 'HEAD').strip(),
-                    'source_dirty': False, 'published_base': self.base,
+                    'source_dirty': False, 'published_base': self.base, 'deployment_base': self.base,
                     'files': {name: hashlib.sha256(data).hexdigest() for name, data in contents.items()}}
         contents['release-manifest.json'] = json.dumps(manifest).encode()
         archive_path = Path(self.temp.name) / 'test-candidate.tar.gz'
@@ -348,6 +351,55 @@ class LaunchPipelineTest(unittest.TestCase):
     def test_publish_rejects_unintended_organization(self):
         with self.assertRaisesRegex(RuntimeError, 'noumenal-ai'):
             publish.publish(self.output, 'https://github.com/other/research.git', '0' * 64)
+
+    def test_supplement_routes_download_bytes_and_cache_exclusion(self):
+        self.put('research/uniform-parity/index.html', '<a href="demo/">Open demonstration</a>')
+        self.put('research/uniform-parity/demo/index.html', '<p>Exact reals; recorded CPU results</p>')
+        self.put('research/uniform-parity/downloads/proof.zip', 'exact reviewed archive fixture')
+        self.put('research/uniform-parity/proof/.gitignore', '.lake/\n')
+        self.put('research/uniform-parity/proof/.lake/cache.olean', 'private cache excluded')
+        self.run_git('add', 'research')
+        self.run_git('commit', '-qm', 'feat: reviewed supplement fixture')
+        with patch.object(publish, 'builder', build):
+            record = publish.prepare(self.root / '.launch-release')
+            extracted = Path(self.temp.name) / 'supplement'
+            extracted.mkdir()
+            manifest = publish.extract_verified(self.root / '.launch-release' / record['source_commit'][:12] / 'site.tar.gz', extracted)
+        self.assertEqual(manifest['deployment_base'], self.base)
+        self.assertFalse((extracted / 'uniform-parity/proof/.lake').exists())
+        handler = functools.partial(preview.PreviewHandler, directory=str(extracted), base_path='/project/')
+        server = ThreadingHTTPServer(('127.0.0.1', 0), handler)
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            base = f'http://127.0.0.1:{server.server_port}/project/uniform-parity/'
+            for route in ('', 'demo/', 'downloads/proof.zip'):
+                with urlopen(base + route) as response:
+                    self.assertEqual(response.status, 200)
+                    data = response.read()
+                    if route.endswith('.zip'):
+                        self.assertEqual(data, b'exact reviewed archive fixture')
+        finally:
+            server.shutdown()
+            server.server_close()
+            thread.join()
+
+    def test_current_deployment_route_cannot_disappear(self):
+        self.run_git('checkout', '-qb', 'newer-pages', self.base)
+        self.put('retained-rc4.txt', 'must remain byte-identical')
+        self.run_git('add', 'retained-rc4.txt')
+        self.run_git('commit', '-qm', 'fixture: later public route')
+        newer = self.run_git('rev-parse', 'HEAD').strip()
+        self.run_git('checkout', '-q', 'launch')
+        with patch.object(build, 'DEPLOYMENT_BASE', newer):
+            with self.assertRaisesRegex(RuntimeError, 'existing deployment route: retained-rc4.txt'):
+                build.build(self.output)
+
+    def test_publication_date_requires_new_freeze_after_india_date_change(self):
+        manifest = {'production': {'release_date': '2026-12-13'}}
+        publish.validate_publication_date(manifest, today='2026-12-13')
+        with self.assertRaisesRegex(RuntimeError, 'freeze a new candidate'):
+            publish.validate_publication_date(manifest, today='2026-12-14')
 
 
 if __name__ == '__main__':

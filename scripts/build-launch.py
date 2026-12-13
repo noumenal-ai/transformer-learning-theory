@@ -17,6 +17,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLISHED_REV = 'c91df02f609199f8a1d32637d73771c8b63d4afa'
+DEPLOYMENT_BASE = 'e8a89621f94c3e7a2566d67c0960a96603b7c7f3'
 MARKER = '.noumenal-launch-build'
 MARKER_TEXT = 'Owned by scripts/build-launch.py\n'
 
@@ -136,6 +137,46 @@ def public_formal_inputs() -> list[Path]:
     return result
 
 
+def public_supplement_inputs() -> list[Path]:
+    """Export the reviewable source inventory, excluding ignored caches and local outputs."""
+    prefix = 'research/uniform-parity'
+    names = git('ls-files', '-z', '--cached', '--others', '--exclude-standard', '--', prefix)
+    result = []
+    for name in sorted(set(names.split('\0')) - {''}):
+        path = ROOT / name
+        relative = path.relative_to(ROOT / prefix)
+        if any(part in {'.git', '.lake', '__pycache__', '.DS_Store'} for part in relative.parts):
+            raise RuntimeError(f'Cache or metadata cannot be a supplement input: {relative}')
+        if path.is_symlink() or any(p.is_symlink() for p in path.parents if p != ROOT and p.is_relative_to(ROOT)):
+            raise RuntimeError(f'Symlink cannot be a supplement input: {relative}')
+        if not path.is_file():
+            raise RuntimeError(f'Missing supplement input: {relative}')
+        result.append(path)
+    return result
+
+
+def verify_deployment_preservation(stage: Path) -> int:
+    """Keep every existing deployment blob except the explicit current-page metadata edits."""
+    replacements = {'index.html', 'release-config.json', 'release-manifest.json'}
+    count = 0
+    for entry in git('ls-tree', '-r', '-z', DEPLOYMENT_BASE).split('\0'):
+        if not entry:
+            continue
+        metadata, name = entry.split('\t', 1)
+        mode, kind, blob = metadata.split()
+        if kind != 'blob' or mode not in {'100644', '100755'}:
+            raise RuntimeError(f'Unexpected deployment entry: {name}')
+        if name in replacements:
+            continue
+        path = stage / name
+        data = path.read_bytes() if path.is_file() else None
+        actual = hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest() if data is not None else None
+        if actual != blob:
+            raise RuntimeError(f'Build altered an existing deployment route: {name}')
+        count += 1
+    return count
+
+
 def build(output: Path) -> dict:
     if output.is_symlink():
         raise RuntimeError('Build output must not be a symlink')
@@ -143,7 +184,7 @@ def build(output: Path) -> dict:
     root = ROOT.resolve()
     if output == root or root.is_relative_to(output):
         raise RuntimeError('Output must not replace the repository or an ancestor')
-    if any(output.is_relative_to(root / name) for name in ('launch', 'scripts', '.git')):
+    if any(output.is_relative_to(root / name) for name in ('launch', 'scripts', 'research', '.git')):
         raise RuntimeError('Build output must not replace source input or Git metadata')
     if output.exists():
         marker = output / MARKER
@@ -163,6 +204,8 @@ def build(output: Path) -> dict:
         render_production_page(stage / 'index.html', config)
         copy_input(ROOT / 'launch/demo', stage / 'demo')
         copy_input(ROOT / 'launch/evidence', stage / 'evidence')
+        for source in public_supplement_inputs():
+            copy_input(source, stage / 'uniform-parity' / source.relative_to(ROOT / 'research/uniform-parity'))
         formal_sources = public_formal_inputs()
         for formal_source in formal_sources:
             copy_input(formal_source, stage / 'formal-subset' / formal_source.relative_to(ROOT / 'launch/formal-subset'))
@@ -189,12 +232,16 @@ def build(output: Path) -> dict:
         if sha256(stage / 'original-index.html') != preserved['index.html']:
             raise RuntimeError('Original landing-page snapshot changed')
         (stage / MARKER).write_text(MARKER_TEXT)
+        deployment_preserved_count = verify_deployment_preservation(stage)
         manifest = {
             'schema_version': 1,
             'source_commit': git('rev-parse', 'HEAD'),
             'source_dirty': bool(git('status', '--porcelain', '--untracked-files=all')),
             'production': config,
             'published_base': PUBLISHED_REV,
+            'deployment_base': DEPLOYMENT_BASE,
+            'deployment_preserved_file_count': deployment_preserved_count,
+            'deployment_replaced_routes': ['index.html', 'release-config.json', 'release-manifest.json'],
             'preserved_file_count': len(preserved) - 1,
             'replaced_routes': ['index.html'],
             'original_landing_route': 'original-index.html',

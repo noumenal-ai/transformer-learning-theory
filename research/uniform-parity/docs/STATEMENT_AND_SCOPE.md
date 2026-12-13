@@ -102,6 +102,8 @@ They do establish that the exact-real margin alone does not certify this floatin
 3. What explicit precision/error condition guarantees the constructed computation, and can a stable implementation preserve it at growing lengths?
    Exact-real margin and a few successful float64 cases are insufficient.
 
-Routine follow-up is distinct: review the contribution wording and demo, optionally test cold-network dependency setup when the public services cooperate, then decide whether to publish the supplement.
+The reviewed supplement is published at [Noumenal](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/).
+Routine follow-up is distinct: review the launch clip before social distribution and optionally test cold-network dependency setup when the public services cooperate.
 None of those is a new theorem requirement or a journal-review dependency.
-No external outreach, new release freeze or public deployment is part of this integration.
+The historical integration receipts remain unchanged; the publication has a separate source commit, deployment and payload manifest.
+No social posting or external outreach is included in this publication.

@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-13T03:10:31.244Z",
+  "preview_base": "http://127.0.0.1:8004/transformer-learning-theory/uniform-parity/",
+  "public_base": "https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/",
+  "browser": "158.0.8127.108",
+  "checks": [
+    {
+      "name": "research home exposes the uniform-parity demonstration entry",
+      "status": "passed"
+    },
+    {
+      "name": "public entry and demo use canonical share metadata and the preserved figure",
+      "status": "passed",
+      "result": {
+        "entry": "https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/",
+        "demo": "https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/demo/",
+        "image_sha256": "34f32d82003963e09a6e56fabc972abb88b3b618a9601eb43cb0a5f789c60622"
+      }
+    },
+    {
+      "name": "publication labels preserve material assumptions and proof setup qualification",
+      "status": "passed"
+    },
+    {
+      "name": "both downloads have the exact reviewed archive hashes",
+      "status": "passed",
+      "result": [
+        {
+          "path": "downloads/Noumenal_Uniform_Parity_Minimal_Proof.zip",
+          "bytes": 50967,
+          "sha256": "e3a50709bd6551dc4f5f960604e43df634a158e741d46da3217c3e786362297c"
+        },
+        {
+          "path": "downloads/Noumenal_Uniform_Research_Supplement.zip",
+          "bytes": 6043617,
+          "sha256": "21fb8fb220cd86d75824bf2abba8c2b9379790d531477f5f6eca470d4e694006"
+        }
+      ]
+    },
+    {
+      "name": "all entry and demo local links resolve under the company project path",
+      "status": "passed",
+      "result": [
+        "/transformer-learning-theory/uniform-parity/#main",
+        "/transformer-learning-theory/uniform-parity/demo/",
+        "/transformer-learning-theory/uniform-parity/docs/STATEMENT_AND_SCOPE.md",
+        "/transformer-learning-theory/uniform-parity/proof/README.md",
+        "/transformer-learning-theory/uniform-parity/checks/formal/README.md",
+        "/transformer-learning-theory/uniform-parity/proof/UniformModel.lean",
+        "/transformer-learning-theory/uniform-parity/downloads/Noumenal_Uniform_Parity_Minimal_Proof.zip",
+        "/transformer-learning-theory/uniform-parity/downloads/Noumenal_Uniform_Research_Supplement.zip",
+        "/transformer-learning-theory/uniform-parity/docs/CONTRIBUTION.md",
+        "/transformer-learning-theory/uniform-parity/docs/PRIOR_WORK_COMPARISON.md",
+        "/transformer-learning-theory/uniform-parity/experiments/README.md",
+        "/transformer-learning-theory/uniform-parity/checks/numerical/NUMERICAL_REPRODUCTION.md",
+        "/transformer-learning-theory/uniform-parity/docs/POST_AND_VIDEO_SCRIPT.md",
+        "/transformer-learning-theory/uniform-parity/README.md",
+        "/transformer-learning-theory/uniform-parity/demo/#main",
+        "/transformer-learning-theory/uniform-parity/experiments/demo_trace.json",
+        "/transformer-learning-theory/uniform-parity/checks/formal/local-minimal-final-20261213/RESULT.json",
+        "/transformer-learning-theory/uniform-parity/"
+      ]
+    },
+    {
+      "name": "live browser fixture, bit interaction and tour remain functional",
+      "status": "passed"
+    },
+    {
+      "name": "recorded new and older results retain exact reviewed values",
+      "status": "passed"
+    },
+    {
+      "name": "entry and demo layout at 1440x1000",
+      "status": "passed"
+    },
+    {
+      "name": "entry and demo layout at 390x844",
+      "status": "passed"
+    },
+    {
+      "name": "entry and demo layout at 320x700",
+      "status": "passed"
+    },
+    {
+      "name": "failed trace fetch retains public-facing fallback",
+      "status": "passed"
+    },
+    {
+      "name": "reviewed programs, styles and numerical payload remain byte-identical",
+      "status": "passed",
+      "result": [
+        {
+          "path": "demo/demo.mjs",
+          "sha256": "38d3c897fad8ae4294ca01228992f2bcf19afc0e29f18e7502251954db00cb24"
+        },
+        {
+          "path": "demo/matrix-engine.mjs",
+          "sha256": "be40ef8d0a079d5b2da473e1b725e8063ff6a7fb153d292d090fcb6d2d464229"
+        },
+        {
+          "path": "demo/style.css",
+          "sha256": "e453d2be267fd5b8037bf13da9e566f0092cf7b1fc1c2120847879a0e228e421"
+        },
+        {
+          "path": "experiments/demo_trace.json",
+          "sha256": "74016cc7bc3080ad6b10e5d3cd26f531c5bf4a3200506536bd8a45e0aaa1dad4"
+        }
+      ]
+    },
+    {
+      "name": "normal publication preview has no browser errors or external requests",
+      "status": "passed"
+    }
+  ],
+  "failures": [],
+  "console_errors": [],
+  "page_errors": [],
+  "external_requests": [],
+  "viewports": [
+    {
+      "page": "entry",
+      "width": 1440,
+      "height": 1000,
+      "document": 1440,
+      "body": 1440
+    },
+    {
+      "page": "demo",
+      "width": 1440,
+      "height": 1000,
+      "document": 1440,
+      "body": 1440
+    },
+    {
+      "page": "entry",
+      "width": 390,
+      "height": 844,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "page": "demo",
+      "width": 390,
+      "height": 844,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "page": "entry",
+      "width": 320,
+      "height": 700,
+      "document": 320,
+      "body": 320
+    },
+    {
+      "page": "demo",
+      "width": 320,
+      "height": 700,
+      "document": 320,
+      "body": 320
+    }
+  ]
+}

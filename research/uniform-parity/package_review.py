@@ -46,7 +46,7 @@ def main():
         files[name] = git("show", "HEAD:" + path)
     manifest = {
         "schema_version": 1,
-        "kind": "Unpublished local research supplement, not a release candidate",
+        "kind": "Research supplement source snapshot; deployment identity is recorded separately",
         "source_commit": commit,
         "source_branch": branch,
         "published_rc4_source_commit": "3c51b56924c066da1188bb25447e2a9c73b42a62",

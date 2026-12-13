@@ -1,9 +1,9 @@
-# Proposed public explanation
+# Public explanation
 
-This is draft communication for review, not a sent post or an announced publication.
-The [local demonstration](../demo/index.html) contains a 60-second guided tour, editable small inputs, exact matrices and links to the evidence.
+The [public demonstration](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/demo/) contains a 60-second guided tour, editable small inputs, exact matrices and links to the evidence.
+This document supplies the publication text and script; its reader-test plan remains unsent.
 
-## Proposed short post
+## Short post
 
 What does a proof of a transformer's capability actually guarantee?
 
@@ -17,10 +17,10 @@ The real-valued theorem and the measured computer execution answer different que
 
 The proposed contribution is direct reciprocal-to-cubic addressing under simultaneous uniformity, no-MLP, linear-readout and constant-margin constraints.
 Reciprocal counting and positional lookup have precedents; our comparison credits them and leaves historical priority open.
-The source, proof checks, exact assumptions, recorded traces and prior-work table are ready for review in this supplement.
-
-Before posting, replace the final local pointer with reviewed public links.
-Do not imply the supplement is already on the published RC4 page.
+Explore the [demonstration](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/demo/), inspect the [statement and assumptions](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/docs/STATEMENT_AND_SCOPE.md), and download the [checked minimal proof](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/downloads/Noumenal_Uniform_Parity_Minimal_Proof.zip).
+The [source, recorded traces and prior-work comparison](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/) accompany the result.
+Reciprocal-count attention is credited to Yehudai et al.; the focused comparison also credits Hsu and Xu, Xie et al., Kozachinskiy, Steifer and Wałęga, and the one-layer head law of Viswanathan et al.
+The [complete research download](https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/downloads/Noumenal_Uniform_Research_Supplement.zip) preserves reviewed source snapshot `17bf29d`, rather than the current publication layout.
 
 ## Sixty-second script
 
@@ -35,7 +35,7 @@ Do not imply the supplement is already on the published RC4 page.
 
 Timing is a presentation target, not a claimed recorded voiceover duration.
 The tour can pause, seek and restart, and its motion respects the user's reduced-motion setting.
-No synthetic voice or video file has been generated.
+The interactive tour remains distinct from any separately recorded publication clip.
 
 ## Evidence used in the script
 
@@ -46,7 +46,7 @@ No synthetic voice or video file has been generated.
 
 ## Unsent clarity test
 
-After Ayush reviews the asset, a small reader test can ask:
+A separately authorized small reader test can ask:
 
 1. What exactly did the theorem prove?
 2. Which assumption explains why the recorded float32 result can disagree?

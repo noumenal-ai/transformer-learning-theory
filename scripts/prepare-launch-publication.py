@@ -2,6 +2,7 @@
 """Freeze a local release candidate; publish only via the explicit publish subcommand."""
 from __future__ import annotations
 import argparse
+from datetime import datetime
 import gzip
 import hashlib
 import importlib.util
@@ -12,6 +13,7 @@ import shutil
 import subprocess
 import tarfile
 import tempfile
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('launch_build', ROOT / 'scripts/build-launch.py')
@@ -23,14 +25,15 @@ def validate_release_inputs(commit: str) -> None:
     """Require every copied input to match its committed Git blob, including ignored files."""
     input_paths = ('launch/site', 'launch/demo', 'launch/evidence',
                    'launch/source/presentation-and-query.pdf', 'LICENSE', 'CITATION.cff')
-    entries = builder.git('ls-tree', '-r', '-z', commit, '--', *input_paths, 'launch/formal-subset')
+    entries = builder.git('ls-tree', '-r', '-z', commit, '--', *input_paths, 'launch/formal-subset', 'research/uniform-parity')
     expected = {}
     for entry in entries.split('\0'):
         if entry:
             metadata, name = entry.split('\t', 1)
             expected[name] = metadata.split()[2]
     formal_inputs = [str(path.relative_to(builder.ROOT)) for path in builder.public_formal_inputs()]
-    for input_path in (*input_paths, *formal_inputs):
+    supplement_inputs = [str(path.relative_to(builder.ROOT)) for path in builder.public_supplement_inputs()]
+    for input_path in (*input_paths, *formal_inputs, *supplement_inputs):
         source = builder.ROOT / input_path
         paths = list(source.rglob('*')) if source.is_dir() else [source]
         for path in paths:
@@ -78,6 +81,7 @@ def prepare(output: Path) -> dict:
                         archive.addfile(info, stream)
         digest = builder.sha256(archive_path)
         record = {'source_commit': commit, 'published_base': builder.PUBLISHED_REV,
+                  'deployment_base': builder.DEPLOYMENT_BASE,
                   'production': manifest['production'],
                   'archive': 'site.tar.gz', 'archive_sha256': digest,
                   'file_count': len(manifest['files']) + 1,
@@ -130,7 +134,15 @@ def extract_verified(archive_path: Path, destination: Path) -> dict:
             raise RuntimeError(f'Candidate checksum mismatch: {name}')
     if manifest.get('source_dirty') is not False or manifest.get('published_base') != builder.PUBLISHED_REV:
         raise RuntimeError('Candidate is not a clean release against the audited published base')
+    if manifest.get('deployment_base') != builder.DEPLOYMENT_BASE:
+        raise RuntimeError('Candidate does not name the audited current deployment base')
     return manifest
+
+
+def validate_publication_date(manifest: dict, today: str | None = None) -> None:
+    india_date = today or datetime.now(ZoneInfo('Asia/Kolkata')).date().isoformat()
+    if manifest.get('production', {}).get('release_date') != india_date:
+        raise RuntimeError('India publication date changed; update the source date and freeze a new candidate')
 
 
 def publish(candidate: Path, remote: str, reviewed_sha256: str) -> None:
@@ -149,13 +161,14 @@ def publish(candidate: Path, remote: str, reviewed_sha256: str) -> None:
         unpacked = temp_root / 'unpacked'
         unpacked.mkdir()
         manifest = extract_verified(frozen_archive, unpacked)
+        validate_publication_date(manifest)
         # Read destination before creating the local commit. A changed branch requires a new review.
         remote_ref = subprocess.check_output(['git', 'ls-remote', remote, 'refs/heads/gh-pages'], text=True).strip()
-        if remote_ref and remote_ref.split()[0] != builder.PUBLISHED_REV:
+        if not remote_ref or remote_ref.split()[0] != builder.DEPLOYMENT_BASE:
             raise RuntimeError('Destination gh-pages differs from the preserved base; rebuild and review before publication')
         checkout = temp_root / 'pages'
         subprocess.run(['git', 'clone', '--quiet', '--no-hardlinks', '--no-checkout', str(ROOT), str(checkout)], check=True)
-        subprocess.run(['git', '-C', str(checkout), 'checkout', '--quiet', '--detach', builder.PUBLISHED_REV], check=True)
+        subprocess.run(['git', '-C', str(checkout), 'checkout', '--quiet', '--detach', builder.DEPLOYMENT_BASE], check=True)
         for child in checkout.iterdir():
             if child.name == '.git':
                 continue
@@ -166,6 +179,7 @@ def publish(candidate: Path, remote: str, reviewed_sha256: str) -> None:
         deployment_commit = subprocess.check_output(['git', '-C', str(checkout), 'rev-parse', 'HEAD'], text=True).strip()
         print(f'Deployment commit before push: {deployment_commit}', flush=True)
         print(f'Reviewed archive SHA-256: {reviewed_sha256}', flush=True)
+        validate_publication_date(manifest)
         try:
             subprocess.run(['git', '-C', str(checkout), 'push', remote, 'HEAD:refs/heads/gh-pages'], check=True)
         except subprocess.CalledProcessError as error:
