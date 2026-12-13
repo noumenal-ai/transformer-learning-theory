@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Uniform Attention Parity | Noumenal</title>
+  <meta name="description" content="A fixed attention network computes parity at every finite length in exact reals. Explore the Lean proof, recorded precision boundary and complete evidence.">
+  <link rel="canonical" href="https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="What Does a Proof of Capability Guarantee?">
+  <meta property="og:description" content="One fixed attention network, an all-length exact-real parity proof, and a recorded floating-point boundary. Inspect the assumptions, code and proof.">
+  <meta property="og:url" content="https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/">
+  <meta property="og:image" content="https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/evidence/received/uniform_numeric/uniform_precision_boundary.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="2640">
+  <meta property="og:image:height" content="1520">
+  <meta property="og:image:alt" content="Recorded full-network parity execution: float32 selects the neighboring address while float64 returns the correct answer for 4,096 one-bits.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://noumenal-ai.github.io/transformer-learning-theory/uniform-parity/evidence/received/uniform_numeric/uniform_precision_boundary.png">
+  <meta name="twitter:image:alt" content="Recorded full-network parity execution: float32 selects the neighboring address while float64 returns the correct answer for 4,096 one-bits.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23152b36'/%3E%3Ctext x='8' y='24' fill='%23f4f0e7' font-family='serif' font-size='27'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="demo/style.css">
+  <style>.entry-actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.entry-actions a{display:inline-block;padding:12px 18px;border:1px solid var(--blue);border-radius:6px;text-decoration:none;font-size:14px}.entry-actions a:first-child{background:var(--blue);color:white}.entry-note{max-width:850px}.entry-downloads{margin-top:20px}.entry-downloads code{font-size:12px}.entry-proof{padding:35px 0}.entry-proof h2{margin-bottom:18px}.entry-proof .small{color:#d4dfdf}.entry-proof a{color:#b5dbdc}.entry-proof p+p{margin-top:12px}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to supplement</a>
+<header class="wrap"><a class="brand" href="https://noumenal-ai.github.io/transformer-learning-theory/">noumenal<span>RESEARCH</span></a><span class="draft">UNIFORM ATTENTION PARITY · RESEARCH SUPPLEMENT</span></header>
+<main id="main">
+<section class="hero wrap">
+  <p class="eyebrow">PROOF · CONSTRUCTION · EXECUTION</p>
+  <h1>What does a proof of<br><em>capability actually guarantee?</em></h1>
+  <p class="lede">One fixed attention network computes parity at every finite input length in exact real arithmetic. Its recorded float32 execution reveals a separate precision boundary.</p>
+  <div class="contract"><span>2 layers · 1 head each</span><span>7 coordinates per token · 2 per head</span><span>Exact-real signed margin &gt; ½</span></div>
+  <p class="material">The fixed positional rule contains an alternating parity feature and unbounded quadratic/cubic values. No MLP or layer normalization. Fixed linear readout. The final query sees every position, including itself. This is a construction, not a training result.</p>
+  <div class="entry-actions"><a href="demo/">Explore the 60-second demonstration</a><a href="docs/STATEMENT_AND_SCOPE.md">Read the exact statement</a></div>
+  <p class="small entry-note">Try small inputs with the separate live browser binary64 implementation, then inspect saved full-network CPU results at 4,096 one-bits. The correct float64 result and incorrect float32 result are recorded observations, not an all-length floating-point guarantee.</p>
+</section>
+<section class="proof-band entry-proof"><div class="wrap">
+  <p class="eyebrow">SELECTED LEAN CHECKS PASSED</p><h2>The literal matrices.<br>The assumptions beside them.</h2>
+  <p class="small entry-note">The six-module upper-theorem export and the thirteen-module comparison passed fresh local Lean 4.31 checks using exact-pinned public dependencies. New/refinement proofs passed with warnings treated as errors; the audited axioms are propext, Classical.choice and Quot.sound.</p>
+  <p class="small entry-note">The successful runs used an isolated complete public dependency cache. A successful cold-network dependency setup is not claimed. No private source archive is needed by the exported proof.</p>
+  <p><a href="proof/README.md">Build instructions and source credit</a> · <a href="checks/formal/README.md">Check receipts and limits</a> · <a href="proof/UniformModel.lean">Literal matrix source</a></p>
+</div></section>
+<section class="wrap panel entry-downloads" aria-labelledby="downloads-title">
+  <p class="eyebrow">REPRODUCE THE REVIEWED WORK</p><h2 id="downloads-title">Two downloads.<br>One explicit source snapshot.</h2>
+  <div class="evidence-grid">
+    <a href="downloads/Noumenal_Uniform_Parity_Minimal_Proof.zip" download><strong>Minimal proof ZIP</strong><span>The exact reviewed six-module export, with source hashes, credit and successful standalone check receipts.</span></a>
+    <a href="downloads/Noumenal_Uniform_Research_Supplement.zip" download><strong>Complete research ZIP</strong><span>Reviewed source snapshot <code>17bf29d</code>: proof sources, numerical programs, traces, prior-work comparison and historical review receipts.</span></a>
+  </div>
+  <p class="small">The complete ZIP preserves the reviewed source snapshot, including its historical local-review labels. It is not an archive of the current deployment. The downloaded proof and numerical source bytes have not been rewritten for publication.</p>
+</section>
+<section class="wrap panel" aria-labelledby="evidence-title">
+  <p class="eyebrow">FOLLOW THE EVIDENCE</p><h2 id="evidence-title">Capability and implementation.<br>Different guarantees.</h2>
+  <div class="evidence-grid">
+    <a href="docs/CONTRIBUTION.md"><strong>Contribution and attribution</strong><span>The direct reciprocal-to-cubic composition and its precise resource statement.</span></a>
+    <a href="docs/PRIOR_WORK_COMPARISON.md"><strong>Matched prior-work comparison</strong><span>Credited ingredients and the limits of the originality judgment.</span></a>
+    <a href="experiments/README.md"><strong>Numerical reproduction</strong><span>Four decisive full-network cases, exact traces, CPU settings and a separate small fixture.</span></a>
+    <a href="checks/numerical/NUMERICAL_REPRODUCTION.md"><strong>Observed precision boundary</strong><span>Actual local float32/float64 results, with the older RC4 construction kept separate.</span></a>
+    <a href="docs/POST_AND_VIDEO_SCRIPT.md"><strong>The 60-second explanation</strong><span>Publication text and evidence-linked script.</span></a>
+    <a href="README.md"><strong>Reproduction and evidence index</strong><span>Public routes, code, source preservation and outstanding scientific questions.</span></a>
+  </div>
+  <p class="small">Reciprocal counting, two-layer parity and positional lookup have precedents. The contribution is their direct composition under simultaneous uniformity, no-MLP, linear-readout and constant-margin constraints, within the focused comparison. Historical priority remains unresolved.</p>
+</section>
+</main>
+<footer class="wrap"><span>Noumenal · Uniform attention parity</span><a href="demo/">Interactive demonstration</a><a href="https://noumenal-ai.github.io/transformer-learning-theory/">Research home</a><span>Constructed weights · No training</span></footer>
+</body>
+</html>

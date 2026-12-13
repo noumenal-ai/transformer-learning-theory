@@ -1,0 +1,23 @@
+{
+  "module": "HeadDepth.Model",
+  "source": "HeadDepth/Model.lean",
+  "source_sha256_before": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0",
+  "source_sha256_after": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/HeadDepth/Model.olean",
+    "HeadDepth/Model.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 4.399,
+  "log": "HeadDepth.Model.attempt-001.log",
+  "strict_warnings": false,
+  "success": true,
+  "olean_sha256": "fc62effe0ab7b8ffa4b1f7d1293a2925d0b85a61caa63156e6ad5b08d7255377"
+}

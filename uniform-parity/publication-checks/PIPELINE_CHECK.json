@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "command": "python3 -m unittest discover -s scripts/tests -p 'test_launch_pipeline.py' -v",
+  "result": "Ran 20 tests in 5.497s",
+  "log_sha256": "b71c3538590016274ace3a92c20095e053e0f127e40382d381a6f093042467b4",
+  "new_checks": [
+    "supplement routes and exact download bytes over HTTP",
+    "cache exclusion in prepared payload",
+    "existing deployment route removal refused",
+    "India date change requires new freeze"
+  ],
+  "historical_receipts_unchanged": true
+}

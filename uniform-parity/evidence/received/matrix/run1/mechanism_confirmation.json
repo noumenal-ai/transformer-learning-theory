@@ -1,0 +1,639 @@
+{
+  "matrix_implementation_sha256": "7159f652b85986a543f93d7e0d1d3c341b9f783a76a945d3b6c36b8a883caf0a",
+  "confirmation_script_sha256": "3cb71f0baf454420010c029a2739b25db898c98ae8be6d6331b77af92165d918",
+  "original_model_source_sha256": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0",
+  "original_model_source_read": true,
+  "full_forward_cases": [
+    {
+      "n": 8192,
+      "k": 4096,
+      "input_pattern": "prefix",
+      "label_profile": "parity",
+      "dtype": "float32",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "full",
+      "beta": 1.0,
+      "lam": 2.0,
+      "score": 0.06304498016834259,
+      "signed_margin": -0.06304498016834259,
+      "correct": false,
+      "margin_above_half": false,
+      "mean": 0.49993896484375,
+      "exact_effective_count": "67108863/16384",
+      "effective_count_error": -6.103515625e-05,
+      "query": [
+        16384.0,
+        -2.0
+      ],
+      "maximum_logit": 33554432.0,
+      "maximum_indices": [
+        4096,
+        4097
+      ],
+      "target_weight": 0.468163400888443,
+      "weights_sum_float64": 0.9999999863860138,
+      "worst_label_margin_float64": -0.06367318460912796,
+      "real_formula_float64": -0.5741968743895972,
+      "label_profile_sha256": "8d614031942aa88d238394b6dfd76bd5f6dcda7cdfcc30617ad6f21ab0fc2a8c",
+      "block_size": 128,
+      "elapsed_seconds": 0.429,
+      "centered_query_control_score": -0.5741968154907227,
+      "centered_query_control_signed_margin": 0.5741968154907227,
+      "centered_query_control_count": 4096.0,
+      "near_target": [
+        {
+          "j": 4091,
+          "logit": 33554382.0,
+          "weight": 9.029701400322105e-23
+        },
+        {
+          "j": 4092,
+          "logit": 33554400.0,
+          "weight": 5.928899017381252e-15
+        },
+        {
+          "j": 4093,
+          "logit": 33554414.0,
+          "weight": 7.130119605847085e-09
+        },
+        {
+          "j": 4094,
+          "logit": 33554424.0,
+          "weight": 0.00015705132682342082
+        },
+        {
+          "j": 4095,
+          "logit": 33554430.0,
+          "weight": 0.06335902214050293
+        },
+        {
+          "j": 4096,
+          "logit": 33554432.0,
+          "weight": 0.468163400888443
+        },
+        {
+          "j": 4097,
+          "logit": 33554432.0,
+          "weight": 0.468163400888443
+        },
+        {
+          "j": 4098,
+          "logit": 33554424.0,
+          "weight": 0.00015705132682342082
+        },
+        {
+          "j": 4099,
+          "logit": 33554416.0,
+          "weight": 5.268484670750695e-08
+        },
+        {
+          "j": 4100,
+          "logit": 33554400.0,
+          "weight": 5.928899017381252e-15
+        },
+        {
+          "j": 4101,
+          "logit": 33554384.0,
+          "weight": 6.672096679066954e-22
+        }
+      ]
+    },
+    {
+      "n": 8192,
+      "k": 4096,
+      "input_pattern": "prefix",
+      "label_profile": "parity",
+      "dtype": "float32",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "causal",
+      "beta": 1.0,
+      "lam": 2.0,
+      "score": 0.06304498016834259,
+      "signed_margin": -0.06304498016834259,
+      "correct": false,
+      "margin_above_half": false,
+      "mean": 0.49993896484375,
+      "exact_effective_count": "67108863/16384",
+      "effective_count_error": -6.103515625e-05,
+      "query": [
+        16384.0,
+        -2.0
+      ],
+      "maximum_logit": 33554432.0,
+      "maximum_indices": [
+        4096,
+        4097
+      ],
+      "target_weight": 0.468163400888443,
+      "weights_sum_float64": 0.9999999863860138,
+      "worst_label_margin_float64": -0.06367318460912796,
+      "real_formula_float64": -0.5741968743895972,
+      "label_profile_sha256": "8d614031942aa88d238394b6dfd76bd5f6dcda7cdfcc30617ad6f21ab0fc2a8c",
+      "block_size": 128,
+      "elapsed_seconds": 0.546,
+      "centered_query_control_score": -0.5741968154907227,
+      "centered_query_control_signed_margin": 0.5741968154907227,
+      "centered_query_control_count": 4096.0,
+      "near_target": [
+        {
+          "j": 4091,
+          "logit": 33554382.0,
+          "weight": 9.029701400322105e-23
+        },
+        {
+          "j": 4092,
+          "logit": 33554400.0,
+          "weight": 5.928899017381252e-15
+        },
+        {
+          "j": 4093,
+          "logit": 33554414.0,
+          "weight": 7.130119605847085e-09
+        },
+        {
+          "j": 4094,
+          "logit": 33554424.0,
+          "weight": 0.00015705132682342082
+        },
+        {
+          "j": 4095,
+          "logit": 33554430.0,
+          "weight": 0.06335902214050293
+        },
+        {
+          "j": 4096,
+          "logit": 33554432.0,
+          "weight": 0.468163400888443
+        },
+        {
+          "j": 4097,
+          "logit": 33554432.0,
+          "weight": 0.468163400888443
+        },
+        {
+          "j": 4098,
+          "logit": 33554424.0,
+          "weight": 0.00015705132682342082
+        },
+        {
+          "j": 4099,
+          "logit": 33554416.0,
+          "weight": 5.268484670750695e-08
+        },
+        {
+          "j": 4100,
+          "logit": 33554400.0,
+          "weight": 5.928899017381252e-15
+        },
+        {
+          "j": 4101,
+          "logit": 33554384.0,
+          "weight": 6.672096679066954e-22
+        }
+      ]
+    },
+    {
+      "n": 8192,
+      "k": 4096,
+      "input_pattern": "prefix",
+      "label_profile": "parity",
+      "dtype": "float64",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "full",
+      "beta": 1.0,
+      "lam": 2.0,
+      "score": -0.5741968743895973,
+      "signed_margin": 0.5741968743895973,
+      "correct": true,
+      "margin_above_half": true,
+      "mean": 0.49993897229342116,
+      "exact_effective_count": "73786976294838198273/18014398509481984",
+      "effective_count_error": -4.5469183973523286e-13,
+      "query": [
+        16383.999999999998,
+        -2.0
+      ],
+      "maximum_logit": 33554431.999999993,
+      "maximum_indices": [
+        4096
+      ],
+      "target_weight": 0.7865707070419478,
+      "weights_sum_float64": 0.9999999999999999,
+      "worst_label_margin_float64": 0.5731414140838957,
+      "real_formula_float64": -0.5741968743895972,
+      "label_profile_sha256": "8d614031942aa88d238394b6dfd76bd5f6dcda7cdfcc30617ad6f21ab0fc2a8c",
+      "block_size": 128,
+      "elapsed_seconds": 2.2,
+      "centered_query_control_score": -0.5741968743895973,
+      "centered_query_control_signed_margin": 0.5741968743895973,
+      "centered_query_control_count": 4095.9999999999995,
+      "near_target": [
+        {
+          "j": 4091,
+          "logit": 33554381.999999993,
+          "weight": 1.5170981316200282e-22
+        },
+        {
+          "j": 4092,
+          "logit": 33554399.999999993,
+          "weight": 9.961261650047282e-15
+        },
+        {
+          "j": 4093,
+          "logit": 33554413.999999993,
+          "weight": 1.1979455936033156e-08
+        },
+        {
+          "j": 4094,
+          "logit": 33554423.999999993,
+          "weight": 0.00026386507641542857
+        },
+        {
+          "j": 4095,
+          "logit": 33554429.999999993,
+          "weight": 0.10645076942314471
+        },
+        {
+          "j": 4096,
+          "logit": 33554431.999999993,
+          "weight": 0.7865707070419478
+        },
+        {
+          "j": 4097,
+          "logit": 33554429.999999993,
+          "weight": 0.10645076942314471
+        },
+        {
+          "j": 4098,
+          "logit": 33554423.999999993,
+          "weight": 0.00026386507641542857
+        },
+        {
+          "j": 4099,
+          "logit": 33554413.999999993,
+          "weight": 1.1979455936033156e-08
+        },
+        {
+          "j": 4100,
+          "logit": 33554399.999999993,
+          "weight": 9.961261650047282e-15
+        },
+        {
+          "j": 4101,
+          "logit": 33554381.999999993,
+          "weight": 1.5170981316200282e-22
+        }
+      ]
+    },
+    {
+      "n": 8192,
+      "k": 4096,
+      "input_pattern": "prefix",
+      "label_profile": "parity",
+      "dtype": "float64",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "causal",
+      "beta": 1.0,
+      "lam": 2.0,
+      "score": -0.5741968743895973,
+      "signed_margin": 0.5741968743895973,
+      "correct": true,
+      "margin_above_half": true,
+      "mean": 0.49993897229342116,
+      "exact_effective_count": "73786976294838198273/18014398509481984",
+      "effective_count_error": -4.5469183973523286e-13,
+      "query": [
+        16383.999999999998,
+        -2.0
+      ],
+      "maximum_logit": 33554431.999999993,
+      "maximum_indices": [
+        4096
+      ],
+      "target_weight": 0.7865707070419478,
+      "weights_sum_float64": 0.9999999999999999,
+      "worst_label_margin_float64": 0.5731414140838957,
+      "real_formula_float64": -0.5741968743895972,
+      "label_profile_sha256": "8d614031942aa88d238394b6dfd76bd5f6dcda7cdfcc30617ad6f21ab0fc2a8c",
+      "block_size": 128,
+      "elapsed_seconds": 2.015,
+      "centered_query_control_score": -0.5741968743895973,
+      "centered_query_control_signed_margin": 0.5741968743895973,
+      "centered_query_control_count": 4095.9999999999995,
+      "near_target": [
+        {
+          "j": 4091,
+          "logit": 33554381.999999993,
+          "weight": 1.5170981316200282e-22
+        },
+        {
+          "j": 4092,
+          "logit": 33554399.999999993,
+          "weight": 9.961261650047282e-15
+        },
+        {
+          "j": 4093,
+          "logit": 33554413.999999993,
+          "weight": 1.1979455936033156e-08
+        },
+        {
+          "j": 4094,
+          "logit": 33554423.999999993,
+          "weight": 0.00026386507641542857
+        },
+        {
+          "j": 4095,
+          "logit": 33554429.999999993,
+          "weight": 0.10645076942314471
+        },
+        {
+          "j": 4096,
+          "logit": 33554431.999999993,
+          "weight": 0.7865707070419478
+        },
+        {
+          "j": 4097,
+          "logit": 33554429.999999993,
+          "weight": 0.10645076942314471
+        },
+        {
+          "j": 4098,
+          "logit": 33554423.999999993,
+          "weight": 0.00026386507641542857
+        },
+        {
+          "j": 4099,
+          "logit": 33554413.999999993,
+          "weight": 1.1979455936033156e-08
+        },
+        {
+          "j": 4100,
+          "logit": 33554399.999999993,
+          "weight": 9.961261650047282e-15
+        },
+        {
+          "j": 4101,
+          "logit": 33554381.999999993,
+          "weight": 1.5170981316200282e-22
+        }
+      ]
+    },
+    {
+      "n": 8192,
+      "k": 4096,
+      "input_pattern": "prefix",
+      "label_profile": "parity",
+      "dtype": "float32",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "full",
+      "beta": 1.0,
+      "lam": 2.0,
+      "score": 0.06304499506950378,
+      "signed_margin": -0.06304499506950378,
+      "correct": false,
+      "margin_above_half": false,
+      "mean": 0.49993896484375,
+      "exact_effective_count": "67108863/16384",
+      "effective_count_error": -6.103515625e-05,
+      "query": [
+        16384.0,
+        -2.0
+      ],
+      "maximum_logit": 33554432.0,
+      "maximum_indices": [
+        4096,
+        4097
+      ],
+      "target_weight": 0.468163400888443,
+      "weights_sum_float64": 0.9999999863860138,
+      "worst_label_margin_float64": -0.06367318460912796,
+      "real_formula_float64": -0.5741968743895972,
+      "label_profile_sha256": "8d614031942aa88d238394b6dfd76bd5f6dcda7cdfcc30617ad6f21ab0fc2a8c",
+      "block_size": 127,
+      "elapsed_seconds": 0.423,
+      "centered_query_control_score": -0.5741968154907227,
+      "centered_query_control_signed_margin": 0.5741968154907227,
+      "centered_query_control_count": 4096.0,
+      "near_target": [
+        {
+          "j": 4091,
+          "logit": 33554382.0,
+          "weight": 9.029701400322105e-23
+        },
+        {
+          "j": 4092,
+          "logit": 33554400.0,
+          "weight": 5.928899017381252e-15
+        },
+        {
+          "j": 4093,
+          "logit": 33554414.0,
+          "weight": 7.130119605847085e-09
+        },
+        {
+          "j": 4094,
+          "logit": 33554424.0,
+          "weight": 0.00015705132682342082
+        },
+        {
+          "j": 4095,
+          "logit": 33554430.0,
+          "weight": 0.06335902214050293
+        },
+        {
+          "j": 4096,
+          "logit": 33554432.0,
+          "weight": 0.468163400888443
+        },
+        {
+          "j": 4097,
+          "logit": 33554432.0,
+          "weight": 0.468163400888443
+        },
+        {
+          "j": 4098,
+          "logit": 33554424.0,
+          "weight": 0.00015705132682342082
+        },
+        {
+          "j": 4099,
+          "logit": 33554416.0,
+          "weight": 5.268484670750695e-08
+        },
+        {
+          "j": 4100,
+          "logit": 33554400.0,
+          "weight": 5.928899017381252e-15
+        },
+        {
+          "j": 4101,
+          "logit": 33554384.0,
+          "weight": 6.672096679066954e-22
+        }
+      ]
+    },
+    {
+      "n": 8192,
+      "k": 8191,
+      "input_pattern": "prefix",
+      "label_profile": "needle",
+      "dtype": "float32",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "full",
+      "beta": 1.0,
+      "lam": 2.0,
+      "score": -0.00016775727272033691,
+      "signed_margin": -0.00016775727272033691,
+      "correct": false,
+      "margin_above_half": false,
+      "mean": 0.99981689453125,
+      "exact_effective_count": "134209533/16384",
+      "effective_count_error": 0.49981689453125,
+      "query": [
+        32766.0,
+        -2.0
+      ],
+      "maximum_logit": 134201344.0,
+      "maximum_indices": [
+        8191,
+        8192
+      ],
+      "target_weight": 0.49991607666015625,
+      "weights_sum_float64": 0.9999999127471659,
+      "worst_label_margin_float64": -0.00016775942685343104,
+      "real_formula_float64": 0.5735566395772098,
+      "label_profile_sha256": "df9cb69a2b9867b0bec0b11c9f37b7536f9cc9c41a7bf87939447e4a1ea00194",
+      "block_size": 128,
+      "elapsed_seconds": 0.395,
+      "centered_query_control_score": -0.009077727794647217,
+      "centered_query_control_signed_margin": -0.009077727794647217,
+      "centered_query_control_count": 8191.5,
+      "near_target": [
+        {
+          "j": 8186,
+          "logit": 134201288.0,
+          "weight": 2.3900454111365714e-25
+        },
+        {
+          "j": 8187,
+          "logit": 134201312.0,
+          "weight": 6.331020285793706e-15
+        },
+        {
+          "j": 8188,
+          "logit": 134201312.0,
+          "weight": 6.331020285793706e-15
+        },
+        {
+          "j": 8189,
+          "logit": 134201328.0,
+          "weight": 5.625814125664874e-08
+        },
+        {
+          "j": 8190,
+          "logit": 134201336.0,
+          "weight": 0.00016770316869951785
+        },
+        {
+          "j": 8191,
+          "logit": 134201344.0,
+          "weight": 0.49991607666015625
+        },
+        {
+          "j": 8192,
+          "logit": 134201344.0,
+          "weight": 0.49991607666015625
+        }
+      ]
+    },
+    {
+      "n": 8192,
+      "k": 8191,
+      "input_pattern": "prefix",
+      "label_profile": "needle",
+      "dtype": "float32",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "full",
+      "beta": 1.0,
+      "lam": 2.0,
+      "score": -0.3334078788757324,
+      "signed_margin": -0.3334078788757324,
+      "correct": false,
+      "margin_above_half": false,
+      "mean": 0.999755859375,
+      "exact_effective_count": "33550335/4096",
+      "effective_count_error": -0.000244140625,
+      "query": [
+        32764.0,
+        -2.0
+      ],
+      "maximum_logit": 134184960.0,
+      "maximum_indices": [
+        8189,
+        8191,
+        8192
+      ],
+      "target_weight": 0.3332960307598114,
+      "weights_sum_float64": 0.999999938147053,
+      "worst_label_margin_float64": -0.3334078766274302,
+      "real_formula_float64": 0.5735566395772098,
+      "label_profile_sha256": "df9cb69a2b9867b0bec0b11c9f37b7536f9cc9c41a7bf87939447e4a1ea00194",
+      "block_size": 127,
+      "elapsed_seconds": 0.408,
+      "centered_query_control_score": 0.5735566020011902,
+      "centered_query_control_signed_margin": 0.5735566020011902,
+      "centered_query_control_count": 8191.0,
+      "near_target": [
+        {
+          "j": 8186,
+          "logit": 134184920.0,
+          "weight": 1.4159596041597238e-18
+        },
+        {
+          "j": 8187,
+          "logit": 134184928.0,
+          "weight": 4.2209163715492635e-15
+        },
+        {
+          "j": 8188,
+          "logit": 134184944.0,
+          "weight": 3.750752597397877e-08
+        },
+        {
+          "j": 8189,
+          "logit": 134184960.0,
+          "weight": 0.3332960307598114
+        },
+        {
+          "j": 8190,
+          "logit": 134184952.0,
+          "weight": 0.00011180836008861661
+        },
+        {
+          "j": 8191,
+          "logit": 134184960.0,
+          "weight": 0.3332960307598114
+        },
+        {
+          "j": 8192,
+          "logit": 134184960.0,
+          "weight": 0.3332960307598114
+        }
+      ]
+    }
+  ],
+  "exact_top_arithmetic": {
+    "scope": "Exact rational reconstruction of parameter/position storage and top logit arithmetic, conditional on the recorded bottom-layer mean; not an independent reconstruction of the BLAS reduction that produced that mean.",
+    "formed_logits_matched": 8193,
+    "recorded_mean_exact": "8191/16384",
+    "formed_q0_exact": "16384",
+    "target_index": 4096,
+    "next_index": 4097,
+    "true_next_position_square": 16785409,
+    "stored_next_position_square": "16785408",
+    "target_logit": "33554432",
+    "next_logit": "33554432",
+    "actual_logit_bytes_sha256": "924504056c72ff34786eb977a91dd915267cf65102903c7af31195ff1e3f4f05"
+  },
+  "selection": "Focused follow-up to observed failures; not preregistered or a population benchmark."
+}

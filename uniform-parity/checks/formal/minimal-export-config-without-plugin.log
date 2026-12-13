@@ -1,0 +1,5 @@
+lakefile.lean:3:0: error: elaboration function for `Lake.DSL.packageCommand` has not been implemented
+lakefile.lean:4:0: error: elaboration function for `Lake.DSL.requireDecl` has not been implemented
+lakefile.lean:5:0: error: elaboration function for `Lake.DSL.leanLibCommand` has not been implemented
+lakefile.lean:6:0: error: elaboration function for `Lake.DSL.leanLibCommand` has not been implemented
+lakefile.lean:7:0: error: elaboration function for `Lake.DSL.leanLibCommand` has not been implemented

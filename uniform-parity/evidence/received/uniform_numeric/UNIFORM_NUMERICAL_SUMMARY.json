@@ -1,0 +1,29 @@
+{
+  "status": "Completed numerical execution of candidate; exact-real all-length formal proof not supplied by this experiment",
+  "implementation_sha256": "9c1f63194f82cad4db54f557cf8e2b044d4d96adf585a01f794a47011b741fff",
+  "generic_layer_implementation_sha256": "7159f652b85986a543f93d7e0d1d3c341b9f783a76a945d3b6c36b8a883caf0a",
+  "results_sha256": "64c47ff93beb917aee0c1083eb46f108c5483e46584540d5d7c7ac66fb2d19f9",
+  "identical_projection_matrix_bytes_across_tested_lengths": true,
+  "projection_matrix_bytes": {
+    "float32": "5a9db5de4f72894da8a6e48459e4d7e7ed02fc6560e614e4a1a9fcb50efe0406",
+    "float64": "a2d702a5af0e51be099606b6a1940c72a1ac19b17b262962bcd1d9c99705708e"
+  },
+  "full_small_forwards": 8188,
+  "maximum_exhaustive_n": 10,
+  "minimum_small_signed_margin": 0.9993290748196725,
+  "selected_pruned_conditions": 210,
+  "full_large_confirmations": 8,
+  "one_distinct_float32_failing_input": {
+    "n": 4096,
+    "k": 4096,
+    "input": "all ones",
+    "full_and_causal_score": 0.9993293285369873,
+    "correct_label": false,
+    "float64_score": -0.9999876876326789
+  },
+  "elapsed_seconds": 2.572,
+  "positional_feature_scope": "Fixed length-independent rule includes explicit parity coordinate and unbounded quadratic/cubic magnitudes. Not a task-independent encoding or learned result.",
+  "no_training_or_paid_compute": true,
+  "new_lean_check": false,
+  "release_changed": false
+}

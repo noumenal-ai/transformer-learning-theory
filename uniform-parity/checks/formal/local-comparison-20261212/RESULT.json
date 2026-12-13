@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "status": "FAIL: TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+  "started_utc": "20261212T154833Z",
+  "scope": "comparison",
+  "selected_source_modules": [
+    "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+    "TLT_Proofs.Bridge.Lipschitz.AttentionLipschitzOnBall",
+    "HeadDepth.Model",
+    "GaussianMargin",
+    "UniformScalar",
+    "UniformModel",
+    "HeadDepth.Grammar",
+    "HeadDepth.LinearFractional",
+    "HeadDepth.ThresholdDegree",
+    "HeadDepth.Symmetric",
+    "HeadDepth.DepthAxis",
+    "HeadDepthMarginBridge",
+    "ConstantWidthLookup"
+  ],
+  "selected_source_count": 13,
+  "lean_version": "Lean (version 4.31.0, arm64-apple-darwin24.6.0, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "lean_binary_sha256": "1b370cfcbf44e80d1b004ab1b1ab9a4c73951f9f7c242140bcff9bc577576554",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "mathlib_revision": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "threads_per_process": 2,
+  "process_scheduling": "sequential",
+  "source_checks": [
+    {
+      "path": "HeadDepth/DepthAxis.lean",
+      "sha256": "ad02977d814f55dd0a0f8cd1606c6d0d17028cb043ef42b2afd27a535a5cdfec",
+      "matches": true
+    },
+    {
+      "path": "HeadDepth/Grammar.lean",
+      "sha256": "3afde92a19d15fc0892d0060e8674b357ea119a1e632a9d4c14a654632611b66",
+      "matches": true
+    },
+    {
+      "path": "HeadDepth/LinearFractional.lean",
+      "sha256": "c942b8d243e43b8956919b3832b91f7d1812d354788b27fc026251525d2bdd2e",
+      "matches": true
+    },
+    {
+      "path": "HeadDepth/Model.lean",
+      "sha256": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0",
+      "matches": true
+    },
+    {
+      "path": "HeadDepth/Symmetric.lean",
+      "sha256": "7383d01bbae5ddabb612257551af9044d534b4bb91aff7606eacd44027b40c4a",
+      "matches": true
+    },
+    {
+      "path": "HeadDepth/ThresholdDegree.lean",
+      "sha256": "acfa9d7374978a7401c2c9fc0bb98b5ae6010d51c36e03be37d883bcfee292d0",
+      "matches": true
+    },
+    {
+      "path": "TLT_Proofs/Bridge/Lipschitz/AttentionLipschitzOnBall.lean",
+      "sha256": "68edc7cf3493165c753bd6de248333c2dc8e9b8570e934b78541e77952020d90",
+      "matches": true
+    },
+    {
+      "path": "TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+      "sha256": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f",
+      "matches": true
+    },
+    {
+      "path": "GaussianMargin.lean",
+      "sha256": "883b7caff77c37673fb46c6754e279597acb50294fbef9154bf1a0f0a3a6846c",
+      "matches": true
+    },
+    {
+      "path": "HeadDepthMarginBridge.lean",
+      "sha256": "47896c0320b67f3f57a845e451bc8a589c03d58f54485da8fe262fa9ff19bafa",
+      "matches": true
+    },
+    {
+      "path": "ConstantWidthLookup.lean",
+      "sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+      "matches": true
+    },
+    {
+      "path": "UniformScalar.lean",
+      "sha256": "a865b353bc38846fc402a556d22ed07fd635f2253a3c676c6a3f1b94f29cc02e",
+      "matches": true
+    },
+    {
+      "path": "UniformModel.lean",
+      "sha256": "a1bb487bd7f280b53eca7c20d23da95ca38acf2636c7256397f7f471b1e8bab3",
+      "matches": true
+    }
+  ],
+  "source_manifest_sha256": "38a701ab83608751cec57a091aeda5ff891cbf07b687b7b26ecfed3c653ad863",
+  "runner_sha256": "bc9d069fa22eec29cc1448a6edebb091d97d3c122b9444de85749f94bff09280",
+  "checks": [
+    {
+      "label": "lake-update",
+      "command": [
+        "lake",
+        "update"
+      ],
+      "exit_code": 0,
+      "seconds": 47.98,
+      "log": "lake-update.log",
+      "log_sha256": "15cbc03e866f4fbc523635947570066c6f3d3e9dc229c157b806b25393f9f96f"
+    },
+    {
+      "label": "mathlib-cache",
+      "command": [
+        "lake",
+        "exe",
+        "cache",
+        "get",
+        "Mathlib.Algebra.BigOperators.Field",
+        "Mathlib.Algebra.MvPolynomial.Degrees",
+        "Mathlib.Algebra.Polynomial.Roots",
+        "Mathlib.Algebra.Ring.GeomSum",
+        "Mathlib.Analysis.Calculus.Deriv.Inv",
+        "Mathlib.Analysis.Calculus.FDeriv.Mul",
+        "Mathlib.Analysis.Calculus.FDeriv.Pi",
+        "Mathlib.Analysis.Calculus.MeanValue",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Data.ENat.Lattice",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.LinearAlgebra.Lagrange",
+        "Mathlib.LinearAlgebra.Matrix.Notation",
+        "Mathlib.RingTheory.Polynomial.Pochhammer",
+        "Mathlib.Tactic",
+        "Mathlib.Topology.Algebra.Polynomial",
+        "Mathlib.Topology.Order.IntermediateValue"
+      ],
+      "exit_code": 0,
+      "seconds": 283.384,
+      "log": "mathlib-cache.log",
+      "log_sha256": "c82ff22695b393d883ef46ade74ba96236df86ea517c0b152e96d50bd01e0c8a"
+    },
+    {
+      "label": "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian",
+      "command": [
+        "lean",
+        "-j2",
+        "-o",
+        ".lake/fresh-local-comparison-20261212/lib/lean/TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.olean",
+        "TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean"
+      ],
+      "exit_code": 1,
+      "seconds": 1.113,
+      "log": "TLT_Proofs.Bridge.Lipschitz.SoftmaxJacobian.log",
+      "log_sha256": "a0569b741e3447a4590cd6b73508c2ac169942db308d5c7d4c8889e643e8e6dc",
+      "source": "TLT_Proofs/Bridge/Lipschitz/SoftmaxJacobian.lean",
+      "source_sha256_before": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f",
+      "source_sha256_after": "906c82bd6a675915d9b0e7f5fe73eb82b01c8cbdd2609876a40459e70eaa3f4f",
+      "source_unchanged": true,
+      "strict_warnings": false
+    }
+  ],
+  "dependency_mode": "download pinned public dependencies and Mathlib cache",
+  "dependencies": [
+    {
+      "package": "mathlib",
+      "revision": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+      "tracked_source_clean": true
+    },
+    {
+      "package": "plausible",
+      "revision": "63045536fe95024e6c18fc7b48e03f506701c5bc",
+      "tracked_source_clean": true
+    },
+    {
+      "package": "LeanSearchClient",
+      "revision": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "tracked_source_clean": true
+    },
+    {
+      "package": "importGraph",
+      "revision": "5c7542ed018c78194f1e2b903eaf6a792b74c03d",
+      "tracked_source_clean": true
+    },
+    {
+      "package": "proofwidgets",
+      "revision": "24b0d9dc081c5423f8eec7e866c441e5184f29d9",
+      "tracked_source_clean": true
+    },
+    {
+      "package": "aesop",
+      "revision": "e3cb2f741431ce31bf73549fb52316a57368b06f",
+      "tracked_source_clean": true
+    },
+    {
+      "package": "Qq",
+      "revision": "f46324995fca5f0483b742e4eb4daec7f4ee50d2",
+      "tracked_source_clean": true
+    },
+    {
+      "package": "batteries",
+      "revision": "fa08db58b30eb033edcdab331bba000827f9f785",
+      "tracked_source_clean": true
+    },
+    {
+      "package": "Cli",
+      "revision": "92564e5770e4d09f2d86dfbf8ada1e9c715b384c",
+      "tracked_source_clean": true
+    }
+  ],
+  "lean_path_scope": "fresh selected outputs, then exact pinned public dependency build roots only"
+}

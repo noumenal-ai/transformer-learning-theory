@@ -1,0 +1,11 @@
+{
+  "status": "Authored files pass; received generated figures intentionally preserved",
+  "full_diff_check_exit_code": 2,
+  "diagnostic_count": 1722,
+  "files": [
+    "research/uniform-parity/evidence/received/matrix/matrix_precision_boundary.svg",
+    "research/uniform-parity/evidence/received/uniform_numeric/uniform_precision_boundary.svg"
+  ],
+  "authored_and_exported_non_received_files_exit_code": 0,
+  "reason": "Received generated SVG path lines contain trailing spaces. Exact preservation and the instruction not to manually edit generated files take precedence; these two files remain byte-identical to the supplied manifest."
+}

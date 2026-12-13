@@ -1,0 +1,823 @@
+{
+  "schema_version": 1,
+  "status": "running",
+  "started_utc": "2026-12-12T15:45:22.518698+00:00",
+  "implementation_sha256": "26cc6b4bb59d170e5450ca02ed4a908df46640d4383a49cb7aef440706abb893",
+  "source_files": {
+    "/Users/ayush/Development/noumenal_reasoning_work/noumenal-uniform-research/research/uniform-parity/evidence/received/matrix/matrix_lookup.py": "7159f652b85986a543f93d7e0d1d3c341b9f783a76a945d3b6c36b8a883caf0a",
+    "/Users/ayush/Development/noumenal_reasoning_work/noumenal-uniform-research/research/uniform-parity/evidence/received/uniform_numeric/uniform_matrix.py": "9c1f63194f82cad4db54f557cf8e2b044d4d96adf585a01f794a47011b741fff",
+    "/Users/ayush/Development/noumenal_reasoning_work/noumenal-uniform-research/research/uniform-parity/evidence/received/uniform_formal/UniformScalar.lean": "a865b353bc38846fc402a556d22ed07fd635f2253a3c676c6a3f1b94f29cc02e",
+    "/Users/ayush/Development/noumenal_reasoning_work/noumenal-uniform-research/research/uniform-parity/evidence/received/uniform_formal/UniformModel.lean": "a1bb487bd7f280b53eca7c20d23da95ca38acf2636c7256397f7f471b1e8bab3",
+    "/Users/ayush/Development/noumenal_reasoning_work/noumenal-uniform-research/research/uniform-parity/evidence/received/matrix/confirm_mechanism.py": "3cb71f0baf454420010c029a2739b25db898c98ae8be6d6331b77af92165d918",
+    "/Users/ayush/Development/noumenal_reasoning_work/noumenal-reasoning-integration/launch/evidence/theorem-review/reproducible/proofs/lean431/ConstantWidthLookup.lean": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+    "/Users/ayush/Development/noumenal_reasoning_work/private-handoff/theorem-integration/reproduction-work/lean431/transformer-program/head-depth/HeadDepth/Model.lean": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0"
+  },
+  "entry_point_adaptation": "New bounded wrapper imports original programs without source edits. Historical SOURCE/MODEL paths are unused; the two explicit source arguments are hash-verified separately.",
+  "environment": {
+    "python": "3.14.6",
+    "python_executable": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "numpy": "2.5.1",
+    "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "kernel": {
+      "system": "Darwin",
+      "release": "25.5.0",
+      "version": "Darwin Kernel Version 25.5.0: Tue Jun  9 22:28:34 PDT 2026; root:xnu-12377.121.10~1/RELEASE_ARM64_T6050"
+    },
+    "accelerate_framework": {
+      "CFBundleIdentifier": "com.apple.Accelerate",
+      "CFBundleVersion": "Accelerate 1.11",
+      "CFBundleShortVersionString": "1.11"
+    },
+    "numpy_configuration": "Build Dependencies:\n  blas:\n    detection method: system\n    found: true\n    include directory: unknown\n    lib directory: unknown\n    name: accelerate\n    openblas configuration: unknown\n    pc file directory: unknown\n    version: unknown\n  lapack:\n    detection method: system\n    found: true\n    include directory: unknown\n    lib directory: unknown\n    name: accelerate\n    openblas configuration: unknown\n    pc file directory: unknown\n    version: unknown\nCompilers:\n  c:\n    commands: cc\n    linker: ld64\n    name: clang\n    version: 15.0.0\n  c++:\n    commands: c++\n    linker: ld64\n    name: clang\n    version: 15.0.0\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.2.8\nMachine Information:\n  build:\n    cpu: aarch64\n    endian: little\n    family: aarch64\n    system: darwin\n  host:\n    cpu: aarch64\n    endian: little\n    family: aarch64\n    system: darwin\nPython Information:\n  path: /private/var/folders/g3/pffjr_y96bq06blnkf72x_hw0000gn/T/build-env-64cg25w5/bin/python\n  version: '3.14'\nSIMD Extensions:\n  baseline:\n  - NEON\n  - NEON_FP16\n  - NEON_VFPV4\n  - ASIMD\n  found:\n  - ASIMDHP\n  - ASIMDDP\n  not found:\n  - ASIMDFHM\n\n",
+    "numpy_runtime": "WARNING: `threadpoolctl` not found in system! Install it by `pip install threadpoolctl`. Once installed, try `np.show_runtime` again for more detailed build information\n[{'numpy_version': '2.5.1',\n  'python': '3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 '\n            '(clang-2100.0.123.102)]',\n  'uname': uname_result(system='Darwin', node='Ayushs-MacBook-Pro-2.local', release='25.5.0', version='Darwin Kernel Version 25.5.0: Tue Jun  9 22:28:34 PDT 2026; root:xnu-12377.121.10~1/RELEASE_ARM64_T6050', machine='arm64')},\n {'simd_extensions': {'baseline': ['NEON', 'NEON_FP16', 'NEON_VFPV4', 'ASIMD'],\n                      'found': ['ASIMDHP', 'ASIMDDP'],\n                      'not_found': ['ASIMDFHM']}},\n {'ignore_floating_point_errors_in_matmul': True}]\n",
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "thread_scope": "Thread limits set to one before importing NumPy. Runtime worker count is not independently measured.",
+    "array_byte_order": "little",
+    "numpy_error_settings": {
+      "divide": "warn",
+      "over": "warn",
+      "under": "ignore",
+      "invalid": "warn"
+    },
+    "reduction_settings": {
+      "query_block_size": 128,
+      "mask": "full",
+      "beta": 1,
+      "softmax": "Copy logits, subtract row maximum, dtype exp, sum(axis=1, keepdims=True, dtype=z.dtype), divide in dtype.",
+      "projection_and_readout": "Unmodified NumPy matmul from received layer_all/full_model/full_forward; BLAS chooses internal kernel and reduction order.",
+      "position_storage_old": "j is formed in state dtype; j*j is multiplied in that dtype.",
+      "position_storage_uniform": "r^2 and r^3 are formed as int64, then converted once to state dtype."
+    }
+  },
+  "execution_scope": "All token outputs in both layers, full mask, query blocks of 128.",
+  "decisive_forward_count": 4,
+  "additional_small_fixture_count": 1,
+  "budget": {
+    "hard_timeout_seconds": 120,
+    "expected_process_peak_mib_below": 250,
+    "largest_attention_block_shape": [
+      128,
+      8193
+    ],
+    "largest_float64_block_bytes": 8389632
+  },
+  "cases": [
+    {
+      "n": 8192,
+      "k": 4096,
+      "input_pattern": "prefix",
+      "label_profile": "parity",
+      "dtype": "float32",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "full",
+      "beta": 1,
+      "lam": 2.0,
+      "score": 0.3330352306365967,
+      "signed_margin": -0.3330352306365967,
+      "correct": false,
+      "margin_above_half": false,
+      "mean": 0.499969482421875,
+      "exact_effective_count": "134225919/32768",
+      "effective_count_error": 0.249969482421875,
+      "query": [
+        16385.0,
+        -2.0
+      ],
+      "maximum_logit": 33558528.0,
+      "maximum_indices": [
+        4095,
+        4096,
+        4097
+      ],
+      "target_weight": 0.3332587778568268,
+      "weights_sum_float64": 0.9999999628209382,
+      "worst_label_margin_float64": -0.3334824071072846,
+      "real_formula_float64": -0.5741968743895973,
+      "label_profile_sha256": "8d614031942aa88d238394b6dfd76bd5f6dcda7cdfcc30617ad6f21ab0fc2a8c",
+      "id": "old_rc4-float32",
+      "family": "old_rc4",
+      "block_size": 128,
+      "elapsed_seconds": 0.32199,
+      "target_label": -1,
+      "expected_parity": "even",
+      "input": {
+        "format": "int8 bytes, 0/1",
+        "length": 8192,
+        "ones": 4096,
+        "description": "4096 ones followed by 4096 zeros",
+        "sha256": "0bc940b96dd1e465f86d0a757d6a732aae260f29b45f5f9db4bc0776fb85f19e"
+      },
+      "top_two_attention_addresses": [
+        {
+          "index": 4095,
+          "position_r": 4095,
+          "logit": 33558528.0,
+          "weight": 0.3332587778568268,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4096,
+          "position_r": 4096,
+          "logit": 33558528.0,
+          "weight": 0.3332587778568268,
+          "label": -1,
+          "is_target": true
+        }
+      ],
+      "near_target": [
+        {
+          "index": 4091,
+          "position_r": 4091,
+          "logit": 33558472.0,
+          "weight": 1.5932745729670052e-25,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4092,
+          "position_r": 4092,
+          "logit": 33558492.0,
+          "weight": 7.730012750475394e-17,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4093,
+          "position_r": 4093,
+          "logit": 33558504.0,
+          "weight": 1.2580966650410641e-11,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4094,
+          "position_r": 4094,
+          "logit": 33558520.0,
+          "weight": 0.00011179586726939306,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4095,
+          "position_r": 4095,
+          "logit": 33558528.0,
+          "weight": 0.3332587778568268,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4096,
+          "position_r": 4096,
+          "logit": 33558528.0,
+          "weight": 0.3332587778568268,
+          "label": -1,
+          "is_target": true
+        },
+        {
+          "index": 4097,
+          "position_r": 4097,
+          "logit": 33558528.0,
+          "weight": 0.3332587778568268,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4098,
+          "position_r": 4098,
+          "logit": 33558520.0,
+          "weight": 0.00011179586726939306,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4099,
+          "position_r": 4099,
+          "logit": 33558512.0,
+          "weight": 3.750333377183779e-08,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4100,
+          "position_r": 4100,
+          "logit": 33558496.0,
+          "weight": 4.220444574197643e-15,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4101,
+          "position_r": 4101,
+          "logit": 33558488.0,
+          "weight": 1.4158013024699965e-18,
+          "label": 1,
+          "is_target": false
+        }
+      ],
+      "target_attention_weight": 0.3332587778568268,
+      "matrix_bytes_sha256": "2877eba0ebe83adb8c364aac69eae1c14f732984616835f23c93ecdd4e7ded9f",
+      "reference_comparison": {
+        "reference_score": 0.06304498016834259,
+        "local_score": 0.3330352306365967,
+        "score_difference": 0.2699902504682541,
+        "reference_maximum_indices": [
+          4096,
+          4097
+        ],
+        "local_maximum_indices": [
+          4095,
+          4096,
+          4097
+        ],
+        "same_classification": true,
+        "same_maximum_indices": false,
+        "interpretation": "Observed platform comparison, not an equality assertion or precision theorem."
+      },
+      "trace_file": {
+        "path": "traces/old_rc4-float32.npz",
+        "sha256": "824ebdbc262f364c08d459dfc8ad728d3ac4c5a6e882d2f16f61855237a7eea7",
+        "contents": "Exact input, labels, eight matrices and final-query trace. Every token output was evaluated; non-query final states are not retained."
+      }
+    },
+    {
+      "n": 8192,
+      "k": 4096,
+      "input_pattern": "prefix",
+      "label_profile": "parity",
+      "dtype": "float64",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "mask": "full",
+      "beta": 1,
+      "lam": 2.0,
+      "score": -0.5741968756372875,
+      "signed_margin": 0.5741968756372875,
+      "correct": true,
+      "margin_above_half": true,
+      "mean": 0.49993897229342116,
+      "exact_effective_count": "73786976294838198273/18014398509481984",
+      "effective_count_error": -4.5469183973523286e-13,
+      "query": [
+        16383.999999999998,
+        -2.0
+      ],
+      "maximum_logit": 33554431.999999993,
+      "maximum_indices": [
+        4096
+      ],
+      "target_weight": 0.7865707076673393,
+      "weights_sum_float64": 1.0,
+      "worst_label_margin_float64": 0.5731414153346786,
+      "real_formula_float64": -0.5741968743895973,
+      "label_profile_sha256": "8d614031942aa88d238394b6dfd76bd5f6dcda7cdfcc30617ad6f21ab0fc2a8c",
+      "id": "old_rc4-float64",
+      "family": "old_rc4",
+      "block_size": 128,
+      "elapsed_seconds": 0.424425,
+      "target_label": -1,
+      "expected_parity": "even",
+      "input": {
+        "format": "int8 bytes, 0/1",
+        "length": 8192,
+        "ones": 4096,
+        "description": "4096 ones followed by 4096 zeros",
+        "sha256": "0bc940b96dd1e465f86d0a757d6a732aae260f29b45f5f9db4bc0776fb85f19e"
+      },
+      "top_two_attention_addresses": [
+        {
+          "index": 4096,
+          "position_r": 4096,
+          "logit": 33554431.999999993,
+          "weight": 0.7865707076673393,
+          "label": -1,
+          "is_target": true
+        },
+        {
+          "index": 4095,
+          "position_r": 4095,
+          "logit": 33554429.999999993,
+          "weight": 0.10645076950778225,
+          "label": 1,
+          "is_target": false
+        }
+      ],
+      "near_target": [
+        {
+          "index": 4091,
+          "position_r": 4091,
+          "logit": 33554381.999999993,
+          "weight": 1.5170981328262519e-22,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4092,
+          "position_r": 4092,
+          "logit": 33554399.999999993,
+          "weight": 9.961261657967345e-15,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4093,
+          "position_r": 4093,
+          "logit": 33554413.999999993,
+          "weight": 1.1979455945557856e-08,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4094,
+          "position_r": 4094,
+          "logit": 33554423.999999993,
+          "weight": 0.0002638650766252241,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4095,
+          "position_r": 4095,
+          "logit": 33554429.999999993,
+          "weight": 0.10645076950778225,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4096,
+          "position_r": 4096,
+          "logit": 33554431.999999993,
+          "weight": 0.7865707076673393,
+          "label": -1,
+          "is_target": true
+        },
+        {
+          "index": 4097,
+          "position_r": 4097,
+          "logit": 33554429.999999985,
+          "weight": 0.1064507687146622,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4098,
+          "position_r": 4098,
+          "logit": 33554423.999999985,
+          "weight": 0.000263865074659276,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4099,
+          "position_r": 4099,
+          "logit": 33554413.999999985,
+          "weight": 1.1979455856303953e-08,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4100,
+          "position_r": 4100,
+          "logit": 33554399.999999985,
+          "weight": 9.96126158375016e-15,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4101,
+          "position_r": 4101,
+          "logit": 33554381.999999985,
+          "weight": 1.5170981215229902e-22,
+          "label": 1,
+          "is_target": false
+        }
+      ],
+      "target_attention_weight": 0.7865707076673393,
+      "matrix_bytes_sha256": "2b49f1ecf367fc9dbf252fef645db6daf2c2b0e72ca52fdf60588efa200dcb99",
+      "reference_comparison": {
+        "reference_score": -0.5741968743895973,
+        "local_score": -0.5741968756372875,
+        "score_difference": -1.2476901734004286e-09,
+        "reference_maximum_indices": [
+          4096
+        ],
+        "local_maximum_indices": [
+          4096
+        ],
+        "same_classification": true,
+        "same_maximum_indices": true,
+        "interpretation": "Observed platform comparison, not an equality assertion or precision theorem."
+      },
+      "trace_file": {
+        "path": "traces/old_rc4-float64.npz",
+        "sha256": "92b2e4da80797f9d8ab7d39adbcfc1465efd5c9d02b0f13ff6cfdcab72ee6680",
+        "contents": "Exact input, labels, eight matrices and final-query trace. Every token output was evaluated; non-query final states are not retained."
+      }
+    },
+    {
+      "n": 4096,
+      "k": 4096,
+      "input_pattern": "all_ones",
+      "dtype": "float32",
+      "mask": "full",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "score": 0.9993293285369873,
+      "signed_margin": -0.9993293285369873,
+      "correct": false,
+      "t": 0.00024408103490713984,
+      "reciprocal_reference": 0.000244081034903588,
+      "implied_count": 4095.999999940381,
+      "query": [
+        12.0,
+        -0.0019526482792571187
+      ],
+      "maximum_indices": [
+        4095
+      ],
+      "target_attention_weight": 0.00033535013790242374,
+      "ideal_reciprocal_cubic_reference": -0.9999876876326774,
+      "matrix_bytes_sha256": "5a9db5de4f72894da8a6e48459e4d7e7ed02fc6560e614e4a1a9fcb50efe0406",
+      "id": "uniform-float32",
+      "family": "uniform",
+      "block_size": 128,
+      "elapsed_seconds": 0.078801,
+      "beta": 1,
+      "target_label": -1,
+      "expected_parity": "even",
+      "input": {
+        "format": "int8 bytes, 0/1",
+        "length": 4096,
+        "ones": 4096,
+        "description": "4096 ones followed by 0 zeros",
+        "sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9"
+      },
+      "top_two_attention_addresses": [
+        {
+          "index": 4095,
+          "position_r": 4096,
+          "logit": 67141624.0,
+          "weight": 0.9996646642684937,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4096,
+          "position_r": 4097,
+          "logit": 67141616.0,
+          "weight": 0.00033535013790242374,
+          "label": -1,
+          "is_target": true
+        }
+      ],
+      "near_target": [
+        {
+          "index": 4091,
+          "position_r": 4092,
+          "logit": 67141336.0,
+          "weight": 0.0,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4092,
+          "position_r": 4093,
+          "logit": 67141448.0,
+          "weight": 0.0,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4093,
+          "position_r": 4094,
+          "logit": 67141528.0,
+          "weight": 2.03048147480666e-42,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4094,
+          "position_r": 4095,
+          "logit": 67141592.0,
+          "weight": 1.265991875405454e-14,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4095,
+          "position_r": 4096,
+          "logit": 67141624.0,
+          "weight": 0.9996646642684937,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4096,
+          "position_r": 4097,
+          "logit": 67141616.0,
+          "weight": 0.00033535013790242374,
+          "label": -1,
+          "is_target": true
+        }
+      ],
+      "maximum_logit": 67141624.0,
+      "reference_comparison": {
+        "reference_score": 0.9993293285369873,
+        "local_score": 0.9993293285369873,
+        "score_difference": 0.0,
+        "reference_maximum_indices": [
+          4095
+        ],
+        "local_maximum_indices": [
+          4095
+        ],
+        "same_classification": true,
+        "same_maximum_indices": true,
+        "interpretation": "Observed platform comparison, not an equality assertion or precision theorem."
+      },
+      "trace_file": {
+        "path": "traces/uniform-float32.npz",
+        "sha256": "0bd17c950dcd7c9d8fb9a325c3d83529448d4d189e2933f9f56c7e8b25e85212",
+        "contents": "Exact input, labels, eight matrices and final-query trace. Every token output was evaluated; non-query final states are not retained."
+      }
+    },
+    {
+      "n": 4096,
+      "k": 4096,
+      "input_pattern": "all_ones",
+      "dtype": "float64",
+      "mask": "full",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "score": -0.9999876876326789,
+      "signed_margin": 0.9999876876326789,
+      "correct": true,
+      "t": 0.000244081034903588,
+      "reciprocal_reference": 0.000244081034903588,
+      "implied_count": 4096.0,
+      "query": [
+        12.0,
+        -0.001952648279228704
+      ],
+      "maximum_indices": [
+        4096
+      ],
+      "target_attention_weight": 0.9999938438163394,
+      "ideal_reciprocal_cubic_reference": -0.9999876876326774,
+      "matrix_bytes_sha256": "a2d702a5af0e51be099606b6a1940c72a1ac19b17b262962bcd1d9c99705708e",
+      "id": "uniform-float64",
+      "family": "uniform",
+      "block_size": 128,
+      "elapsed_seconds": 0.106898,
+      "beta": 1,
+      "target_label": -1,
+      "expected_parity": "even",
+      "input": {
+        "format": "int8 bytes, 0/1",
+        "length": 4096,
+        "ones": 4096,
+        "description": "4096 ones followed by 0 zeros",
+        "sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9"
+      },
+      "top_two_attention_addresses": [
+        {
+          "index": 4096,
+          "position_r": 4097,
+          "logit": 67141636.0,
+          "weight": 0.9999938438163394,
+          "label": -1,
+          "is_target": true
+        },
+        {
+          "index": 4095,
+          "position_r": 4096,
+          "logit": 67141624.00195265,
+          "weight": 6.156183660522753e-06,
+          "label": 1,
+          "is_target": false
+        }
+      ],
+      "near_target": [
+        {
+          "index": 4091,
+          "position_r": 4092,
+          "logit": 67141336.24408104,
+          "weight": 6.571368205511412e-131,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4092,
+          "position_r": 4093,
+          "logit": 67141444.12496948,
+          "weight": 4.674448265584138e-84,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4093,
+          "position_r": 4094,
+          "logit": 67141528.0527215,
+          "weight": 1.3154972287917396e-47,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4094,
+          "position_r": 4095,
+          "logit": 67141588.01562119,
+          "weight": 1.4475927175301443e-21,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 4095,
+          "position_r": 4096,
+          "logit": 67141624.00195265,
+          "weight": 6.156183660522753e-06,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4096,
+          "position_r": 4097,
+          "logit": 67141636.0,
+          "weight": 0.9999938438163394,
+          "label": -1,
+          "is_target": true
+        }
+      ],
+      "maximum_logit": 67141636.0,
+      "reference_comparison": {
+        "reference_score": -0.9999876876326789,
+        "local_score": -0.9999876876326789,
+        "score_difference": 0.0,
+        "reference_maximum_indices": [
+          4096
+        ],
+        "local_maximum_indices": [
+          4096
+        ],
+        "same_classification": true,
+        "same_maximum_indices": true,
+        "interpretation": "Observed platform comparison, not an equality assertion or precision theorem."
+      },
+      "trace_file": {
+        "path": "traces/uniform-float64.npz",
+        "sha256": "e41a486d4e5be4af3bf8a930a52db25f042c8ebf123122f137b7dfe1811462bf",
+        "contents": "Exact input, labels, eight matrices and final-query trace. Every token output was evaluated; non-query final states are not retained."
+      }
+    },
+    {
+      "n": 8,
+      "k": 4,
+      "input_pattern": "explicit_fixture",
+      "dtype": "float64",
+      "mask": "full",
+      "execution_scope": "full all-token two-layer matrix forward",
+      "score": -0.9999366560501148,
+      "signed_margin": 0.9999366560501148,
+      "correct": true,
+      "t": 0.2,
+      "reciprocal_reference": 0.2,
+      "implied_count": 4.0,
+      "query": [
+        12.0,
+        -1.6
+      ],
+      "maximum_indices": [
+        4
+      ],
+      "target_attention_weight": 0.9999683280250569,
+      "ideal_reciprocal_cubic_reference": -0.9999366560501148,
+      "matrix_bytes_sha256": "a2d702a5af0e51be099606b6a1940c72a1ac19b17b262962bcd1d9c99705708e",
+      "id": "small_fixture-float64",
+      "family": "small_fixture",
+      "block_size": 128,
+      "elapsed_seconds": 0.000141,
+      "beta": 1,
+      "target_label": -1,
+      "expected_parity": "even",
+      "input": {
+        "format": "int8 bytes, 0/1",
+        "length": 8,
+        "ones": 4,
+        "description": "explicit fixture",
+        "sha256": "411ae353ce6d794976d3db7ab69f89c0cba1102dd194a30d87dca282a32049c1",
+        "bits": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "top_two_attention_addresses": [
+        {
+          "index": 4,
+          "position_r": 5,
+          "logit": 100.0,
+          "weight": 0.9999683280250569,
+          "label": -1,
+          "is_target": true
+        },
+        {
+          "index": 3,
+          "position_r": 4,
+          "logit": 89.6,
+          "weight": 3.0431519151564163e-05,
+          "label": 1,
+          "is_target": false
+        }
+      ],
+      "near_target": [
+        {
+          "index": 0,
+          "position_r": 1,
+          "logit": 10.4,
+          "weight": 1.2223643246068772e-39,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 1,
+          "position_r": 2,
+          "logit": 35.2,
+          "weight": 7.206158620397312e-29,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 2,
+          "position_r": 3,
+          "logit": 64.8,
+          "weight": 5.1620294964326e-16,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 3,
+          "position_r": 4,
+          "logit": 89.6,
+          "weight": 3.0431519151564163e-05,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 4,
+          "position_r": 5,
+          "logit": 100.0,
+          "weight": 0.9999683280250569,
+          "label": -1,
+          "is_target": true
+        },
+        {
+          "index": 5,
+          "position_r": 6,
+          "logit": 86.39999999999998,
+          "weight": 1.2404557910275953e-06,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 6,
+          "position_r": 7,
+          "logit": 39.19999999999993,
+          "weight": 3.9344292951906016e-27,
+          "label": -1,
+          "is_target": false
+        },
+        {
+          "index": 7,
+          "position_r": 8,
+          "logit": -51.200000000000045,
+          "weight": 2.161028930809596e-66,
+          "label": 1,
+          "is_target": false
+        },
+        {
+          "index": 8,
+          "position_r": 9,
+          "logit": -194.4000000000001,
+          "weight": 1.3921651968394985e-128,
+          "label": -1,
+          "is_target": false
+        }
+      ],
+      "maximum_logit": 100.0,
+      "trace_file": {
+        "path": "traces/small_fixture-float64.npz",
+        "sha256": "a1558233b073d351e5316d1dd6dc13f201ffea1f2c2b5ab2ff0936d456496e89",
+        "contents": "Exact input, labels, eight matrices and final-query trace. Every token output was evaluated; non-query final states are not retained."
+      }
+    }
+  ],
+  "references_are_observations_not_required_platform_numbers": true
+}

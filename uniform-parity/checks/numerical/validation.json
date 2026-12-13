@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    "Exactly four decisive forwards and one separate fixture; executed wrapper and result hashes match.",
+    "old_rc4-float32: exact inputs, trace bytes, dtype, matrix bytes and top-two/UI values verified.",
+    "old_rc4-float64: exact inputs, trace bytes, dtype, matrix bytes and top-two/UI values verified.",
+    "uniform-float32: exact inputs, trace bytes, dtype, matrix bytes and top-two/UI values verified.",
+    "uniform-float64: exact inputs, trace bytes, dtype, matrix bytes and top-two/UI values verified.",
+    "small_fixture-float64: exact inputs, trace bytes, dtype, matrix bytes and top-two/UI values verified.",
+    "Compact demo payload matches all saved rows and 112 literal matrix slots, including ten nonzero entries.",
+    "Portable proof export matches the two exact source files verified before execution.",
+    "Received numerical source bytes remain unchanged after execution."
+  ],
+  "received_sources_and_observed_references": {
+    "matrix/matrix_lookup.py": "7159f652b85986a543f93d7e0d1d3c341b9f783a76a945d3b6c36b8a883caf0a",
+    "matrix/confirm_mechanism.py": "3cb71f0baf454420010c029a2739b25db898c98ae8be6d6331b77af92165d918",
+    "uniform_numeric/uniform_matrix.py": "9c1f63194f82cad4db54f557cf8e2b044d4d96adf585a01f794a47011b741fff",
+    "matrix/run1/mechanism_confirmation.json": "c201e2f5fdf68f45e2ee5e662a113599d3cc3b4f0897296e8443a533edd6136e",
+    "uniform_numeric/run1/uniform_matrix_results.json": "64c47ff93beb917aee0c1083eb46f108c5483e46584540d5d7c7ac66fb2d19f9"
+  },
+  "scope": "Artifact consistency and exact trace/UI linkage; not an additional forward, formal proof or floating-point kernel certificate."
+}

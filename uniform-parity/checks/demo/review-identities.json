@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "scope": "Final demo review source and artifact identities; no data regeneration.",
+  "files": [
+    {
+      "path": "demo/index.html",
+      "bytes": 12599,
+      "sha256": "90ca9d5214d4420a9b787a752410afc523aba44066f601652fa68f30e0531f47"
+    },
+    {
+      "path": "demo/style.css",
+      "bytes": 10051,
+      "sha256": "e453d2be267fd5b8037bf13da9e566f0092cf7b1fc1c2120847879a0e228e421"
+    },
+    {
+      "path": "demo/demo.mjs",
+      "bytes": 11251,
+      "sha256": "38d3c897fad8ae4294ca01228992f2bcf19afc0e29f18e7502251954db00cb24"
+    },
+    {
+      "path": "demo/matrix-engine.mjs",
+      "bytes": 2308,
+      "sha256": "be40ef8d0a079d5b2da473e1b725e8063ff6a7fb153d292d090fcb6d2d464229"
+    },
+    {
+      "path": "experiments/demo_trace.json",
+      "bytes": 27921,
+      "sha256": "74016cc7bc3080ad6b10e5d3cd26f531c5bf4a3200506536bd8a45e0aaa1dad4"
+    },
+    {
+      "path": "checks/demo/verify-browser.mjs",
+      "bytes": 16889,
+      "sha256": "83749a4e490da91d94bfc713663fe19c2a1e643ab4850aee3f750cc2bc497dbe"
+    },
+    {
+      "path": "checks/demo/verify-engine.mjs",
+      "bytes": 4398,
+      "sha256": "3b485146ab16c90d1f4a115037daac2eb3dd04cc0e53986e64cb876f563fec1e"
+    },
+    {
+      "path": "checks/demo/browser-results.json",
+      "bytes": 3271,
+      "sha256": "dd7bfdd5a56146ca8bb21e15356984ee1a43fdebdb9bdcdf8ae8137265d55a94"
+    },
+    {
+      "path": "checks/demo/engine-results.json",
+      "bytes": 3718,
+      "sha256": "9d0ebb905309999889a6e024d0c03c1e9163a919f32c4cc344658f196acd42f4"
+    },
+    {
+      "path": "checks/demo/desktop.png",
+      "bytes": 603759,
+      "sha256": "51532c9a73c06fa2a01d6cf89b45fa27c7f4fa99572be59c076a6f22b14d55ca"
+    },
+    {
+      "path": "checks/demo/phone.png",
+      "bytes": 554576,
+      "sha256": "f16d1ffdb02dbb1a74df5278c12410eb47d5afe8a199ec6753b40b84e0301a7e"
+    },
+    {
+      "path": "checks/demo/narrow-phone.png",
+      "bytes": 562094,
+      "sha256": "3ad726945fef5f8e9984f0fa2d7717a9905be3ee52edb9fe447edd8c74842cfa"
+    }
+  ]
+}

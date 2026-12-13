@@ -1,0 +1,59 @@
+UniformAttention.uniformLogit_gap {n : ℕ} (k j : Fin (n + 1)) (hjk : j ≠ k) :
+  UniformAttention.uniformLogit n (↑k) j - UniformAttention.uniformLogit n (↑k) k ≤ -(15 / 4) * (↑↑j - ↑↑k) ^ 2
+UniformAttention.uniformTableScore_margin {n k : ℕ} (hk : k ≤ n) (nu : Fin (n + 1) → ℝ)
+  (hnu : ∀ (j : Fin (n + 1)), nu j = 1 ∨ nu j = -1) : 1 / 2 < nu ⟨k, ⋯⟩ * UniformAttention.uniformTableScore n k nu
+UniformAttention.uniformScalarScore_margin {n k : ℕ} (hk : k ≤ n) :
+  1 / 2 < (if Odd k then 1 else -1) * UniformAttention.uniformScalarScore n k
+UniformAttention.MatrixModel.witness_layers_uniform (n m : ℕ) :
+  (UniformAttention.MatrixModel.witness n).layers = (UniformAttention.MatrixModel.witness m).layers
+UniformAttention.MatrixModel.witness_profile (n : ℕ) : (UniformAttention.MatrixModel.witness n).profile = [1, 1]
+UniformAttention.MatrixModel.reciprocal_query {n : ℕ} (M : HeadDepth.Mask n) (x : HeadDepth.Cube n) :
+  UniformAttention.MatrixModel.reciprocalAt M x (Fin.last n) = UniformAttention.uniformReciprocal n (HeadDepth.weight x)
+UniformAttention.MatrixModel.witness_score {n : ℕ} (M : HeadDepth.Mask n) (x : HeadDepth.Cube n) :
+  (UniformAttention.MatrixModel.witness n).score 1 M x = UniformAttention.uniformScalarScore n (HeadDepth.weight x)
+UniformAttention.MatrixModel.witness_margin {n : ℕ} (M : HeadDepth.Mask n) (x : HeadDepth.Cube n) :
+  1 / 2 < (if Odd (HeadDepth.weight x) then 1 else -1) * (UniformAttention.MatrixModel.witness n).score 1 M x
+UniformAttention.MatrixModel.witness_represents (n : ℕ) (M : HeadDepth.Mask n) :
+  HeadDepth.Represents ((UniformAttention.MatrixModel.witness n).score 1 M) fun x => decide (Odd (HeadDepth.weight x))
+UniformAttention.MatrixModel.witness_mask_independent {n : ℕ} (M₁ M₂ : HeadDepth.Mask n) (x : HeadDepth.Cube n) :
+  (UniformAttention.MatrixModel.witness n).score 1 M₁ x = (UniformAttention.MatrixModel.witness n).score 1 M₂ x
+def UniformAttention.MatrixModel.position : ℕ → Fin 7 → ℝ :=
+fun j => ![0, 0, (↑j + 1) ^ 2, (↑j + 1) ^ 3, UniformAttention.MatrixModel.parityLabel j, 0, 0]
+def UniformAttention.MatrixModel.token : Bool → Fin 7 → ℝ :=
+fun b => ![HeadDepth.bitR b, 0, 0, 0, 0, 0, 0]
+def UniformAttention.MatrixModel.queryToken : Fin 7 → ℝ :=
+![1, 1, 0, 0, 0, 0, 0]
+def UniformAttention.MatrixModel.bottomHead : HeadDepth.Head (Fin 7) (Fin 2) :=
+{ WQ := !![0, 0, 8, 0, 0, 0, 0; 0, 0, 0, 0, 0, 0, 0], WK := !![1, 0, 0, 0, 0, 0, 0; 0, 0, 0, 0, 0, 0, 0],
+  WV := !![0, 1, 0, 0, 0, 0, 0; 0, 0, 0, 0, 0, 0, 0], WO := !![0, 0; 0, 0; 0, 0; 0, 0; 0, 0; 1, 0; 0, 0] }
+def UniformAttention.MatrixModel.topHead : HeadDepth.Head (Fin 7) (Fin 2) :=
+{ WQ := !![0, 12, 0, 0, 0, 0, 0; 0, 0, 0, 0, 0, -8, 0], WK := !![0, 0, 1, 0, 0, 0, 0; 0, 0, 0, 1, 0, 0, 0],
+  WV := !![0, 0, 0, 0, 1, 0, 0; 0, 0, 0, 0, 0, 0, 0], WO := !![0, 0; 0, 0; 0, 0; 0, 0; 0, 0; 0, 0; 1, 0] }
+def UniformAttention.MatrixModel.witness : (n : ℕ) → HeadDepth.Model n (Fin 7) (Fin 2) :=
+fun n =>
+  { emb := UniformAttention.MatrixModel.embedding n,
+    layers := [UniformAttention.MatrixModel.topLayer, UniformAttention.MatrixModel.bottomLayer],
+    w := ![0, 0, 0, 0, 0, 0, 1], τ := 0 }
+structure HeadDepth.Mask (n : ℕ) : Type
+number of parameters: 1
+fields:
+  HeadDepth.Mask.vis : Fin (n + 1) → Fin (n + 1) → Bool
+  HeadDepth.Mask.query_sees : ∀ (j : Fin (n + 1)), self.vis (Fin.last n) j = true
+constructor:
+  HeadDepth.Mask.mk {n : ℕ} (vis : Fin (n + 1) → Fin (n + 1) → Bool)
+    (query_sees : ∀ (j : Fin (n + 1)), vis (Fin.last n) j = true) : HeadDepth.Mask n
+def HeadDepth.Model.score : {n : ℕ} →
+  {ι κ : Type} → [Fintype ι] → [Fintype κ] → HeadDepth.Model n ι κ → ℝ → HeadDepth.Mask n → HeadDepth.Cube n → ℝ :=
+fun {n} {ι κ} [Fintype ι] [Fintype κ] A β M x => A.w ⬝ᵥ HeadDepth.run β M A.layers (A.emb.input x) (Fin.last n) - A.τ
+def HeadDepth.Represents : {n : ℕ} → (HeadDepth.Cube n → ℝ) → (HeadDepth.Cube n → Bool) → Prop :=
+fun {n} S f => ∀ (x : HeadDepth.Cube n), f x = true ↔ 0 < S x
+'UniformAttention.uniformLogit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.uniformTableScore_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.uniformScalarScore_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_layers_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.reciprocal_query' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformAttention.MatrixModel.witness_mask_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

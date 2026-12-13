@@ -1,0 +1,28 @@
+HeadDepth.degSign_parity {n : ℕ} : HeadDepth.degSign (HeadDepth.parity n) = ↑n
+HeadDepth.degSign_le_headPerLayer_one {n : ℕ} (β : ℝ) (M : HeadDepth.Mask n) (f : HeadDepth.Cube n → Bool) :
+  HeadDepth.degSign f ≤ HeadDepth.headPerLayer β M 1 f
+HeadDepth.headPerLayer_le {n : ℕ} {β : ℝ} {M : HeadDepth.Mask n} {L H : ℕ} {f : HeadDepth.Cube n → Bool}
+  (h : HeadDepth.Realizable n β M (List.replicate L H) f) : HeadDepth.headPerLayer β M L f ≤ ↑H
+HeadDepth.headPerLayer_parity {n : ℕ} {β : ℝ} (hβ : β ≠ 0) (M : HeadDepth.Mask n) (L : ℕ) :
+  HeadDepth.headPerLayer β M L (HeadDepth.parity n) =
+    if L = 0 then if n = 0 then 0 else ⊤ else if L = 1 then ↑n else min (↑n) 1
+HeadDepthRefinement.ConstantWidth.witness_score_eq_raw {n : ℕ} {beta : ℝ} (hbeta : beta ≠ 0) (lam : ℝ)
+  (M : HeadDepth.Mask n) (nu : Fin (n + 1) → ℝ) (x : HeadDepth.Cube n) :
+  (HeadDepthRefinement.ConstantWidth.witness n beta lam nu).score beta M x =
+    HeadDepthRefinement.rawLookupScore ⟨HeadDepth.weight x, ⋯⟩ lam nu
+HeadDepthRefinement.ConstantWidth.witness_margin_two {n : ℕ} {beta : ℝ} (hbeta : beta ≠ 0) (M : HeadDepth.Mask n)
+  (nu : Fin (n + 1) → ℝ) (hnu : ∀ (j : Fin (n + 1)), nu j = 1 ∨ nu j = -1) (x : HeadDepth.Cube n) :
+  1 / 2 < nu ⟨HeadDepth.weight x, ⋯⟩ * (HeadDepthRefinement.ConstantWidth.witness n beta 2 nu).score beta M x
+HeadDepthRefinement.ConstantWidth.symmetric_model_seven {n : ℕ} {f : HeadDepth.Cube n → Bool} {F : ℕ → Bool}
+  (hf : HeadDepth.IsSymm f F) {beta : ℝ} (hbeta : beta ≠ 0) (M : HeadDepth.Mask n) :
+  ∃ A,
+    A.profile = [1, 1] ∧
+      (∀ (x : HeadDepth.Cube n), 1 / 2 < (if f x = true then 1 else -1) * A.score beta M x) ∧
+        HeadDepth.Represents (A.score beta M) f
+'HeadDepth.degSign_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepth.degSign_le_headPerLayer_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepth.headPerLayer_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepth.headPerLayer_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepthRefinement.ConstantWidth.witness_score_eq_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepthRefinement.ConstantWidth.witness_margin_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepthRefinement.ConstantWidth.symmetric_model_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

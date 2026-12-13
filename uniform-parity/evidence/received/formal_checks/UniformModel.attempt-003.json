@@ -1,0 +1,24 @@
+{
+  "module": "UniformModel",
+  "source": "UniformModel.lean",
+  "source_sha256_before": "0984e5b22befecfda36ee6702e40163391929b9cab92875bc788924785c0613d",
+  "source_sha256_after": "0984e5b22befecfda36ee6702e40163391929b9cab92875bc788924785c0613d",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/UniformModel.olean",
+    "UniformModel.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 5.792,
+  "log": "UniformModel.attempt-003.log",
+  "strict_warnings": true,
+  "success": true,
+  "olean_sha256": "54cac1a32eb58ad35c8ecf02775a11eeef424ef78a5079e3500b8c04a9bd47fe"
+}

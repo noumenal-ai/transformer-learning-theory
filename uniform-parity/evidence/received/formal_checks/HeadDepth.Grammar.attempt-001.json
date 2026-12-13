@@ -1,0 +1,23 @@
+{
+  "module": "HeadDepth.Grammar",
+  "source": "HeadDepth/Grammar.lean",
+  "source_sha256_before": "3afde92a19d15fc0892d0060e8674b357ea119a1e632a9d4c14a654632611b66",
+  "source_sha256_after": "3afde92a19d15fc0892d0060e8674b357ea119a1e632a9d4c14a654632611b66",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/HeadDepth/Grammar.olean",
+    "HeadDepth/Grammar.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 4.847,
+  "log": "HeadDepth.Grammar.attempt-001.log",
+  "strict_warnings": false,
+  "success": true,
+  "olean_sha256": "f576327b1f49154cd3afab703c28af8db8554d01a8cbad5a4fbfb2c0b366694c"
+}

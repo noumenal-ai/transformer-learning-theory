@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "reviewed_source_commit": "17bf29d3aea7302e0e050b697535b7d3bafce26b",
+  "unchanged_reviewed_scientific_files": 183,
+  "preservation_scope": [
+    "proof",
+    "experiments",
+    "evidence",
+    "checks/formal",
+    "checks/numerical"
+  ],
+  "reviewed_minimal_proof_sha256": "e3a50709bd6551dc4f5f960604e43df634a158e741d46da3217c3e786362297c",
+  "reviewed_complete_supplement_sha256": "21fb8fb220cd86d75824bf2abba8c2b9379790d531477f5f6eca470d4e694006",
+  "published_base": "c91df02f609199f8a1d32637d73771c8b63d4afa",
+  "deployment_base": "e8a89621f94c3e7a2566d67c0960a96603b7c7f3",
+  "deployment_preserved_file_count": 5690,
+  "allowed_existing_payload_changes": [
+    "index.html",
+    "release-config.json",
+    "release-manifest.json"
+  ],
+  "verification_reuse": "Existing selected theorem/NumPy/finite engine receipts apply because their source and data bytes are unchanged. Publication HTML and pipeline checks are separate."
+}

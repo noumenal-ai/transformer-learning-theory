@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python3",
+    "research/uniform-parity/experiments/reproduce_decisive.py",
+    "--constant-width-source",
+    "/Users/ayush/Development/noumenal_reasoning_work/noumenal-reasoning-integration/launch/evidence/theorem-review/reproducible/proofs/lean431/ConstantWidthLookup.lean",
+    "--model-source",
+    "/Users/ayush/Development/noumenal_reasoning_work/private-handoff/theorem-integration/reproduction-work/lean431/transformer-program/head-depth/HeadDepth/Model.lean"
+  ],
+  "working_directory": "/Users/ayush/Development/noumenal_reasoning_work/noumenal-uniform-research",
+  "exit_code": 0,
+  "wall_seconds": 1.218678875011392
+}

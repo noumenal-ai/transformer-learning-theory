@@ -1,0 +1,57 @@
+{
+  "status": "Completed actual-matrix CPU experiment; finite-precision failures observed",
+  "original_model_sha256": "ddb5f1b285ae080da36d05cdedd662d70f91be9ea74d453d317230c9cd98b3f0",
+  "construction_sha256": "842c5e1e74a02f5f0058215f1d899b6cf9c76bb87630c6841babec24273b79e1",
+  "matrix_code_sha256": "7159f652b85986a543f93d7e0d1d3c341b9f783a76a945d3b6c36b8a883caf0a",
+  "primary_results_sha256": "c6c540d886de2b3db2595d7d1286cd85c9b23c93df996e94a9b02d0c892b2e70",
+  "confirmation_results_sha256": "c201e2f5fdf68f45e2ee5e662a113599d3cc3b4f0897296e8443a533edd6136e",
+  "full_exhaustive_small_forward_passes": 10920,
+  "small_max_n": 5,
+  "small_minimum_signed_margin": 0.5731413960456848,
+  "small_nonzero_beta_full_forwards": 108,
+  "selected_long_query_pruned_cases": 756,
+  "large_full_all_token_confirmations": 15,
+  "exactly_reconstructed_top_logits": 8193,
+  "exact_reconstruction_condition": "Uses recorded bottom-layer mean; no independent BLAS mean-reduction reconstruction",
+  "full_parity_n8192_k4096": [
+    {
+      "dtype": "float32",
+      "mask": "full",
+      "block_size": 128,
+      "score": 0.06304498016834259,
+      "signed_margin": -0.06304498016834259
+    },
+    {
+      "dtype": "float32",
+      "mask": "causal",
+      "block_size": 128,
+      "score": 0.06304498016834259,
+      "signed_margin": -0.06304498016834259
+    },
+    {
+      "dtype": "float64",
+      "mask": "full",
+      "block_size": 128,
+      "score": -0.5741968743895973,
+      "signed_margin": 0.5741968743895973
+    },
+    {
+      "dtype": "float64",
+      "mask": "causal",
+      "block_size": 128,
+      "score": -0.5741968743895973,
+      "signed_margin": 0.5741968743895973
+    },
+    {
+      "dtype": "float32",
+      "mask": "full",
+      "block_size": 127,
+      "score": 0.06304499506950378,
+      "signed_margin": -0.06304499506950378
+    }
+  ],
+  "no_training_or_paid_compute": true,
+  "new_lean_check": false,
+  "release_changed": false,
+  "claim_scope": "These tested NumPy/OpenBLAS programs; no universal FP32 theorem or global failure threshold."
+}

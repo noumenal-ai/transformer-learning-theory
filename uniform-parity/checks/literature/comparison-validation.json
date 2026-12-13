@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "document_sha256": "936310be0ee11a58d6cc73fbf31042e7e84ab5253f9719ac27f9e6fee30af637",
+  "receipt_sha256": "c875f02378141aeab8024161b97a663e17a9489397c271b60a5e7b59d2b8c39d",
+  "table_rows": 7,
+  "table_column_counts": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "same_fields_for_every_row": true,
+  "all_local_links_resolve": true,
+  "local_links": [
+    {
+      "target": "../evidence/received/novelty/UNIFORM_CANDIDATE_PRIOR_COMPARISON.md",
+      "exists": true
+    },
+    {
+      "target": "../proof/UniformModel.lean",
+      "exists": true
+    },
+    {
+      "target": "../proof/UniformScalar.lean",
+      "exists": true
+    },
+    {
+      "target": "../checks/literature/primary-source-review.json",
+      "exists": true
+    }
+  ],
+  "exact_expected_new_proof_hashes": true,
+  "has_em_dash": false,
+  "result": "PASS"
+}

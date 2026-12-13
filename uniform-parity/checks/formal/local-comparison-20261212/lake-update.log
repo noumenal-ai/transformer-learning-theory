@@ -1,0 +1,5 @@
+info: mathlib: URL has changed; deleting '/Users/ayush/Development/noumenal_reasoning_work/noumenal-uniform-research/research/uniform-parity/proof/.lake/packages/mathlib' and cloning again
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git
+info: mathlib: checking out revision 'fabf563a7c95a166b8d7b6efca11c8b4dc9d911f'
+info: toolchain not updated; already up-to-date
+info: mathlib: running post-update hooks

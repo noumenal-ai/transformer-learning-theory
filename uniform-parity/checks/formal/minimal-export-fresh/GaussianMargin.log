@@ -1,0 +1,4 @@
+'HeadDepthRefinement.gaussian_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepthRefinement.signed_margin_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepthRefinement.gaussian_margin_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeadDepthRefinement.rawLookupScore_margin_two' depends on axioms: [propext, Classical.choice, Quot.sound]

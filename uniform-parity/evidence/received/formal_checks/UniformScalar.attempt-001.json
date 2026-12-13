@@ -1,0 +1,24 @@
+{
+  "module": "UniformScalar",
+  "source": "UniformScalar.lean",
+  "source_sha256_before": "1fd555dff18bb7190654ac32249e924b1f592ba0d8aaf024155f4dd360fde16c",
+  "source_sha256_after": "1fd555dff18bb7190654ac32249e924b1f592ba0d8aaf024155f4dd360fde16c",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-DwarningAsError=true",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/UniformScalar.olean",
+    "UniformScalar.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 1,
+  "seconds": 0.9,
+  "log": "UniformScalar.attempt-001.log",
+  "strict_warnings": true,
+  "success": false,
+  "olean_sha256": null
+}

@@ -1,0 +1,117 @@
+{
+  "status": "failed",
+  "stage": "interactive checks before linked documentation finalized",
+  "checked_at": "2026-12-12T19:47:34.687Z",
+  "url": "http://127.0.0.1:8003/demo/",
+  "browser": "158.0.8127.108",
+  "checks": [
+    {
+      "name": "initial live fixture matches recorded NumPy float64 score and scope labels",
+      "status": "passed"
+    },
+    {
+      "name": "bit keyboard edits, add/remove bounds and both masks update the matrix result",
+      "status": "passed",
+      "result": {
+        "lengths": "0 through 12",
+        "masks": [
+          "full",
+          "causal"
+        ],
+        "keyboard_bit_flip": true
+      }
+    },
+    {
+      "name": "six chapter buttons set narration, selected chapter and time",
+      "status": "passed"
+    },
+    {
+      "name": "tour range keyboard seeking and restart reset chapter and clock",
+      "status": "passed"
+    },
+    {
+      "name": "tour plays, pauses and stops at sixty seconds",
+      "status": "passed"
+    },
+    {
+      "name": "all eight matrix displays retain the exact 112-slot architecture",
+      "status": "passed"
+    },
+    {
+      "name": "saved float32/float64 scores, accessible charts and top-two table match the new trace",
+      "status": "passed"
+    },
+    {
+      "name": "older RC4 results remain separately labeled with platform differences",
+      "status": "passed"
+    },
+    {
+      "name": "no overflow with expanded evidence at 1440x1000",
+      "status": "passed"
+    },
+    {
+      "name": "no overflow with expanded evidence at 390x844",
+      "status": "passed"
+    },
+    {
+      "name": "no overflow with expanded evidence at 320x700",
+      "status": "passed"
+    },
+    {
+      "name": "reduced-motion chapter navigation leaves the heading below the sticky tour",
+      "status": "passed",
+      "result": {
+        "section": 139.734375,
+        "tour": 128.375,
+        "scroll": "auto"
+      }
+    },
+    {
+      "name": "unavailable JSON leaves explicit fallback and disabled numerical controls",
+      "status": "passed"
+    },
+    {
+      "name": "JavaScript-disabled page preserves theorem, assumptions and evidence links",
+      "status": "passed"
+    },
+    {
+      "name": "normal page has no browser errors or external requests",
+      "status": "failed",
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   'Failed to load resource: the server responded with a status of 404 (File not found)'\n+ ]\n- []\n"
+    }
+  ],
+  "failures": [
+    {
+      "name": "normal page has no browser errors or external requests",
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   'Failed to load resource: the server responded with a status of 404 (File not found)'\n+ ]\n- []\n"
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+  ],
+  "external_requests": [],
+  "viewport_checks": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "client": 1440,
+      "document": 1440,
+      "body": 1440
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "client": 390,
+      "document": 390,
+      "body": 390
+    },
+    {
+      "width": 320,
+      "height": 700,
+      "client": 320,
+      "document": 320,
+      "body": 320
+    }
+  ]
+}

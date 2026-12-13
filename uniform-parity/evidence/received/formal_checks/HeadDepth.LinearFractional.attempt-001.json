@@ -1,0 +1,23 @@
+{
+  "module": "HeadDepth.LinearFractional",
+  "source": "HeadDepth/LinearFractional.lean",
+  "source_sha256_before": "c942b8d243e43b8956919b3832b91f7d1812d354788b27fc026251525d2bdd2e",
+  "source_sha256_after": "c942b8d243e43b8956919b3832b91f7d1812d354788b27fc026251525d2bdd2e",
+  "source_unchanged_during_check": true,
+  "command": [
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lake",
+    "env",
+    "/workspace/scratch/72b46a5b00a8/research_next/toolchain/lean-4.31.0-linux/bin/lean",
+    "-j2",
+    "-o",
+    "/workspace/scratch/72b46a5b00a8/research_next/formal_env/.lake/build/lib/lean/HeadDepth/LinearFractional.olean",
+    "HeadDepth/LinearFractional.lean"
+  ],
+  "cwd": "/workspace/scratch/72b46a5b00a8/research_next/formal_env",
+  "exit_code": 0,
+  "seconds": 7.136,
+  "log": "HeadDepth.LinearFractional.attempt-001.log",
+  "strict_warnings": false,
+  "success": true,
+  "olean_sha256": "bed4aeab934b17efae837f6e1d23199be0896cc05b4de3bb0f1ec448d9fef756"
+}

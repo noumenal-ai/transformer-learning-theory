@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "checks": [
+    "Original ZIP and all 93 received files are byte-identical; 92 manifest entries match.",
+    "All thirteen exported theorem source hashes match their provenance manifest.",
+    "The two integration targets and standalone export receipts/logs match; seventeen axiom sets are standard.",
+    "Numerical consistency, finite browser engine and final browser UI receipts report success.",
+    "All 44 local links in the six authored index/scope/contribution/checkpoint documents resolve."
+  ],
+  "formal_receipts": [
+    {
+      "path": "checks/formal/local-minimal-final-20261213/RESULT.json",
+      "sha256": "edc5bada708d64862d2637ede9df28d239718353539f5532b2b1d3d7ff36e59f"
+    },
+    {
+      "path": "checks/formal/local-comparison-final-20261212/RESULT.json",
+      "sha256": "fb0d573075e0466dd93c4066c19a374986e3ec5fb1cbfbeda98509d59f959658"
+    },
+    {
+      "path": "checks/formal/minimal-export-fresh/RESULT.json",
+      "sha256": "ae37a239643c4012cf9931d6b292e3628e6a14ccff18a95cbf2abc23bd0339b0"
+    }
+  ],
+  "scope": "Artifact preservation and consistency; no additional theorem or numerical forward run."
+}

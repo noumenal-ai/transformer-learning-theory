@@ -1,0 +1,4 @@
+info: stderr:
+error: git-remote-https died of signal 15
+fatal: the remote end hung up unexpectedly
+error: external command 'git' exited with code 128

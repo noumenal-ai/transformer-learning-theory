@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-12T15:55:28.517931+00:00",
+  "review_date_local": "2026-12-12",
+  "scope": "Focused comparison of five requested version-pinned primary sources; no open-ended search",
+  "document": "docs/PRIOR_WORK_COMPARISON.md",
+  "sources": [
+    {
+      "id": "xie-2612.12433v1",
+      "url": "https://arxiv.org/html/2612.12433v1",
+      "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers",
+      "locations": [
+        "Section 2.1",
+        "Theorem 3",
+        "Appendix E.4, initialization and margin verification",
+        "Proposition 2",
+        "Appendix E.5, first construction"
+      ],
+      "retrieval": "Primary HTML read through web tool; relevant constructions inspected"
+    },
+    {
+      "id": "yehudai-2407.15160v3",
+      "url": "https://arxiv.org/html/2407.15160v3",
+      "title": "When Can Transformers Count to n?",
+      "locations": [
+        "Section 3.1",
+        "Section 4.2, Proposition 4.3 and Lemma 4.4",
+        "Appendix B"
+      ],
+      "retrieval": "Primary HTML read through web tool; model and reciprocal construction inspected"
+    },
+    {
+      "id": "hsu-xu-2608.04243v1",
+      "url": "https://arxiv.org/html/2608.04243v1",
+      "title": "Attention-based representations for multi-task computation",
+      "locations": [
+        "Section 1.2",
+        "Section 3.2, Theorems 2 and 3",
+        "Section 5.3, Lemma 9"
+      ],
+      "retrieval": "Primary HTML read through web tool; exact reciprocal parameters inspected"
+    },
+    {
+      "id": "ksw-2602.05896v3",
+      "url": "https://arxiv.org/html/2602.05896v3",
+      "title": "Parity, Sensitivity, and Transformers",
+      "locations": [
+        "Section 2 model",
+        "Section 3, Theorem 3 and Corollary 4",
+        "Section 4, Theorem 8, including final parallel-head/FFN construction"
+      ],
+      "retrieval": "Primary HTML read through web tool; v3 theorem numbering and entire upper-bound construction inspected"
+    },
+    {
+      "id": "viswanathan-2610.25341v1",
+      "url": "https://arxiv.org/html/2610.25341v1",
+      "title": "Formally Verified Autoresearch for Analyzing the Expressivity of Multi-Head Attention",
+      "locations": [
+        "Section 2.2, Theorem 5 and Corollary 2",
+        "Section 2.3",
+        "Appendix D"
+      ],
+      "retrieval": "Primary HTML read through web tool; exact head law and concrete model inspected"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "evidence/received/novelty/UNIFORM_CANDIDATE_PRIOR_COMPARISON.md",
+      "sha256": "c7be6c27df64ebff21a959eef13291f38660bf8f43bcc6ec29394487020d0a49",
+      "bytes": 7853
+    },
+    {
+      "path": "evidence/received/Contribution_and_Demo_Draft.md",
+      "sha256": "e640c5ada5666497f1891945069c397d6595d71f902ab95ba915d0932cd6347f",
+      "bytes": 4870
+    },
+    {
+      "path": "evidence/received/uniform_formal/UniformScalar.lean",
+      "sha256": "a865b353bc38846fc402a556d22ed07fd635f2253a3c676c6a3f1b94f29cc02e",
+      "bytes": 8790
+    },
+    {
+      "path": "evidence/received/uniform_formal/UniformModel.lean",
+      "sha256": "a1bb487bd7f280b53eca7c20d23da95ca38acf2636c7256397f7f471b1e8bab3",
+      "bytes": 9764
+    },
+    {
+      "path": "proof/UniformScalar.lean",
+      "sha256": "a865b353bc38846fc402a556d22ed07fd635f2253a3c676c6a3f1b94f29cc02e",
+      "bytes": 8790
+    },
+    {
+      "path": "proof/UniformModel.lean",
+      "sha256": "a1bb487bd7f280b53eca7c20d23da95ca38acf2636c7256397f7f471b1e8bab3",
+      "bytes": 9764
+    }
+  ],
+  "recommended_category": "defensible new simultaneous resource statement",
+  "judgment_scope": "Bounded construction comparison, not first-ever priority or a proof that every possible adaptation fails",
+  "judgment_changing_checks": [
+    {
+      "source_id": "xie-2612.12433v1",
+      "result": "Uniformity and absence of intermediate MLPs occur in different inspected constructions; final readout and shrinking margins recorded separately"
+    },
+    {
+      "source_id": "ksw-2602.05896v3",
+      "result": "Use v3 multihead lower bound; upper bound is Theorem 8 and its completed proof includes fixed M heads and FFNs"
+    },
+    {
+      "source_id": "hsu-xu-2608.04243v1",
+      "result": "Fixed-n reciprocal lemma and polynomial postprocessing distinguished from common all-length transformer parameters"
+    },
+    {
+      "source_id": "viswanathan-2610.25341v1",
+      "result": "Existing exact one-layer law and Lean formalization credited"
+    }
+  ],
+  "limits": [
+    "No external theory review or priority certificate",
+    "No minimality claim for published nominal widths",
+    "No finite-precision execution theorem inferred from an exact-real margin",
+    "No independent kernel build performed by the literature-review task"
+  ],
+  "mutations": "Only docs/PRIOR_WORK_COMPARISON.md and checks/literature were written; no remote mutations, commits, or source edits"
+}
